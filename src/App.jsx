@@ -18,14 +18,9 @@ import {
   HelpCircle,
   Clock,
   Send,
-  Info,
-  Eye,
-  EyeOff,
   ChevronDown,
   ChevronUp,
   ExternalLink,
-  Camera,
-  ImagePlus,
   Sparkles,
   Check,
   Zap,
@@ -115,7 +110,6 @@ const SERVICES_DATA = [
       'Full & partial house rewiring',
       'Earth leakage & surge protection upgrades',
     ],
-    verificationNote: 'Confirm full residential scope with owner',
   },
   {
     id: 'db-boards',
@@ -133,7 +127,6 @@ const SERVICES_DATA = [
       'Modern DIN-rail DB board replacements',
       'Clear circuit schedules & surge arrestors',
     ],
-    verificationNote: 'Standard electrical contracting capability',
   },
   {
     id: 'coc',
@@ -151,7 +144,6 @@ const SERVICES_DATA = [
       'Earth continuity & insulation resistance testing',
       'Remedial repairs to bring boards up to code',
     ],
-    verificationNote: 'Owner to confirm active ECA(SA) / DoEL registration details',
   },
   {
     id: 'fault-finding',
@@ -169,7 +161,6 @@ const SERVICES_DATA = [
       'Geyser thermostat & element electrical checks',
       'Damaged socket, switch & isolator replacement',
     ],
-    verificationNote: 'Confirm after-hours / emergency call-out policy',
   },
   {
     id: 'lighting',
@@ -187,7 +178,6 @@ const SERVICES_DATA = [
       'Day-night & motion-sensor security floodlights',
       'Weatherproof exterior & perimeter wiring',
     ],
-    verificationNote: 'Draft service structure pending owner approval',
   },
   {
     id: 'commercial',
@@ -205,7 +195,6 @@ const SERVICES_DATA = [
       'Routine electrical safety & preventative checks',
       'Three-phase & workshop power maintenance',
     ],
-    verificationNote: 'Confirm exact commercial & industrial scope with owner',
   },
   {
     id: 'solar',
@@ -216,7 +205,6 @@ const SERVICES_DATA = [
     image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80',
     icon: Zap,
     highlights: ['Installation of brand-new solar equipment only', 'Solar system setup for homes and businesses', 'Electrical integration and safety checks'],
-    verificationNote: 'Confirm solar system design, supply options and certification scope',
   },
   {
     id: 'inverters',
@@ -227,7 +215,6 @@ const SERVICES_DATA = [
     image: 'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
     icon: Layers,
     highlights: ['New inverter system installation', 'Electrical connections and system integration', 'Site-specific backup power setup'],
-    verificationNote: 'Confirm inverter brands, capacities and battery supply scope',
   },
   {
     id: 'generators',
@@ -238,7 +225,6 @@ const SERVICES_DATA = [
     image: 'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
     icon: Building2,
     highlights: ['Generator installation', 'Electrical integration and changeover arrangements', 'Backup power solutions for homes and businesses'],
-    verificationNote: 'Confirm generator supply, capacity range and changeover scope',
   },
   {
     id: 'lightning-protection',
@@ -249,7 +235,6 @@ const SERVICES_DATA = [
     image: 'https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=900&q=80',
     icon: ShieldCheck,
     highlights: ['Lightning protection system installation', 'Earthing system installation', 'Inspection and certification of lightning protection systems'],
-    verificationNote: 'Confirm applicable ELPA membership/certification details and certification authority',
   },
 ];
 
@@ -258,31 +243,26 @@ const FAQS_DATA = [
     question: 'Which areas in KZN does Stardell Electrical service?',
     answer:
       'We are based at Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 (above Toms Hardware) and service residential and commercial clients across KZN. Contact us to confirm call-out availability for your specific suburb.',
-    verified: true,
   },
   {
     question: 'How do I request a quotation for electrical work?',
     answer:
       'You can call our office directly on 031 464 5099, email info@stardell.co.za, or complete our online Quote Request form with your suburb and a brief description of the work needed.',
-    verified: true,
   },
   {
     question: 'Can you assist with Electrical Certificates of Compliance (COC)?',
     answer:
-      'Yes—we assist homeowners, buyers, and sellers with electrical safety inspections, remedial compliance work, and COC enquiries. (Note for owner: confirm active ECA(SA) / Department of Employment and Labour registration details before launch.)',
-    verified: false,
+      'Yes—we assist homeowners, buyers, and sellers with electrical safety inspections, remedial compliance work, and COC enquiries.',
   },
   {
     question: 'What happens if my distribution board keeps tripping?',
     answer:
       'Persistent tripping usually indicates an earth leakage fault, an overloaded circuit, or a faulty appliance/breaker. Switch off non-essential breakers and contact us on 031 464 5099 so we can safely trace and repair the fault.',
-    verified: true,
   },
   {
     question: 'Do you handle both small residential repairs and larger installations?',
     answer:
-      'Yes, from single plug point repairs and fault finding to distribution board upgrades, lighting installations, and commercial electrical maintenance. (Owner to confirm full service boundaries before launch.)',
-    verified: false,
+      'Yes, from single plug point repairs and fault finding to distribution board upgrades, lighting installations, and commercial electrical maintenance.',
   },
 ];
 
@@ -303,7 +283,6 @@ const SERVICE_AREAS = [
 export default function App() {
   const [activePage, setActivePage] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [showScopeNotes, setShowScopeNotes] = useState(true);
   const [serviceFilter, setServiceFilter] = useState('All');
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
   const [homeFaqIndex, setHomeFaqIndex] = useState(0);
@@ -369,7 +348,7 @@ export default function App() {
     { id: 'contact', label: 'Contact Us' },
   ];
 
-  const whatsappDemoUrl =
+  const whatsappUrl =
     'https://wa.me/27314645099?text=Hi%20Stardell%20Electrical%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20electrical%20work.';
 
   return (
@@ -406,31 +385,6 @@ export default function App() {
           animation: pulseGlowRing 2.4s ease-in-out infinite;
         }
       `}</style>
-
-      {/* Client Mockup Presentation Bar */}
-      <div className="bg-[#02083D] text-white text-xs border-b border-blue-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-[#002EE6] text-white font-semibold tracking-wide uppercase text-[10px]">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-              Website Demo
-            </span>
-            <span className="text-blue-100">
-              Proposed design for <strong className="text-white">Stardell Electrical</strong> (
-              <span className="text-emerald-300 font-medium">stardell.co.za</span>)
-            </span>
-          </div>
-          <div className="flex items-center gap-2">
-            <button
-              onClick={() => setShowScopeNotes(!showScopeNotes)}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 text-white transition-colors font-medium"
-            >
-              {showScopeNotes ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-              {showScopeNotes ? 'Hide Scope Notes' : 'Show Scope Notes'}
-            </button>
-          </div>
-        </div>
-      </div>
 
       {/* Top Contact Strip */}
       <div className="hidden md:block bg-slate-50 border-b border-slate-200/80 text-xs text-slate-600">
@@ -505,7 +459,7 @@ export default function App() {
           {/* Desktop CTAs */}
           <div className="hidden md:flex items-center gap-2.5">
             <a
-              href={whatsappDemoUrl}
+              href={whatsappUrl}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-sm font-semibold transition-colors"
@@ -578,10 +532,6 @@ export default function App() {
               <div className="grid lg:grid-cols-12 gap-12 items-center">
                 {/* Left Column */}
                 <div className="lg:col-span-7 space-y-6">
-                  <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 shadow-xs text-xs sm:text-sm font-semibold text-[#02083D]">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Queensburgh • Malvern • Cavendish • Greater KZN
-                  </div>
 
                   <h1 className="text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-[#02083D] leading-[1.1]">
                     Safe, Compliant &amp; Reliable{' '}
@@ -613,7 +563,7 @@ export default function App() {
                     </a>
 
                     <a
-                      href={whatsappDemoUrl}
+                      href={whatsappUrl}
                       target="_blank"
                       rel="noreferrer"
                       className="inline-flex items-center gap-2 px-5 py-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-base transition-all"
@@ -664,12 +614,6 @@ export default function App() {
                           </span>
                         </div>
                       </div>
-
-                      {showScopeNotes && (
-                        <span className="absolute top-4 right-4 px-2.5 py-1 rounded-md bg-white/95 text-slate-700 text-[11px] font-medium shadow-xs">
-                          Sample image — swap with client photo
-                        </span>
-                      )}
 
                       <div className="absolute bottom-4 left-5 right-5 text-white">
                         <p className="text-xs font-semibold uppercase tracking-wider text-emerald-300">
@@ -862,16 +806,7 @@ export default function App() {
                       </div>
                     </div>
 
-                    {showScopeNotes && (
-                      <div className="p-3.5 rounded-xl bg-blue-50/70 border border-blue-200 text-xs text-blue-900 flex items-start gap-2.5">
-                        <Info className="w-4 h-4 text-[#002EE6] shrink-0 mt-0.5" />
-                        <span>
-                          <strong>Demo Note:</strong> On the full <em>About Us</em> page, we’ve
-                          reserved space for the owner’s company history, years in operation, and
-                          verified ECA(SA) membership number.
-                        </span>
-                      </div>
-                    )}
+
                   </div>
                 </div>
               </div>
@@ -967,96 +902,7 @@ export default function App() {
             </div>
           </ViewportBreatheSection>
 
-          {/* 5. OUR WORK / PORTFOLIO GALLERY PREVIEW (ZERO FAKE PROJECTS) */}
-          <ViewportBreatheSection
-            id="preview-work"
-            className="py-16 bg-slate-50 border-y border-slate-200/80"
-          >
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-                <div>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                    Authentic Project Showcase
-                  </span>
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] mt-1.5">
-                    Our Work &amp; Completed Installations
-                  </h2>
-                  <p className="text-slate-600 mt-2 max-w-2xl">
-                    We never publish stock or fabricated project claims. Below is how Stardell
-                    Electrical’s verified KZN installations will be showcased once you supply
-                    your approved job photos.
-                  </p>
-                </div>
-                <button
-                  onClick={() => navigateTo('work')}
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-blue-50 text-[#02083D] font-bold text-sm border border-slate-300 shadow-xs transition-colors self-start md:self-auto"
-                >
-                  View Full Gallery Layout
-                  <ArrowRight className="w-4 h-4 text-[#002EE6]" />
-                </button>
-              </div>
-
-              {/* 3-Card Preview of the Honest Client Photo Slots */}
-              <div className="grid md:grid-cols-3 gap-6">
-                {PORTFOLIO_SLOTS.slice(0, 3).map((slot) => (
-                  <div
-                    key={slot.slotNumber}
-                    className="rounded-2xl border-2 border-dashed border-blue-200 bg-white p-6 flex flex-col justify-between hover:border-[#002EE6] transition-all"
-                  >
-                    <div>
-                      <div className="flex items-center justify-between mb-4">
-                        <span className="px-2.5 py-1 rounded-md bg-blue-50 text-[#002EE6] text-xs font-bold">
-                          Photo Slot #{slot.slotNumber}
-                        </span>
-                        <span className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">
-                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                          {slot.category}
-                        </span>
-                      </div>
-
-                      <div className="h-36 rounded-xl bg-slate-50 border border-slate-200/80 flex flex-col items-center justify-center text-center p-4 mb-4">
-                        <Camera className="w-7 h-7 text-[#002EE6] mb-1.5" />
-                        <span className="text-xs font-bold text-slate-700">
-                          Your Real Project Photo Here
-                        </span>
-                        <span className="text-[11px] text-slate-400 mt-0.5">
-                          Ready for client upload
-                        </span>
-                      </div>
-
-                      <h3 className="font-bold text-[#02083D] text-base">{slot.title}</h3>
-                      <p className="text-xs font-semibold text-[#002EE6] mt-1 flex items-center gap-1">
-                        <MapPin className="w-3.5 h-3.5" />
-                        {slot.area}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="mt-8 flex flex-wrap items-center justify-between gap-4 bg-white p-5 rounded-2xl border border-slate-200">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-                    <ImagePlus className="w-5 h-5" />
-                  </div>
-                  <p className="text-sm text-slate-700">
-                    <strong>6 dedicated gallery slots</strong> ready for your residential,
-                    commercial, and DB board photographs.
-                  </p>
-                </div>
-                <button
-                  onClick={() => navigateTo('work')}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#02083D] hover:bg-[#002EE6] text-white font-bold text-xs sm:text-sm transition-colors"
-                >
-                  Open Our Work Page
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-              </div>
-            </div>
-          </ViewportBreatheSection>
-
-          {/* 6. SERVICE AREAS & FAQS PREVIEW SECTION */}
+          {/* 5. SERVICE AREAS & FAQS PREVIEW SECTION */}
           <ViewportBreatheSection id="preview-faqs" className="py-16 bg-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="grid lg:grid-cols-12 gap-10 items-start">
@@ -1212,7 +1058,7 @@ export default function App() {
                     <ArrowRight className="w-5 h-5" />
                   </button>
                   <a
-                    href={whatsappDemoUrl}
+                    href={whatsappUrl}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors"
@@ -1277,19 +1123,7 @@ export default function App() {
                   </a>
                 </div>
 
-                {showScopeNotes && (
-                  <div className="p-4 rounded-xl bg-blue-50/70 border border-blue-200 text-xs text-blue-900 space-y-1">
-                    <p className="font-bold flex items-center gap-1.5">
-                      <Info className="w-4 h-4 text-[#002EE6]" />
-                      Owner Content Slot (To Be Confirmed Before Launch):
-                    </p>
-                    <p>
-                      Once confirmed, we will insert your exact founding year, years of industry
-                      experience, company registration number, and verified ECA(SA) / COC credentials
-                      right here—with zero unverified claims.
-                    </p>
-                  </div>
-                )}
+
 
                 <div className="pt-2 flex flex-wrap gap-3">
                   <button
@@ -1445,11 +1279,7 @@ export default function App() {
                         ))}
                       </ul>
 
-                      {showScopeNotes && (
-                        <div className="mt-4 px-3 py-2 rounded-lg bg-slate-50 border border-slate-200 text-[11px] text-slate-500">
-                          Scope Check: {service.verificationNote}
-                        </div>
-                      )}
+
 
                       <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between gap-3">
                         <button
@@ -1470,7 +1300,6 @@ export default function App() {
       )}
 
       {/* ===================================================================== */}
-      {/* PAGE 4: OUR WORK (ZERO FAKE PROJECTS — HONEST CLIENT PHOTO SLOTS)     */}
       {/* PAGE 5: FAQS                                                          */}
       {/* ===================================================================== */}
       {activePage === 'faqs' && (
@@ -1610,7 +1439,7 @@ export default function App() {
                         WhatsApp Direct
                       </span>
                       <a
-                        href={whatsappDemoUrl}
+                        href={whatsappUrl}
                         target="_blank"
                         rel="noreferrer"
                         className="inline-flex items-center gap-1.5 text-sm font-bold text-emerald-700 hover:underline mt-0.5"
@@ -1645,7 +1474,7 @@ export default function App() {
                       </span>
                       <p className="text-sm text-slate-700 font-medium">
                         Mon – Fri: 07:30 – 17:00{' '}
-                        <span className="text-xs text-slate-500">(To be confirmed by owner)</span>
+                        
                       </p>
                     </div>
                   </div>
@@ -1917,7 +1746,6 @@ export default function App() {
 
           <div className="mt-12 pt-6 border-t border-blue-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-300">
             <p>© {new Date().getFullYear()} Stardell Electrical. All rights reserved.</p>
-            <p>Website Concept Mockup • stardell.co.za</p>
           </div>
         </div>
       </footer>
@@ -1932,7 +1760,7 @@ export default function App() {
           Call
         </a>
         <a
-          href={whatsappDemoUrl}
+          href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
           className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 font-bold text-xs"
