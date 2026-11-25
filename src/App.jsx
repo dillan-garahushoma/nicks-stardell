@@ -1432,40 +1432,49 @@ export default function App() {
       )}
 
       {/* ===================================================================== */}
-      {/* FOOTER                                                                */}
-      {/* ===================================================================== */}
-      <footer className="bg-[#02083D] text-blue-100 border-t border-blue-950 pb-20 md:pb-0">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
-            <div className="space-y-4">
+      {/* FOOTER */}
+      <footer className="bg-[#02083D] text-blue-100 border-t-4 border-[#002EE6] pb-20 md:pb-0">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+          <div className="grid gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-4 lg:pr-10">
               <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-sm">
-                  <StardellEmblemSvg className="w-8 h-8" />
+                <div className="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center">
+                  <StardellEmblemSvg className="w-9 h-9" />
                 </div>
                 <div>
-                  <span className="block font-extrabold text-white text-lg leading-none">
+                  <span className="block font-extrabold text-white text-lg leading-none tracking-tight">
                     STARDELL ELECTRICAL
                   </span>
-                  <span className="block text-[11px] text-emerald-400 font-semibold mt-1">
-                    stardell.co.za
+                  <span className="block text-[11px] text-blue-300 font-semibold tracking-[0.18em] uppercase mt-1">
+                    Electrical Contractors · KZN
                   </span>
                 </div>
               </div>
-              <p className="text-sm text-blue-200 leading-relaxed">
-                Electrical contractors serving Queensburgh, Malvern, Cavendish, and greater KZN.
+              <p className="mt-6 max-w-sm text-sm text-blue-200 leading-7">
+                Safe, compliant and reliable electrical services for residential and commercial properties.
               </p>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-6 inline-flex items-center gap-2 border border-blue-700 px-4 py-3 text-sm font-bold text-white hover:bg-blue-900 transition-colors"
+              >
+                <MessageCircle className="w-4 h-4 text-emerald-400" />
+                Enquire on WhatsApp
+                <ArrowRight className="w-4 h-4" />
+              </a>
             </div>
 
-            <div>
-              <h3 className="text-white font-bold text-sm uppercase tracking-wider mb-4">
-                Navigation
+            <div className="lg:col-span-2 lg:border-l lg:border-blue-900 lg:pl-8">
+              <h3 className="text-xs text-blue-300 font-bold uppercase tracking-[0.18em] mb-5">
+                Explore
               </h3>
-              <ul className="space-y-2.5 text-sm">
+              <ul className="space-y-3 text-sm">
                 {navItems.map((item) => (
                   <li key={item.id}>
                     <button
                       onClick={() => navigateTo(item.id)}
-                      className="hover:text-white transition-colors"
+                      className="text-blue-100 hover:text-white transition-colors"
                     >
                       {item.label}
                     </button>
@@ -1474,46 +1483,60 @@ export default function App() {
               </ul>
             </div>
 
-            <div>
-              <h3 className="text-white font-bold text-sm uppercase tracking-wider mb-4">
-                Core Services
+            <div className="lg:col-span-3 lg:border-l lg:border-blue-900 lg:pl-8">
+              <h3 className="text-xs text-blue-300 font-bold uppercase tracking-[0.18em] mb-5">
+                Electrical Services
               </h3>
-              <ul className="space-y-2.5 text-sm text-blue-200">
-                <li>Home Wiring &amp; Rewiring</li>
-                <li>DB Board Upgrades &amp; Repairs</li>
-                <li>Fault Finding &amp; Diagnostics</li>
-                <li>Electrical COC Inspections</li>
-                <li>Commercial Maintenance</li>
+              <ul className="space-y-3 text-sm text-blue-100">
+                <li>New Solar Equipment Installation</li>
+                <li>Inverter &amp; Generator Installation</li>
+                <li>Earthing &amp; Lightning Protection</li>
+                <li>Wiring, Rewiring &amp; DB Boards</li>
+                <li>COC Inspections &amp; Fault Finding</li>
               </ul>
             </div>
 
-            <div>
-              <h3 className="text-white font-bold text-sm uppercase tracking-wider mb-4">
-                Contact Details
+            <div className="lg:col-span-3 lg:border-l lg:border-blue-900 lg:pl-8">
+              <h3 className="text-xs text-blue-300 font-bold uppercase tracking-[0.18em] mb-5">
+                Get in Touch
               </h3>
-              <ul className="space-y-3 text-sm">
-                <li className="flex items-start gap-2.5">
+              <ul className="space-y-4 text-sm">
+                <li className="flex items-start gap-3">
                   <Phone className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <a href="tel:0314645099" className="text-white font-semibold hover:underline">
-                    031 464 5099
-                  </a>
+                  <div>
+                    <span className="block text-xs text-blue-300 mb-1">Telephone</span>
+                    <a href="tel:0314645099" className="font-semibold text-white hover:underline">
+                      031 464 5099
+                    </a>
+                  </div>
                 </li>
-                <li className="flex items-start gap-2.5">
+                <li className="flex items-start gap-3">
                   <Mail className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <a href="mailto:info@stardell.co.za" className="hover:text-white">
-                    info@stardell.co.za
-                  </a>
+                  <div>
+                    <span className="block text-xs text-blue-300 mb-1">Email</span>
+                    <a href="mailto:info@stardell.co.za" className="text-white hover:underline">
+                      info@stardell.co.za
+                    </a>
+                  </div>
                 </li>
-                <li className="flex items-start gap-2.5">
+                <li className="flex items-start gap-3">
                   <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span>Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 — ABOVE TOMS HARDWARE</span>
+                  <div>
+                    <span className="block text-xs text-blue-300 mb-1">Visit</span>
+                    <span className="text-blue-100 leading-6">
+                      Factory 2, 59 Carrick Road<br />
+                      Queensburgh, Malvern, 4092<br />
+                      <span className="text-blue-300">Above Toms Hardware</span>
+                    </span>
+                  </div>
                 </li>
               </ul>
             </div>
           </div>
 
-          <div className="mt-12 pt-6 border-t border-blue-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-300">
+          <div className="mt-14 border-t border-blue-900 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-blue-300">
             <p>© {new Date().getFullYear()} Stardell Electrical. All rights reserved.</p>
+            <p>Safe · Compliant · Reliable</p>
           </div>
         </div>
       </footer>
