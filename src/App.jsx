@@ -509,7 +509,7 @@ export default function App() {
       {activePage === 'home' && (
         <main className="bg-white">
           {/* Homepage introduction */}
-          <section className="border-b border-slate-300">
+          <section className="blueprint-surface border-b border-slate-300">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 lg:pt-16 lg:pb-18">
               <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
                 <div className="lg:col-span-7 flex flex-col justify-center">
@@ -627,7 +627,7 @@ export default function App() {
                 </button>
               </div>
               <div className="lg:col-span-3">
-                <div className="h-full border border-slate-300 p-6 flex flex-col justify-between">
+                <div className="blueprint-panel h-full border border-slate-300 p-6 flex flex-col justify-between">
                   <div>
                     <Award className="w-7 h-7 text-[#002EE6]" />
                     <p className="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Professional credential</p>
@@ -712,7 +712,7 @@ export default function App() {
           </section>
 
           {/* Compliance information */}
-          <section className="border-b border-slate-300">
+          <section className="blueprint-surface blueprint-surface--compliance border-b border-slate-300">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8">
                 <div className="flex items-center gap-3 mb-5">
