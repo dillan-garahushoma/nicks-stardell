@@ -334,11 +334,6 @@ export default function App() {
 
   return (
     <div className="site-shell min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-700 selection:text-white">
-      <div className="viewport-border-trace" aria-hidden="true">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
-          <rect x="0.5" y="0.5" width="99" height="99" pathLength="1000" />
-        </svg>
-      </div>
       {/* Custom Keyframes & Viewport Breathing Styles */}
       <style>{`
         @keyframes emblemFloat {
