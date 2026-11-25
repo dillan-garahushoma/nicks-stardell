@@ -260,19 +260,7 @@ const FAQS_DATA = [
   },
 ];
 
-const SERVICE_AREAS = [
-  'Queensburgh',
-  'Malvern',
-  'Cavendish',
-  'Escombe',
-  'Northdene',
-  'Moseley',
-  'Bellair',
-  'Hillary',
-  'Yellowwood Park',
-  'Pinetown & Westville',
-  'KZN Central & South',
-];
+
 
 export default function App() {
   const [activePage, setActivePage] = useState('home');
@@ -898,116 +886,35 @@ export default function App() {
             </div>
           </ViewportBreatheSection>
 
-          {/* 5. SERVICE AREAS & FAQS PREVIEW SECTION */}
+          {/* 5. FAQ PREVIEW SECTION */}
           <ViewportBreatheSection id="preview-faqs" className="py-16 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="grid lg:grid-cols-12 gap-10 items-start">
-                {/* Left: Service Coverage Box */}
-                <div className="lg:col-span-5 bg-gradient-to-br from-[#02083D] to-[#002EE6] rounded-3xl p-8 text-white shadow-xl">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-xs font-semibold mb-4">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400" />
-                    KZN Coverage
+            <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="space-y-5">
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                  <div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#002EE6]">Common Questions</span>
+                    <h2 className="text-3xl font-extrabold text-[#02083D] mt-1">Frequently Asked Questions</h2>
                   </div>
-                  <h2 className="text-2xl sm:text-3xl font-extrabold leading-tight">
-                    Based in Queensburgh. Serving Greater KZN.
-                  </h2>
-                  <p className="text-blue-100 text-sm mt-3 leading-relaxed">
-                    Strategically located at <strong className="text-white">Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 (Above Toms Hardware)</strong>{' '}
-                    for convenient access to residential homes and commercial hubs across KZN.
-                  </p>
-
-                  <div className="flex flex-wrap gap-2 mt-6">
-                    {SERVICE_AREAS.map((area) => (
-                      <span
-                        key={area}
-                        className="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-white text-xs font-semibold"
-                      >
-                        {area}
-                      </span>
-                    ))}
-                  </div>
-
-                  <div className="mt-7 pt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
-                    <div>
-                      <span className="block text-[11px] uppercase tracking-wider text-blue-200">
-                        Need an electrician in your suburb?
-                      </span>
-                      <span className="font-bold text-base">Call 031 464 5099</span>
-                    </div>
-                    <button
-                      onClick={() => navigateTo('contact')}
-                      className="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-[#02083D] font-extrabold text-xs transition-colors"
-                    >
-                      Check Availability →
-                    </button>
-                  </div>
+                  <button onClick={() => navigateTo('faqs')} className="inline-flex items-center gap-1.5 text-sm font-bold text-[#002EE6] hover:text-[#02083D]">Read All FAQs <ArrowRight className="w-4 h-4" /></button>
                 </div>
-
-                {/* Right: Interactive FAQ Preview */}
-                <div className="lg:col-span-7 space-y-5">
-                  <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-                    <div>
-                      <span className="text-xs font-bold uppercase tracking-wider text-[#002EE6]">
-                        Common Questions
-                      </span>
-                      <h2 className="text-3xl font-extrabold text-[#02083D] mt-1">
-                        Frequently Asked Questions
-                      </h2>
-                    </div>
-                    <button
-                      onClick={() => navigateTo('faqs')}
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-[#002EE6] hover:text-[#02083D]"
-                    >
-                      Read All FAQs
-                      <ArrowRight className="w-4 h-4" />
-                    </button>
-                  </div>
-
-                  <div className="space-y-3">
-                    {FAQS_DATA.slice(0, 3).map((faq, idx) => {
-                      const isOpen = homeFaqIndex === idx;
-                      return (
-                        <div
-                          key={idx}
-                          className={`rounded-2xl border transition-all ${
-                            isOpen
-                              ? 'border-blue-300 bg-blue-50/35 shadow-xs'
-                              : 'border-slate-200 bg-white'
-                          }`}
-                        >
-                          <button
-                            onClick={() => setHomeFaqIndex(isOpen ? -1 : idx)}
-                            className="w-full px-5 py-4 text-left flex items-center justify-between gap-4"
-                          >
-                            <span className="font-bold text-[#02083D] text-sm sm:text-base">
-                              {faq.question}
-                            </span>
-                            {isOpen ? (
-                              <ChevronUp className="w-5 h-5 text-[#002EE6] shrink-0" />
-                            ) : (
-                              <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />
-                            )}
-                          </button>
-                          {isOpen && (
-                            <div className="px-5 pb-4 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
-                              {faq.answer}
-                            </div>
-                          )}
-                        </div>
-                      );
-                    })}
-                  </div>
-
-                  <div className="pt-1">
-                    <button
-                      onClick={() => navigateTo('faqs')}
-                      className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-100 hover:bg-blue-50 text-[#02083D] hover:text-[#002EE6] font-bold text-sm transition-colors"
-                    >
-                      <HelpCircle className="w-4 h-4 text-[#002EE6]" />
-                      View All Frequently Asked Questions
-                      <ArrowRight className="w-4 h-4" />
-                    </button>
-                  </div>
+                <div className="space-y-3">
+                  {FAQS_DATA.slice(0, 3).map((faq, idx) => {
+                    const isOpen = homeFaqIndex === idx;
+                    return (
+                      <div key={idx} className={`rounded-2xl border transition-all ${
+                        isOpen ? 'border-blue-300 bg-blue-50/35 shadow-xs' : 'border-slate-200 bg-white'
+                      }`}>
+                        <button onClick={() => setHomeFaqIndex(isOpen ? -1 : idx)} className="w-full px-5 py-4 text-left flex items-center justify-between gap-4">
+                          <span className="font-bold text-[#02083D] text-sm sm:text-base">{faq.question}</span>
+                          {isOpen ? <ChevronUp className="w-5 h-5 text-[#002EE6] shrink-0" /> : <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />}
+                        </button>
+                        {isOpen && <div className="px-5 pb-4 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">{faq.answer}</div>}
+                      </div>
+                    );
+                  })}
+                </div>
+                <div className="pt-1">
+                  <button onClick={() => navigateTo('faqs')} className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-100 hover:bg-blue-50 text-[#02083D] hover:text-[#002EE6] font-bold text-sm transition-colors"><HelpCircle className="w-4 h-4 text-[#002EE6]" /> View All Frequently Asked Questions <ArrowRight className="w-4 h-4" /></button>
                 </div>
               </div>
             </div>
