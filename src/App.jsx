@@ -297,7 +297,7 @@ const PORTFOLIO_SLOTS = [
   {
     slotNumber: '06',
     title: 'Stardell Electrical Team / Service Vehicle',
-    area: 'Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092',
+    area: 'Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 — ABOVE TOMS HARDWARE',
     category: 'Company',
     instruction:
       'Replace with an authentic team portrait or branded Stardell Electrical vehicle photo.',
@@ -308,7 +308,7 @@ const FAQS_DATA = [
   {
     question: 'Which areas in KZN does Stardell Electrical service?',
     answer:
-      'We are based at 59 Carrick Road in the Queensburgh / Malvern / Cavendish area and service residential and commercial clients across Queensburgh and surrounding KZN suburbs. Contact us to confirm call-out availability for your specific suburb.',
+      'We are based at Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 (above Toms Hardware) and service residential and commercial clients across KZN. Contact us to confirm call-out availability for your specific suburb.',
     verified: true,
   },
   {
