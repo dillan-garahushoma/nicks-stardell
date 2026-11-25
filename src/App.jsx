@@ -106,7 +106,7 @@ const SERVICES_DATA = [
     shortDesc:
       'Complete new-build residential wiring, partial home rewiring, plug point additions, and dedicated appliance circuits.',
     fullDesc:
-      'Safe, SANS-compliant electrical installations for houses, townhouses, and apartments across Queensburgh, Malvern, and greater Durban. From adding extra wall sockets to full property rewires.',
+      'Safe, SANS-compliant electrical installations for houses, townhouses, and apartments across Queensburgh, Malvern, and greater KZN. From adding extra wall sockets to full property rewires.',
     image:
       'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80',
     icon: HomeIcon,
@@ -196,7 +196,7 @@ const SERVICES_DATA = [
     shortDesc:
       'Reliable electrical maintenance, office lighting upgrades, three-phase checks, and distribution repairs for local businesses.',
     fullDesc:
-      'Supporting shops, offices, workshops, and commercial premises in Queensburgh and surrounding Durban industrial hubs with dependable electrical installations and preventative maintenance.',
+      'Supporting shops, offices, workshops, and commercial premises in Queensburgh and surrounding KZN industrial hubs with dependable electrical installations and preventative maintenance.',
     image:
       'https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=900&q=80',
     icon: Building2,
@@ -213,7 +213,7 @@ const PORTFOLIO_SLOTS = [
   {
     slotNumber: '01',
     title: 'Residential DB Board Upgrade',
-    area: 'Queensburgh, Durban',
+    area: 'Queensburgh, KZN',
     category: 'Residential',
     instruction:
       'Replace with real before/after photograph of a completed distribution board installation.',
@@ -221,7 +221,7 @@ const PORTFOLIO_SLOTS = [
   {
     slotNumber: '02',
     title: 'COC Inspection & Compliance Rectification',
-    area: 'Malvern, Durban',
+    area: 'Malvern, KZN',
     category: 'Compliance',
     instruction:
       'Replace with approved client photo showing testing equipment or neat compliant board wiring.',
@@ -237,7 +237,7 @@ const PORTFOLIO_SLOTS = [
   {
     slotNumber: '04',
     title: 'Exterior Security & Perimeter Floodlights',
-    area: 'Greater Durban',
+    area: 'Greater KZN',
     category: 'Residential',
     instruction:
       'Replace with real photo of outdoor weatherproof conduit and security lighting.',
@@ -262,9 +262,9 @@ const PORTFOLIO_SLOTS = [
 
 const FAQS_DATA = [
   {
-    question: 'Which areas in Durban does Stardell Electrical service?',
+    question: 'Which areas in KZN does Stardell Electrical service?',
     answer:
-      'We are based at 59 Carrick Road in the Queensburgh / Malvern / Cavendish area and service residential and commercial clients across Queensburgh and surrounding Durban suburbs. Contact us to confirm call-out availability for your specific suburb.',
+      'We are based at 59 Carrick Road in the Queensburgh / Malvern / Cavendish area and service residential and commercial clients across Queensburgh and surrounding KZN suburbs. Contact us to confirm call-out availability for your specific suburb.',
     verified: true,
   },
   {
@@ -304,7 +304,7 @@ const SERVICE_AREAS = [
   'Hillary',
   'Yellowwood Park',
   'Pinetown & Westville',
-  'Durban Central & South',
+  'KZN Central & South',
 ];
 
 export default function App() {
@@ -329,7 +329,7 @@ export default function App() {
 
   // Set page title and dynamic SVG favicon matching the uploaded Star-A logo
   useEffect(() => {
-    document.title = 'Stardell Electrical | Queensburgh & Durban Electrical Contractors';
+    document.title = 'Stardell Electrical | Queensburgh & KZN Electrical Contractors';
     const svgFavicon = `
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 192">
         <polygon points="100,6 124,74 195,74 138,116 159,185 100,143 41,185 62,116 5,74 76,74" fill="#002EE6" stroke="#02083D" stroke-width="6"/>
@@ -446,7 +446,7 @@ export default function App() {
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-[#002EE6]" />
-              59 Carrick Road, Queensburgh / Malvern, Durban
+              59 Carrick Road, Queensburgh / Malvern, KZN
             </span>
             <span className="flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
@@ -488,7 +488,7 @@ export default function App() {
                 STARDELL <span className="text-[#002EE6]">ELECTRICAL</span>
               </span>
               <span className="block text-[11px] font-semibold tracking-wider text-slate-500 uppercase mt-1">
-                Electrical Contractors • Durban
+                Electrical Contractors • KZN
               </span>
             </div>
           </button>
@@ -588,12 +588,12 @@ export default function App() {
                 <div className="lg:col-span-7 space-y-6">
                   <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 shadow-xs text-xs sm:text-sm font-semibold text-[#02083D]">
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Queensburgh • Malvern • Cavendish • Greater Durban
+                    Queensburgh • Malvern • Cavendish • Greater KZN
                   </div>
 
                   <h1 className="text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-[#02083D] leading-[1.1]">
                     Safe, Compliant &amp; Dependable{' '}
-                    <span className="text-[#002EE6]">Electrical Services</span> in Durban.
+                    <span className="text-[#002EE6]">Electrical Services</span> in KZN.
                   </h1>
 
                   <p className="text-lg text-slate-600 max-w-2xl leading-relaxed">
@@ -681,7 +681,7 @@ export default function App() {
 
                       <div className="absolute bottom-4 left-5 right-5 text-white">
                         <p className="text-xs font-semibold uppercase tracking-wider text-emerald-300">
-                          Local Durban Electrical Contractors
+                          Local KZN Electrical Contractors
                         </p>
                         <p className="text-lg font-bold mt-0.5">
                           59 Carrick Road, Queensburgh / Malvern
@@ -730,7 +730,7 @@ export default function App() {
               {[
                 {
                   icon: MapPin,
-                  title: 'Locally Based in Durban',
+                  title: 'Locally Based in KZN',
                   desc: 'Operating from 59 Carrick Road serving Queensburgh, Malvern & Cavendish.',
                   accent: 'blue',
                 },
@@ -790,7 +790,7 @@ export default function App() {
                     About Stardell Electrical
                   </div>
                   <h2 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] leading-tight">
-                    Trusted Local Electrical Craftsmanship in Queensburgh &amp; Durban
+                    Trusted Local Electrical Craftsmanship in Queensburgh &amp; KZN
                   </h2>
                   <p className="text-slate-600 text-base leading-relaxed">
                     Stardell Electrical provides dependable electrical installations, fault diagnostics,
@@ -847,7 +847,7 @@ export default function App() {
                         </div>
                       </div>
                       <span className="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
-                        Durban Local
+                        KZN Local
                       </span>
                     </div>
 
@@ -900,7 +900,7 @@ export default function App() {
                   </h2>
                   <p className="text-slate-600 mt-2 max-w-2xl">
                     Comprehensive electrical solutions for homeowners, property managers, and
-                    businesses across Queensburgh and greater Durban.
+                    businesses across Queensburgh and greater KZN.
                   </p>
                 </div>
                 <button
@@ -992,7 +992,7 @@ export default function App() {
                   </h2>
                   <p className="text-slate-600 mt-2 max-w-2xl">
                     We never publish stock or fabricated project claims. Below is how Stardell
-                    Electrical’s verified Durban installations will be showcased once you supply
+                    Electrical’s verified KZN installations will be showcased once you supply
                     your approved job photos.
                   </p>
                 </div>
@@ -1072,14 +1072,14 @@ export default function App() {
                 <div className="lg:col-span-5 bg-gradient-to-br from-[#02083D] to-[#002EE6] rounded-3xl p-8 text-white shadow-xl">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-xs font-semibold mb-4">
                     <span className="w-2 h-2 rounded-full bg-emerald-400" />
-                    Durban Coverage
+                    KZN Coverage
                   </div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold leading-tight">
-                    Based in Queensburgh. Serving Greater Durban.
+                    Based in Queensburgh. Serving Greater KZN.
                   </h2>
                   <p className="text-blue-100 text-sm mt-3 leading-relaxed">
                     Strategically located at <strong className="text-white">59 Carrick Road</strong>{' '}
-                    for convenient access to residential homes and commercial hubs across Durban.
+                    for convenient access to residential homes and commercial hubs across KZN.
                   </p>
 
                   <div className="flex flex-wrap gap-2 mt-6">
@@ -1189,7 +1189,7 @@ export default function App() {
                     Fast Quotes &amp; Direct Assistance
                   </div>
                   <h2 className="text-3xl sm:text-4xl font-extrabold text-[#02083D]">
-                    Need an Electrician in Queensburgh or Durban?
+                    Need an Electrician in Queensburgh or KZN?
                   </h2>
                   <p className="text-slate-600 text-base">
                     Contact Stardell Electrical today for a straightforward quotation, fault
@@ -1247,12 +1247,12 @@ export default function App() {
                   About Stardell Electrical
                 </div>
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] leading-tight">
-                  Dedicated Electrical Contractors Serving Queensburgh &amp; Greater Durban
+                  Dedicated Electrical Contractors Serving Queensburgh &amp; Greater KZN
                 </h1>
                 <p className="text-slate-600 text-base leading-relaxed">
                   Stardell Electrical provides reliable residential and commercial electrical
                   services from our base at <strong>59 Carrick Road</strong> in the
-                  Queensburgh / Malvern / Cavendish area of Durban, KwaZulu-Natal.
+                  Queensburgh / Malvern / Cavendish area of KZN, KwaZulu-Natal.
                 </p>
                 <p className="text-slate-600 text-base leading-relaxed">
                   Whether troubleshooting a tripping distribution board, wiring a new renovation, or
@@ -1300,7 +1300,7 @@ export default function App() {
                   <div className="bg-slate-900 text-white p-6 flex items-center justify-between gap-4">
                     <div>
                       <span className="text-xs uppercase tracking-wider text-emerald-400 font-semibold">
-                        Durban Service Hub
+                        KZN Service Hub
                       </span>
                       <p className="font-bold text-base mt-0.5">
                         59 Carrick Road, Queensburgh / Malvern
@@ -1331,7 +1331,7 @@ export default function App() {
                   badge: 'Client Trust',
                 },
                 {
-                  title: 'Local Durban Accountability',
+                  title: 'Local KZN Accountability',
                   desc: 'As a Queensburgh-based electrical business, our reputation relies on dependable follow-through and tidy workmanship.',
                   badge: 'Local Presence',
                 },
@@ -1557,7 +1557,7 @@ export default function App() {
               </h1>
               <p className="text-slate-600 mt-3 text-base">
                 Answers to common questions about quotations, call-outs, and electrical compliance in
-                Durban.
+                KZN.
               </p>
             </div>
 
@@ -1702,7 +1702,7 @@ export default function App() {
                         Location
                       </span>
                       <p className="text-sm font-bold text-[#02083D]">
-                        59 Carrick Road, Queensburgh / Malvern, Durban, KZN
+                        59 Carrick Road, Queensburgh / Malvern, KZN, KZN
                       </p>
                     </div>
                   </div>
@@ -1726,8 +1726,8 @@ export default function App() {
                 {/* Embedded Google Maps Frame */}
                 <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
                   <iframe
-                    title="Stardell Electrical Location - 59 Carrick Road Queensburgh Durban"
-                    src="https://www.google.com/maps?q=59%20Carrick%20Road%2C%20Queensburgh%2C%20Durban&output=embed"
+                    title="Stardell Electrical Location - 59 Carrick Road Queensburgh KZN"
+                    src="https://www.google.com/maps?q=59%20Carrick%20Road%2C%20Queensburgh%2C%20KZN&output=embed"
                     className="w-full h-60 border-0"
                     loading="lazy"
                   />
@@ -1749,7 +1749,7 @@ export default function App() {
                         Thank you, <strong>{quoteForm.fullName || 'Client'}</strong>. In the live
                         website, this quotation request for{' '}
                         <strong>{quoteForm.serviceType}</strong> in{' '}
-                        <strong>{quoteForm.suburb || 'Durban'}</strong> routes directly to{' '}
+                        <strong>{quoteForm.suburb || 'KZN'}</strong> routes directly to{' '}
                         <strong>info@stardell.co.za</strong>.
                       </p>
                       <button
@@ -1927,7 +1927,7 @@ export default function App() {
                 </div>
               </div>
               <p className="text-sm text-blue-200 leading-relaxed">
-                Electrical contractors serving Queensburgh, Malvern, Cavendish, and greater Durban.
+                Electrical contractors serving Queensburgh, Malvern, Cavendish, and greater KZN.
               </p>
             </div>
 
@@ -1981,7 +1981,7 @@ export default function App() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span>59 Carrick Road, Queensburgh / Malvern, Durban</span>
+                  <span>59 Carrick Road, Queensburgh / Malvern, KZN</span>
                 </li>
               </ul>
             </div>
