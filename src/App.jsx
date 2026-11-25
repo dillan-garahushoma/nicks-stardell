@@ -513,14 +513,6 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 lg:pt-16 lg:pb-18">
               <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
                 <div className="lg:col-span-7 flex flex-col justify-center">
-                  <div className="flex flex-wrap items-center justify-between gap-3 mb-7">
-                    <div className="inline-flex items-center gap-3 border border-blue-200 bg-blue-50/60 px-3.5 py-2">
-                      <span className="h-2 w-2 bg-[#002EE6]" />
-                      <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#002EE6]">Electrical Contractors · KwaZulu-Natal</span>
-                    </div>
-                    <span className="text-xs font-semibold tracking-wide text-slate-500">QUEENSBURGH · MALVERN · KZN</span>
-                  </div>
-
                   <h1 className="max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#02083D] leading-[1.04]">
                     Safe, Compliant &amp; Reliable <span className="text-[#002EE6]">Electrical Services</span> in KZN.
                   </h1>
