@@ -42,14 +42,14 @@ function StardellEmblemSvg({ className = 'w-10 h-10', animated = false }) {
       <polygon
         points="100,6 124,74 195,74 138,116 159,185 100,143 41,185 62,116 5,74 76,74"
         fill="#002EE6"
-        stroke="#02083D"
+        stroke="#10263D"
         strokeWidth="6"
         strokeLinejoin="miter"
       />
       <path
         d="M100 54 L63 148 L80 148 L89 124 L111 124 L120 148 L137 148 Z M94 109 L100 91 L106 109 Z"
         fill="#FFFFFF"
-        stroke="#02083D"
+        stroke="#10263D"
         strokeWidth="3.5"
         strokeLinejoin="miter"
       />
@@ -285,8 +285,8 @@ export default function App() {
     document.title = 'Stardell Electrical | Queensburgh & KZN Electrical Contractors';
     const svgFavicon = `
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 192">
-        <polygon points="100,6 124,74 195,74 138,116 159,185 100,143 41,185 62,116 5,74 76,74" fill="#002EE6" stroke="#02083D" stroke-width="6"/>
-        <path d="M100 54 L63 148 L80 148 L89 124 L111 124 L120 148 L137 148 Z M94 109 L100 91 L106 109 Z" fill="#FFFFFF" stroke="#02083D" stroke-width="3.5"/>
+        <polygon points="100,6 124,74 195,74 138,116 159,185 100,143 41,185 62,116 5,74 76,74" fill="#002EE6" stroke="#10263D" stroke-width="6"/>
+        <path d="M100 54 L63 148 L80 148 L89 124 L111 124 L120 148 L137 148 Z M94 109 L100 91 L106 109 Z" fill="#FFFFFF" stroke="#10263D" stroke-width="3.5"/>
       </svg>
     `.trim();
     const encoded = 'data:image/svg+xml,' + encodeURIComponent(svgFavicon);
@@ -333,7 +333,7 @@ export default function App() {
     'https://wa.me/27314645099?text=Hi%20Stardell%20Electrical%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20electrical%20work.';
 
   return (
-    <div className="site-shell min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-700 selection:text-white">
+    <div className="site-shell min-h-screen bg-white text-slate-900 font-sans selection:bg-[#123B63] selection:text-white">
       {/* Custom Keyframes & Viewport Breathing Styles */}
       <style>{`
         @keyframes emblemFloat {
@@ -372,7 +372,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between">
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-[#002EE6]" />
+              <MapPin className="w-3.5 h-3.5 text-[#123B63]" />
               Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 — ABOVE TOMS HARDWARE
             </span>
             <span className="flex items-center gap-1.5">
@@ -383,14 +383,14 @@ export default function App() {
           <div className="flex items-center gap-6">
             <a
               href="mailto:info@stardell.co.za"
-              className="flex items-center gap-1.5 hover:text-[#002EE6] transition-colors font-medium"
+              className="flex items-center gap-1.5 hover:text-[#123B63] transition-colors font-medium"
             >
-              <Mail className="w-3.5 h-3.5 text-[#002EE6]" />
+              <Mail className="w-3.5 h-3.5 text-[#123B63]" />
               info@stardell.co.za
             </a>
             <a
               href="tel:0314645099"
-              className="flex items-center gap-1.5 font-semibold text-[#02083D] hover:text-[#002EE6] transition-colors"
+              className="flex items-center gap-1.5 font-semibold text-[#10263D] hover:text-[#123B63] transition-colors"
             >
               <Phone className="w-3.5 h-3.5 text-emerald-600" />
               031 464 5099
@@ -407,12 +407,12 @@ export default function App() {
             onClick={() => navigateTo('home')}
             className="flex items-center gap-3 text-left group focus:outline-none"
           >
-            <div className="w-12 h-12 rounded-xl bg-blue-50/70 border border-blue-100 flex items-center justify-center group-hover:scale-105 group-hover:shadow-md transition-all">
+            <div className="w-12 h-12 rounded-xl bg-[#EAF1F6] border border-[#EAF1F6] flex items-center justify-center group-hover:scale-105 group-hover:shadow-md transition-all">
               <StardellEmblemSvg className="w-9 h-9" />
             </div>
             <div>
-              <span className="block font-extrabold text-lg sm:text-xl tracking-tight text-[#02083D] leading-none">
-                STARDELL <span className="text-[#002EE6]">ELECTRICAL</span>
+              <span className="block font-extrabold text-lg sm:text-xl tracking-tight text-[#10263D] leading-none">
+                STARDELL <span className="text-[#123B63]">ELECTRICAL</span>
               </span>
               <span className="block text-[11px] font-semibold tracking-wider text-slate-500 uppercase mt-1">
                 Electrical Contractors • KZN
@@ -428,8 +428,8 @@ export default function App() {
                 onClick={() => navigateTo(item.id)}
                 className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-all ${
                   activePage === item.id
-                    ? 'bg-blue-50 text-[#002EE6]'
-                    : 'text-slate-600 hover:text-[#02083D] hover:bg-slate-50'
+                    ? 'bg-[#EAF1F6] text-[#123B63]'
+                    : 'text-slate-600 hover:text-[#10263D] hover:bg-slate-50'
                 }`}
               >
                 {item.label}
@@ -450,7 +450,7 @@ export default function App() {
             </a>
             <button
               onClick={() => navigateTo('contact')}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white text-sm font-bold shadow-sm transition-colors"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#123B63] hover:bg-[#10263D] text-white text-sm font-bold shadow-sm transition-colors"
             >
               Request a Quote
               <ArrowRight className="w-4 h-4" />
@@ -474,7 +474,7 @@ export default function App() {
                 onClick={() => navigateTo(item.id)}
                 className={`block w-full text-left px-4 py-3 rounded-xl text-base font-semibold ${
                   activePage === item.id
-                    ? 'bg-blue-50 text-[#002EE6]'
+                    ? 'bg-[#EAF1F6] text-[#123B63]'
                     : 'text-slate-700 hover:bg-slate-50'
                 }`}
               >
@@ -486,12 +486,12 @@ export default function App() {
                 href="tel:0314645099"
                 className="flex items-center justify-center gap-2 py-3 rounded-xl border border-slate-300 text-slate-800 font-bold text-sm"
               >
-                <Phone className="w-4 h-4 text-[#002EE6]" />
+                <Phone className="w-4 h-4 text-[#123B63]" />
                 031 464 5099
               </a>
               <button
                 onClick={() => navigateTo('contact')}
-                className="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#002EE6] text-white font-bold text-sm"
+                className="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#123B63] text-white font-bold text-sm"
               >
                 Get a Quote
               </button>
@@ -510,25 +510,25 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 lg:pt-16 lg:pb-18">
               <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
                 <div className="lg:col-span-7 flex flex-col justify-center">
-                  <h1 className="max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#02083D] leading-[1.04]">
-                    Safe, Compliant &amp; Reliable <span className="text-[#002EE6]">Electrical Services</span> in KZN.
+                  <h1 className="max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#10263D] leading-[1.04]">
+                    Safe, Compliant &amp; Reliable <span className="text-[#123B63]">Electrical Services</span> in KZN.
                   </h1>
 
-                  <div className="mt-7 border-l-[3px] border-[#002EE6] pl-5">
+                  <div className="mt-7 border-l-[3px] border-[#123B63] pl-5">
                     <p className="max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed">
                       Specialising in new solar equipment installation, inverter installation, generator installation, and earthing and lightning protection, alongside residential wiring, DB board upgrades, electrical fault finding, COC inspections, lighting, and commercial maintenance.
                     </p>
                   </div>
 
                   <div className="mt-8 flex flex-wrap gap-3">
-                    <button onClick={() => navigateTo('contact')} className="inline-flex items-center gap-3 bg-[#002EE6] hover:bg-[#02083D] text-white px-6 py-4 text-sm font-bold transition-colors">
+                    <button onClick={() => navigateTo('contact')} className="inline-flex items-center gap-3 bg-[#123B63] hover:bg-[#10263D] text-white px-6 py-4 text-sm font-bold transition-colors">
                       Request a Quotation <ArrowRight className="w-4 h-4" />
                     </button>
-                    <a href="tel:0314645099" className="inline-flex items-center gap-3 border border-slate-400 hover:border-[#002EE6] text-[#02083D] px-6 py-4 text-sm font-bold transition-colors">
-                      <Phone className="w-4 h-4 text-[#002EE6]" /> 031 464 5099
+                    <a href="tel:0314645099" className="inline-flex items-center gap-3 border border-slate-400 hover:border-[#123B63] text-[#10263D] px-6 py-4 text-sm font-bold transition-colors">
+                      <Phone className="w-4 h-4 text-[#123B63]" /> 031 464 5099
                     </a>
-                    <a href={whatsappUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 border border-slate-300 hover:border-[#002EE6] text-[#02083D] px-6 py-4 text-sm font-bold transition-colors">
-                      <MessageCircle className="w-4 h-4 text-[#002EE6]" /> WhatsApp
+                    <a href={whatsappUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 border border-slate-300 hover:border-[#123B63] text-[#10263D] px-6 py-4 text-sm font-bold transition-colors">
+                      <MessageCircle className="w-4 h-4 text-[#123B63]" /> WhatsApp
                     </a>
                   </div>
                 </div>
@@ -541,13 +541,13 @@ export default function App() {
                         alt="Detailed interior of an electrical control panel with organised circuits and connections"
                         className="absolute inset-0 w-full h-full object-cover"
                       />
-                      <div className="absolute inset-x-0 bottom-0 bg-[#02083D]/95 text-white grid grid-cols-2 divide-x divide-blue-800">
+                      <div className="absolute inset-x-0 bottom-0 bg-[#10263D]/95 text-white grid grid-cols-2 divide-x divide-blue-800">
                         <div className="px-4 py-4 sm:px-5">
-                          <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-blue-300">Service focus</span>
+                          <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-[#AFC3D4]">Service focus</span>
                           <span className="block mt-1 text-sm font-bold">Installations &amp; protection</span>
                         </div>
                         <div className="px-4 py-4 sm:px-5">
-                          <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-blue-300">Based in</span>
+                          <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-[#AFC3D4]">Based in</span>
                           <span className="block mt-1 text-sm font-bold">Queensburgh, KZN</span>
                         </div>
                       </div>
@@ -562,23 +562,23 @@ export default function App() {
           <section className="border-b border-slate-300">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-300">
               <div className="py-5 sm:px-5 lg:px-6">
-                <ShieldCheck className="w-5 h-5 text-[#002EE6] mb-3" />
-                <h2 className="text-sm font-bold text-[#02083D]">Safety-led work</h2>
+                <ShieldCheck className="w-5 h-5 text-[#123B63] mb-3" />
+                <h2 className="text-sm font-bold text-[#10263D]">Safety-led work</h2>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600">Electrical installations and maintenance with safety and compliance in focus.</p>
               </div>
               <div className="py-5 sm:px-5 lg:px-6">
-                <HomeIcon className="w-5 h-5 text-[#002EE6] mb-3" />
-                <h2 className="text-sm font-bold text-[#02083D]">Residential services</h2>
+                <HomeIcon className="w-5 h-5 text-[#123B63] mb-3" />
+                <h2 className="text-sm font-bold text-[#10263D]">Residential services</h2>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600">Electrical work for homes, renovations and property maintenance.</p>
               </div>
               <div className="py-5 sm:px-5 lg:px-6">
-                <Building2 className="w-5 h-5 text-[#002EE6] mb-3" />
-                <h2 className="text-sm font-bold text-[#02083D]">Commercial services</h2>
+                <Building2 className="w-5 h-5 text-[#123B63] mb-3" />
+                <h2 className="text-sm font-bold text-[#10263D]">Commercial services</h2>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600">Electrical installations and maintenance for business premises.</p>
               </div>
               <div className="py-5 sm:px-5 lg:px-6">
-                <PhoneCall className="w-5 h-5 text-[#002EE6] mb-3" />
-                <h2 className="text-sm font-bold text-[#02083D]">Direct enquiries</h2>
+                <PhoneCall className="w-5 h-5 text-[#123B63] mb-3" />
+                <h2 className="text-sm font-bold text-[#10263D]">Direct enquiries</h2>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600">Speak to Stardell about quotations, inspections and electrical work.</p>
               </div>
             </div>
@@ -589,10 +589,10 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 grid lg:grid-cols-12 gap-10 lg:gap-16">
               <div className="lg:col-span-4">
                 <div className="flex items-center gap-3 mb-5">
-                  <span className="h-px w-10 bg-[#002EE6]" />
-                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">About Stardell</span>
+                  <span className="h-px w-10 bg-[#123B63]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#123B63]">About Stardell</span>
                 </div>
-                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Electrical contracting built on safe, reliable work.</h2>
+                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#10263D]">Electrical contracting built on safe, reliable work.</h2>
               </div>
               <div className="lg:col-span-5">
                 <p className="text-base leading-relaxed text-slate-600">
@@ -606,21 +606,21 @@ export default function App() {
                     'Earthing and lightning protection',
                   ].map((point) => (
                     <div key={point} className="flex items-start gap-3 border-t border-slate-300 pt-3">
-                      <CheckCircle2 className="w-4 h-4 text-[#002EE6] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-4 h-4 text-[#123B63] shrink-0 mt-0.5" />
                       <span className="text-sm font-medium text-slate-700">{point}</span>
                     </div>
                   ))}
                 </div>
-                <button onClick={() => navigateTo('about')} className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6] hover:text-[#02083D]">
+                <button onClick={() => navigateTo('about')} className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#123B63] hover:text-[#10263D]">
                   More about Stardell <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
               <div className="lg:col-span-3">
                 <div className="blueprint-panel h-full border border-slate-300 p-6 flex flex-col justify-between">
                   <div>
-                    <Award className="w-7 h-7 text-[#002EE6]" />
+                    <Award className="w-7 h-7 text-[#123B63]" />
                     <p className="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Professional credential</p>
-                    <h3 className="mt-2 text-xl font-extrabold text-[#02083D]">Master Electrical Licence</h3>
+                    <h3 className="mt-2 text-xl font-extrabold text-[#10263D]">Master Electrical Licence</h3>
                   </div>
                   <p className="mt-8 pt-4 border-t border-slate-300 text-xs leading-relaxed text-slate-600">A professional credential held by Stardell Electrical.</p>
                 </div>
@@ -634,10 +634,10 @@ export default function App() {
               <div className="grid lg:grid-cols-12 gap-8 items-end mb-9">
                 <div className="lg:col-span-8">
                   <div className="flex items-center gap-3 mb-5">
-                    <span className="h-px w-10 bg-[#002EE6]" />
-                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Specialist installations</span>
+                    <span className="h-px w-10 bg-[#123B63]" />
+                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#123B63]">Specialist installations</span>
                   </div>
-                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.05] tracking-tight text-[#02083D]">Power, backup &amp; electrical protection.</h2>
+                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.05] tracking-tight text-[#10263D]">Power, backup &amp; electrical protection.</h2>
                 </div>
                 <p className="lg:col-span-4 text-sm leading-relaxed text-slate-600">The principal installation services offered by Stardell Electrical, set out clearly by area of work.</p>
               </div>
@@ -648,13 +648,13 @@ export default function App() {
                     <article key={service.id} className="group bg-white flex flex-col">
                       <div className="relative aspect-[5/3] overflow-hidden border-b border-slate-200">
                         <img src={service.image} alt={service.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-                        <span className="absolute top-0 left-0 bg-white border-r border-b border-slate-300 px-3 py-2 text-xs font-bold text-[#02083D]">0{index + 1}</span>
+                        <span className="absolute top-0 left-0 bg-white border-r border-b border-slate-300 px-3 py-2 text-xs font-bold text-[#10263D]">0{index + 1}</span>
                       </div>
                       <div className="p-5 sm:p-6 flex flex-col flex-1">
-                        <IconComponent className="w-5 h-5 text-[#002EE6] mb-4" />
-                        <h3 className="text-lg font-extrabold leading-tight text-[#02083D]">{service.title}</h3>
+                        <IconComponent className="w-5 h-5 text-[#123B63] mb-4" />
+                        <h3 className="text-lg font-extrabold leading-tight text-[#10263D]">{service.title}</h3>
                         <p className="mt-3 text-sm text-slate-600 leading-relaxed flex-1">{service.shortDesc}</p>
-                        <button onClick={() => navigateTo('contact', service.title)} className="mt-6 pt-4 border-t border-slate-300 flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wide text-[#002EE6] text-left">
+                        <button onClick={() => navigateTo('contact', service.title)} className="mt-6 pt-4 border-t border-slate-300 flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wide text-[#123B63] text-left">
                           Enquire about this service <ArrowRight className="w-4 h-4 shrink-0" />
                         </button>
                       </div>
@@ -671,10 +671,10 @@ export default function App() {
               <div className="grid lg:grid-cols-12 gap-8 items-end mb-8">
                 <div className="lg:col-span-8">
                   <div className="flex items-center gap-3 mb-5">
-                    <span className="h-px w-10 bg-[#002EE6]" />
-                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Additional services</span>
+                    <span className="h-px w-10 bg-[#123B63]" />
+                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#123B63]">Additional services</span>
                   </div>
-                  <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Electrical work for homes and businesses.</h2>
+                  <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#10263D]">Electrical work for homes and businesses.</h2>
                 </div>
                 <p className="lg:col-span-4 text-sm leading-relaxed text-slate-600">Explore the wider range of electrical maintenance, repair and compliance services.</p>
               </div>
@@ -685,16 +685,16 @@ export default function App() {
                     <button key={service.id} onClick={() => navigateTo('contact', service.title)} className="w-full group py-5 grid grid-cols-[34px_1fr_auto] sm:grid-cols-[42px_1.1fr_1.5fr_auto] gap-3 sm:gap-6 items-center text-left hover:bg-slate-50 transition-colors">
                       <span className="text-xs font-bold text-slate-400">0{index + 1}</span>
                       <span className="flex items-center gap-3 min-w-0">
-                        <IconComponent className="w-5 h-5 text-[#002EE6] shrink-0" />
-                        <span className="font-bold text-sm sm:text-base text-[#02083D]">{service.title}</span>
+                        <IconComponent className="w-5 h-5 text-[#123B63] shrink-0" />
+                        <span className="font-bold text-sm sm:text-base text-[#10263D]">{service.title}</span>
                       </span>
                       <span className="hidden sm:block text-sm leading-relaxed text-slate-500">{service.shortDesc}</span>
-                      <ArrowRight className="w-4 h-4 text-[#002EE6] group-hover:translate-x-1 transition-transform" />
+                      <ArrowRight className="w-4 h-4 text-[#123B63] group-hover:translate-x-1 transition-transform" />
                     </button>
                   );
                 })}
               </div>
-              <button onClick={() => navigateTo('services')} className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6] hover:text-[#02083D]">
+              <button onClick={() => navigateTo('services')} className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-[#123B63] hover:text-[#10263D]">
                 View all service details <ArrowRight className="w-4 h-4" />
               </button>
             </div>
@@ -705,17 +705,17 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8">
                 <div className="flex items-center gap-3 mb-5">
-                  <span className="h-px w-10 bg-[#002EE6]" />
-                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Safety &amp; compliance</span>
+                  <span className="h-px w-10 bg-[#123B63]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#123B63]">Safety &amp; compliance</span>
                 </div>
-                <h2 className="max-w-3xl text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Electrical safety is central to every installation.</h2>
+                <h2 className="max-w-3xl text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#10263D]">Electrical safety is central to every installation.</h2>
                 <p className="mt-4 max-w-3xl text-slate-600 leading-relaxed">From electrical inspections and Certificates of Compliance enquiries to earthing and lightning protection, Stardell provides services focused on electrical safety and applicable standards.</p>
               </div>
-              <div className="lg:col-span-4 border-l-2 border-[#002EE6] pl-6">
-                <ShieldCheck className="w-7 h-7 text-[#002EE6] mb-4" />
-                <h3 className="text-lg font-extrabold text-[#02083D]">Compliance enquiries</h3>
+              <div className="lg:col-span-4 border-l-2 border-[#123B63] pl-6">
+                <ShieldCheck className="w-7 h-7 text-[#123B63] mb-4" />
+                <h3 className="text-lg font-extrabold text-[#10263D]">Compliance enquiries</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">Discuss COC inspections, electrical testing and protection requirements.</p>
-                <button onClick={() => navigateTo('services')} className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6]">Explore services <ArrowRight className="w-4 h-4" /></button>
+                <button onClick={() => navigateTo('services')} className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#123B63]">Explore services <ArrowRight className="w-4 h-4" /></button>
               </div>
             </div>
           </section>
@@ -725,12 +725,12 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 grid lg:grid-cols-12 gap-10">
               <div className="lg:col-span-4">
                 <div className="flex items-center gap-3 mb-5">
-                  <span className="h-px w-10 bg-[#002EE6]" />
-                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Information</span>
+                  <span className="h-px w-10 bg-[#123B63]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#123B63]">Information</span>
                 </div>
-                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight text-[#02083D]">Frequently asked questions.</h2>
+                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight text-[#10263D]">Frequently asked questions.</h2>
                 <p className="mt-4 text-sm leading-relaxed text-slate-600">Answers to common questions about electrical work, inspections and quotations.</p>
-                <button onClick={() => navigateTo('faqs')} className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6]">All FAQs <ArrowRight className="w-4 h-4" /></button>
+                <button onClick={() => navigateTo('faqs')} className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#123B63]">All FAQs <ArrowRight className="w-4 h-4" /></button>
               </div>
               <div className="lg:col-span-8 border-t border-slate-300">
                 {FAQS_DATA.slice(0, 4).map((faq, idx) => {
@@ -738,8 +738,8 @@ export default function App() {
                   return (
                     <div key={idx} className="border-b border-slate-300">
                       <button onClick={() => setHomeFaqIndex(isOpen ? -1 : idx)} className="w-full py-5 flex items-center justify-between gap-5 text-left">
-                        <span className="font-bold text-[#02083D]">{faq.question}</span>
-                        {isOpen ? <ChevronUp className="w-5 h-5 text-[#002EE6] shrink-0" /> : <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />}
+                        <span className="font-bold text-[#10263D]">{faq.question}</span>
+                        {isOpen ? <ChevronUp className="w-5 h-5 text-[#123B63] shrink-0" /> : <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />}
                       </button>
                       {isOpen && <div className="pb-5 pr-8 text-sm leading-relaxed text-slate-600">{faq.answer}</div>}
                     </div>
@@ -754,22 +754,22 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
               <div className="max-w-3xl">
                 <div className="flex items-center gap-3 mb-5">
-                  <span className="h-px w-10 bg-[#002EE6]" />
-                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Contact Stardell Electrical</span>
+                  <span className="h-px w-10 bg-[#123B63]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#123B63]">Contact Stardell Electrical</span>
                 </div>
-                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Discuss your electrical requirements.</h2>
+                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#10263D]">Discuss your electrical requirements.</h2>
                 <p className="mt-4 text-slate-600 leading-relaxed">Provide a few details about the work you need. Stardell Electrical can then follow up with you about your quotation.</p>
               </div>
 
               <div className="mt-9 border border-slate-300">
                 {quoteSubmitted ? (
                   <div className="p-8 sm:p-12 text-center">
-                    <CheckCircle2 className="w-10 h-10 text-[#002EE6] mx-auto" />
-                    <h3 className="mt-4 text-2xl font-extrabold text-[#02083D]">Quotation request prepared</h3>
+                    <CheckCircle2 className="w-10 h-10 text-[#123B63] mx-auto" />
+                    <h3 className="mt-4 text-2xl font-extrabold text-[#10263D]">Quotation request prepared</h3>
                     <p className="mt-3 max-w-xl mx-auto text-sm leading-relaxed text-slate-600">
                       Thank you, <strong>{quoteForm.fullName || 'Client'}</strong>. Your enquiry details are ready. This demo form does not transmit submissions; the live website will need an email or backend integration to deliver requests to Stardell.
                     </p>
-                    <button onClick={() => setQuoteSubmitted(false)} className="mt-6 inline-flex items-center gap-2 border border-slate-400 px-5 py-3 text-sm font-bold text-[#02083D] hover:border-[#002EE6] hover:text-[#002EE6] transition-colors">
+                    <button onClick={() => setQuoteSubmitted(false)} className="mt-6 inline-flex items-center gap-2 border border-slate-400 px-5 py-3 text-sm font-bold text-[#10263D] hover:border-[#123B63] hover:text-[#123B63] transition-colors">
                       Submit another enquiry <ArrowRight className="w-4 h-4" />
                     </button>
                   </div>
@@ -777,7 +777,7 @@ export default function App() {
                   <form onSubmit={handleQuoteSubmit} className="p-6 sm:p-9 lg:p-10">
                     <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-6 border-b border-slate-300">
                       <div>
-                        <h3 className="text-xl font-extrabold text-[#02083D]">Request a quotation</h3>
+                        <h3 className="text-xl font-extrabold text-[#10263D]">Request a quotation</h3>
                         <p className="mt-1 text-sm text-slate-500">Fields marked with * are required.</p>
                       </div>
                       <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">Stardell Electrical · KZN</span>
@@ -786,30 +786,30 @@ export default function App() {
                     <div className="grid md:grid-cols-2 gap-x-8 gap-y-6 mt-7">
                       <div>
                         <label htmlFor="home-quote-name" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Full name *</label>
-                        <input id="home-quote-name" type="text" required autoComplete="name" placeholder="Your full name" value={quoteForm.fullName} onChange={(e) => setQuoteForm({ ...quoteForm, fullName: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                        <input id="home-quote-name" type="text" required autoComplete="name" placeholder="Your full name" value={quoteForm.fullName} onChange={(e) => setQuoteForm({ ...quoteForm, fullName: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#10263D] placeholder:text-slate-400 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none" />
                       </div>
                       <div>
                         <label htmlFor="home-quote-phone" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Phone / WhatsApp number *</label>
-                        <input id="home-quote-phone" type="tel" required autoComplete="tel" placeholder="e.g. 082 123 4567" value={quoteForm.phone} onChange={(e) => setQuoteForm({ ...quoteForm, phone: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                        <input id="home-quote-phone" type="tel" required autoComplete="tel" placeholder="e.g. 082 123 4567" value={quoteForm.phone} onChange={(e) => setQuoteForm({ ...quoteForm, phone: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#10263D] placeholder:text-slate-400 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none" />
                       </div>
                       <div>
                         <label htmlFor="home-quote-email" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Email address</label>
-                        <input id="home-quote-email" type="email" autoComplete="email" placeholder="you@example.co.za" value={quoteForm.email} onChange={(e) => setQuoteForm({ ...quoteForm, email: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                        <input id="home-quote-email" type="email" autoComplete="email" placeholder="you@example.co.za" value={quoteForm.email} onChange={(e) => setQuoteForm({ ...quoteForm, email: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#10263D] placeholder:text-slate-400 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none" />
                       </div>
                       <div>
                         <label htmlFor="home-quote-suburb" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Property suburb / area *</label>
-                        <input id="home-quote-suburb" type="text" required autoComplete="address-level2" placeholder="Where is the work required?" value={quoteForm.suburb} onChange={(e) => setQuoteForm({ ...quoteForm, suburb: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                        <input id="home-quote-suburb" type="text" required autoComplete="address-level2" placeholder="Where is the work required?" value={quoteForm.suburb} onChange={(e) => setQuoteForm({ ...quoteForm, suburb: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#10263D] placeholder:text-slate-400 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none" />
                       </div>
                       <div>
                         <label htmlFor="home-quote-service" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Electrical service needed *</label>
-                        <select id="home-quote-service" required value={quoteForm.serviceType} onChange={(e) => setQuoteForm({ ...quoteForm, serviceType: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none">
+                        <select id="home-quote-service" required value={quoteForm.serviceType} onChange={(e) => setQuoteForm({ ...quoteForm, serviceType: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#10263D] focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none">
                           {SERVICES_DATA.map((service) => <option key={service.id} value={service.title}>{service.title}</option>)}
                           <option value="General Electrical Enquiry">General Electrical Enquiry</option>
                         </select>
                       </div>
                       <div>
                         <label htmlFor="home-quote-timeframe" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Timeframe *</label>
-                        <select id="home-quote-timeframe" required value={quoteForm.urgency} onChange={(e) => setQuoteForm({ ...quoteForm, urgency: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none">
+                        <select id="home-quote-timeframe" required value={quoteForm.urgency} onChange={(e) => setQuoteForm({ ...quoteForm, urgency: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#10263D] focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none">
                           <option value="Standard Quotation">Standard quotation</option>
                           <option value="Urgent Fault / Repair">Urgent fault / repair</option>
                           <option value="Property Transfer / COC">Property transfer / COC</option>
@@ -817,12 +817,12 @@ export default function App() {
                       </div>
                       <div className="md:col-span-2">
                         <label htmlFor="home-quote-description" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Description of work or electrical issue *</label>
-                        <textarea id="home-quote-description" rows={5} required placeholder="Describe the work required, the property, or the electrical issue..." value={quoteForm.description} onChange={(e) => setQuoteForm({ ...quoteForm, description: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none resize-y" />
+                        <textarea id="home-quote-description" rows={5} required placeholder="Describe the work required, the property, or the electrical issue..." value={quoteForm.description} onChange={(e) => setQuoteForm({ ...quoteForm, description: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#10263D] placeholder:text-slate-400 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none resize-y" />
                       </div>
                     </div>
 
                     <div className="mt-8 pt-6 border-t border-slate-300 flex justify-center">
-                      <button type="submit" className="inline-flex items-center justify-center gap-3 bg-[#002EE6] hover:bg-[#02083D] text-white px-7 py-4 text-sm font-bold transition-colors shrink-0">
+                      <button type="submit" className="inline-flex items-center justify-center gap-3 bg-[#123B63] hover:bg-[#10263D] text-white px-7 py-4 text-sm font-bold transition-colors shrink-0">
                         Submit quotation request <Send className="w-4 h-4" />
                       </button>
                     </div>
@@ -832,10 +832,10 @@ export default function App() {
               <div className="mt-6 border border-slate-300 bg-white">
                 <div className="px-5 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-slate-200">
                   <div>
-                    <h3 className="text-sm font-extrabold text-[#02083D]">Find Stardell Electrical</h3>
+                    <h3 className="text-sm font-extrabold text-[#10263D]">Find Stardell Electrical</h3>
                     <p className="mt-1 text-xs text-slate-500">Factory 2, 59 Carrick Road, Queensburgh, Malvern, 4092</p>
                   </div>
-                  <a href="https://www.google.com/maps/search/?api=1&query=Factory%202%2C%2059%20Carrick%20Road%2C%20Queensburgh%2C%20Malvern%2C%204092" target="_blank" rel="noreferrer" className="text-xs font-bold text-[#002EE6] hover:underline shrink-0">Open in Google Maps</a>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Factory%202%2C%2059%20Carrick%20Road%2C%20Queensburgh%2C%20Malvern%2C%204092" target="_blank" rel="noreferrer" className="text-xs font-bold text-[#123B63] hover:underline shrink-0">Open in Google Maps</a>
                 </div>
                 <iframe title="Stardell Electrical location in Queensburgh, KwaZulu-Natal" src="https://www.google.com/maps?q=Factory%202%2C%2059%20Carrick%20Road%2C%20Queensburgh%2C%20Malvern%2C%204092&output=embed" className="w-full h-64 sm:h-80 border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
               </div>
@@ -851,10 +851,10 @@ export default function App() {
           <ViewportBreatheSection className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
             <div className="grid lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6 space-y-5">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-[#002EE6] text-xs font-bold uppercase tracking-wider">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EAF1F6] text-[#123B63] text-xs font-bold uppercase tracking-wider">
                   About Stardell Electrical
                 </div>
-                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] leading-tight">
+                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#10263D] leading-tight">
                   Dedicated Electrical Contractors Serving Queensburgh &amp; Greater KZN
                 </h1>
                 <p className="text-slate-600 text-base leading-relaxed">
@@ -868,28 +868,36 @@ export default function App() {
                   communication, and strict adherence to South African electrical safety standards.
                 </p>
 
-                <div className="grid sm:grid-cols-2 gap-4 pt-2">
-                  <div className="rounded-2xl border border-blue-200 bg-blue-50/70 p-5">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
+                  <div className="rounded-2xl border border-[#52728C]/40 bg-[#EAF1F6] p-5">
                     <div className="flex items-center gap-3">
-                      <div className="w-11 h-11 rounded-xl bg-[#02083D] text-white flex items-center justify-center">
+                      <div className="w-11 h-11 rounded-xl bg-[#10263D] text-white flex items-center justify-center">
                         <Award className="w-6 h-6" />
                       </div>
                       <div>
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#002EE6]">Professional Credential</p>
-                        <p className="font-extrabold text-[#02083D]">Master Electrical Licence</p>
+                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#123B63]">Professional Credential</p>
+                        <p className="font-extrabold text-[#10263D]">Master Electrical Licence</p>
                       </div>
                     </div>
                     <p className="text-xs text-slate-600 mt-3">Stardell Electrical holds a Master Electrical Licence.</p>
                   </div>
-                  <a href="https://elpasa.org.za/" target="_blank" rel="noreferrer" className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-blue-300 hover:shadow-md transition-all">
-                    <div className="flex items-center gap-3">
-                      <div className="w-11 h-11 rounded-xl bg-amber-100 text-[#02083D] flex items-center justify-center font-black text-sm">ELPA</div>
-                      <div>
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#002EE6]">Industry Association</p>
-                        <p className="font-extrabold text-[#02083D]">Earthing &amp; Lightning Protection Association</p>
-                      </div>
+
+                  <a href="https://ecasa.co.za/" target="_blank" rel="noreferrer" className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-[#52728C] hover:shadow-md transition-all flex flex-col">
+                    <div className="h-20 w-full bg-white border border-slate-100 p-3 flex items-center justify-center">
+                      <img src="/eca.png" alt="Electrical Contractors’ Association of South Africa logo" className="max-h-full max-w-full object-contain" />
                     </div>
-                    <p className="text-xs text-slate-600 mt-3">Learn about the South African association for the lightning protection industry.</p>
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#123B63] mt-4">Industry Association</p>
+                    <h3 className="font-extrabold text-[#10263D] mt-1">Electrical Contractors’ Association of South Africa</h3>
+                    <p className="text-xs text-slate-600 mt-3">Visit the ECA(SA) website.</p>
+                  </a>
+
+                  <a href="https://elpasa.org.za/" target="_blank" rel="noreferrer" className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-[#52728C] hover:shadow-md transition-all flex flex-col">
+                    <div className="h-20 w-full bg-white border border-slate-100 p-3 flex items-center justify-center">
+                      <img src="/elpa-email-logo.jpg" alt="Earthing and Lightning Protection Association logo" className="max-h-full max-w-full object-contain" />
+                    </div>
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-[#123B63] mt-4">Industry Association</p>
+                    <h3 className="font-extrabold text-[#10263D] mt-1">Earthing &amp; Lightning Protection Association</h3>
+                    <p className="text-xs text-slate-600 mt-3">Visit the ELPA website.</p>
                   </a>
                 </div>
 
@@ -898,7 +906,7 @@ export default function App() {
                 <div className="pt-2 flex flex-wrap gap-3">
                   <button
                     onClick={() => navigateTo('services')}
-                    className="px-6 py-3 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white font-bold text-sm transition-colors"
+                    className="px-6 py-3 rounded-xl bg-[#123B63] hover:bg-[#10263D] text-white font-bold text-sm transition-colors"
                   >
                     View Our Services
                   </button>
@@ -929,7 +937,7 @@ export default function App() {
                     </div>
                     <a
                       href="tel:0314645099"
-                      className="px-4 py-2 rounded-lg bg-[#002EE6] hover:bg-blue-600 text-white text-sm font-bold shrink-0"
+                      className="px-4 py-2 rounded-lg bg-[#123B63] hover:bg-[#123B63] text-white text-sm font-bold shrink-0"
                     >
                       031 464 5099
                     </a>
@@ -961,11 +969,11 @@ export default function App() {
                   key={idx}
                   className="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-3"
                 >
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-[#002EE6]">
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-[#123B63]">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                     {val.badge}
                   </span>
-                  <h3 className="text-xl font-bold text-[#02083D]">{val.title}</h3>
+                  <h3 className="text-xl font-bold text-[#10263D]">{val.title}</h3>
                   <p className="text-slate-600 text-sm leading-relaxed">{val.desc}</p>
                 </div>
               ))}
@@ -981,10 +989,10 @@ export default function App() {
         <main className="py-14 bg-white">
           <ViewportBreatheSection className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div className="max-w-3xl">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#002EE6]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#123B63]">
                 Electrical Capabilities
               </span>
-              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] mt-1">
+              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#10263D] mt-1">
                 Our Electrical Services
               </h1>
               <p className="text-slate-600 mt-3 text-base leading-relaxed">
@@ -1001,7 +1009,7 @@ export default function App() {
                   onClick={() => setServiceFilter(cat)}
                   className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all ${
                     serviceFilter === cat
-                      ? 'bg-[#002EE6] text-white shadow-sm'
+                      ? 'bg-[#123B63] text-white shadow-sm'
                       : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                   }`}
                 >
@@ -1025,17 +1033,17 @@ export default function App() {
                         alt={service.title}
                         className="w-full h-full object-cover"
                       />
-                      <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-[#02083D] text-xs font-bold shadow-xs">
+                      <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/95 text-[#10263D] text-xs font-bold shadow-xs">
                         {service.category}
                       </span>
                     </div>
 
                     <div className="p-7 flex-1 flex flex-col">
                       <div className="flex items-center gap-3 mb-3">
-                        <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#002EE6] flex items-center justify-center">
+                        <div className="w-10 h-10 rounded-xl bg-[#EAF1F6] text-[#123B63] flex items-center justify-center">
                           <IconComponent className="w-5 h-5" />
                         </div>
-                        <h2 className="text-xl font-bold text-[#02083D]">{service.title}</h2>
+                        <h2 className="text-xl font-bold text-[#10263D]">{service.title}</h2>
                       </div>
 
                       <p className="text-slate-600 text-sm leading-relaxed">{service.fullDesc}</p>
@@ -1054,7 +1062,7 @@ export default function App() {
                       <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between gap-3">
                         <button
                           onClick={() => navigateTo('contact', service.title)}
-                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white text-sm font-bold transition-colors"
+                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#123B63] hover:bg-[#10263D] text-white text-sm font-bold transition-colors"
                         >
                           Request Quote for This Service
                           <ArrowRight className="w-4 h-4" />
@@ -1076,10 +1084,10 @@ export default function App() {
         <main className="py-14 bg-white">
           <ViewportBreatheSection className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div className="text-center max-w-2xl mx-auto">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#002EE6]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#123B63]">
                 Helpful Answers
               </span>
-              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] mt-1">
+              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#10263D] mt-1">
                 Frequently Asked Questions
               </h1>
               <p className="text-slate-600 mt-3 text-base">
@@ -1096,7 +1104,7 @@ export default function App() {
                     key={idx}
                     className={`rounded-2xl border transition-all ${
                       isOpen
-                        ? 'border-blue-300 bg-blue-50/30 shadow-xs'
+                        ? 'border-[#52728C] bg-[#EAF1F6]/30 shadow-xs'
                         : 'border-slate-200 bg-white hover:border-slate-300'
                     }`}
                   >
@@ -1104,9 +1112,9 @@ export default function App() {
                       onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
                       className="w-full px-6 py-5 text-left flex items-center justify-between gap-4"
                     >
-                      <span className="font-bold text-[#02083D] text-base">{faq.question}</span>
+                      <span className="font-bold text-[#10263D] text-base">{faq.question}</span>
                       {isOpen ? (
-                        <ChevronUp className="w-5 h-5 text-[#002EE6] shrink-0" />
+                        <ChevronUp className="w-5 h-5 text-[#123B63] shrink-0" />
                       ) : (
                         <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />
                       )}
@@ -1123,11 +1131,11 @@ export default function App() {
 
             <div className="rounded-2xl bg-slate-50 border border-slate-200 p-7 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-blue-100 text-[#002EE6] flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-xl bg-[#EAF1F6] text-[#123B63] flex items-center justify-center shrink-0">
                   <HelpCircle className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-[#02083D]">Have another electrical question?</h3>
+                  <h3 className="font-bold text-[#10263D]">Have another electrical question?</h3>
                   <p className="text-sm text-slate-600">
                     Call us on 031 464 5099 or email info@stardell.co.za.
                   </p>
@@ -1135,7 +1143,7 @@ export default function App() {
               </div>
               <button
                 onClick={() => navigateTo('contact')}
-                className="px-5 py-3 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white font-bold text-sm shrink-0"
+                className="px-5 py-3 rounded-xl bg-[#123B63] hover:bg-[#10263D] text-white font-bold text-sm shrink-0"
               >
                 Ask Us Directly
               </button>
@@ -1151,10 +1159,10 @@ export default function App() {
         <main className="py-14 bg-white">
           <ViewportBreatheSection className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mb-10">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#002EE6]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#123B63]">
                 Get In Touch
               </span>
-              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] mt-1">
+              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#10263D] mt-1">
                 Contact Stardell Electrical &amp; Request a Quote
               </h1>
               <p className="text-slate-600 mt-3 text-base">
@@ -1167,7 +1175,7 @@ export default function App() {
               <div className="lg:col-span-5 space-y-5">
                 <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-5">
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-xl bg-blue-100 text-[#002EE6] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-[#EAF1F6] text-[#123B63] flex items-center justify-center shrink-0">
                       <Phone className="w-5 h-5" />
                     </div>
                     <div>
@@ -1176,7 +1184,7 @@ export default function App() {
                       </span>
                       <a
                         href="tel:0314645099"
-                        className="block text-lg font-extrabold text-[#02083D] hover:text-[#002EE6]"
+                        className="block text-lg font-extrabold text-[#10263D] hover:text-[#123B63]"
                       >
                         031 464 5099
                       </a>
@@ -1184,7 +1192,7 @@ export default function App() {
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-xl bg-blue-100 text-[#002EE6] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-[#EAF1F6] text-[#123B63] flex items-center justify-center shrink-0">
                       <Mail className="w-5 h-5" />
                     </div>
                     <div>
@@ -1193,7 +1201,7 @@ export default function App() {
                       </span>
                       <a
                         href="mailto:info@stardell.co.za"
-                        className="block text-base font-bold text-[#02083D] hover:text-[#002EE6]"
+                        className="block text-base font-bold text-[#10263D] hover:text-[#123B63]"
                       >
                         info@stardell.co.za
                       </a>
@@ -1221,14 +1229,14 @@ export default function App() {
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-xl bg-blue-100 text-[#002EE6] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-[#EAF1F6] text-[#123B63] flex items-center justify-center shrink-0">
                       <MapPin className="w-5 h-5" />
                     </div>
                     <div>
                       <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                         Location
                       </span>
-                      <p className="text-sm font-bold text-[#02083D]">
+                      <p className="text-sm font-bold text-[#10263D]">
                         Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 — ABOVE TOMS HARDWARE
                       </p>
                     </div>
@@ -1269,7 +1277,7 @@ export default function App() {
                       <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
                         <CheckCircle2 className="w-9 h-9" />
                       </div>
-                      <h2 className="text-2xl font-extrabold text-[#02083D]">
+                      <h2 className="text-2xl font-extrabold text-[#10263D]">
                         Enquiry Ready for info@stardell.co.za
                       </h2>
                       <p className="text-slate-600 max-w-md mx-auto text-sm leading-relaxed">
@@ -1281,7 +1289,7 @@ export default function App() {
                       </p>
                       <button
                         onClick={() => setQuoteSubmitted(false)}
-                        className="px-6 py-3 rounded-xl bg-[#002EE6] text-white font-bold text-sm"
+                        className="px-6 py-3 rounded-xl bg-[#123B63] text-white font-bold text-sm"
                       >
                         Send Another Enquiry
                       </button>
@@ -1289,7 +1297,7 @@ export default function App() {
                   ) : (
                     <form onSubmit={handleQuoteSubmit} className="space-y-5">
                       <div>
-                        <h2 className="text-2xl font-bold text-[#02083D]">Request a Quotation</h2>
+                        <h2 className="text-2xl font-bold text-[#10263D]">Request a Quotation</h2>
                         <p className="text-sm text-slate-500 mt-1">
                           Tell us what electrical work you need and we will get back to you promptly.
                         </p>
@@ -1308,7 +1316,7 @@ export default function App() {
                             onChange={(e) =>
                               setQuoteForm({ ...quoteForm, fullName: e.target.value })
                             }
-                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none text-sm"
+                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none text-sm"
                           />
                         </div>
                         <div>
@@ -1323,7 +1331,7 @@ export default function App() {
                             onChange={(e) =>
                               setQuoteForm({ ...quoteForm, phone: e.target.value })
                             }
-                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none text-sm"
+                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none text-sm"
                           />
                         </div>
                       </div>
@@ -1340,7 +1348,7 @@ export default function App() {
                             onChange={(e) =>
                               setQuoteForm({ ...quoteForm, email: e.target.value })
                             }
-                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none text-sm"
+                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none text-sm"
                           />
                         </div>
                         <div>
@@ -1355,7 +1363,7 @@ export default function App() {
                             onChange={(e) =>
                               setQuoteForm({ ...quoteForm, suburb: e.target.value })
                             }
-                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none text-sm"
+                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none text-sm"
                           />
                         </div>
                       </div>
@@ -1370,7 +1378,7 @@ export default function App() {
                             onChange={(e) =>
                               setQuoteForm({ ...quoteForm, serviceType: e.target.value })
                             }
-                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white"
+                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none text-sm bg-white"
                           >
                             {SERVICES_DATA.map((s) => (
                               <option key={s.id} value={s.title}>
@@ -1392,7 +1400,7 @@ export default function App() {
                             onChange={(e) =>
                               setQuoteForm({ ...quoteForm, urgency: e.target.value })
                             }
-                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white"
+                            className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none text-sm bg-white"
                           >
                             <option value="Standard Quotation">Standard Quotation</option>
                             <option value="Urgent Fault / Repair">Urgent Fault / Repair</option>
@@ -1413,13 +1421,13 @@ export default function App() {
                           onChange={(e) =>
                             setQuoteForm({ ...quoteForm, description: e.target.value })
                           }
-                          className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none text-sm"
+                          className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#123B63] focus:ring-2 focus:ring-[#EAF1F6] outline-none text-sm"
                         />
                       </div>
 
                       <button
                         type="submit"
-                        className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white font-bold text-base shadow-lg shadow-blue-700/20 transition-all"
+                        className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-[#123B63] hover:bg-[#10263D] text-white font-bold text-base shadow-lg shadow-[#123B63]/20 transition-all"
                       >
                         <Send className="w-5 h-5" />
                         Submit Quotation Request
@@ -1435,43 +1443,76 @@ export default function App() {
 
       {/* ===================================================================== */}
       {/* FOOTER */}
-      <footer className="bg-[#02083D] text-blue-100 border-t-4 border-[#002EE6] pb-20 md:pb-0">
+      <footer className="bg-[#10263D] text-[#EAF1F6] border-t-4 border-[#123B63] pb-20 md:pb-0">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
-          <div className="grid lg:grid-cols-12 border-y border-blue-900/80 divide-y divide-blue-900/80 lg:divide-y-0">
-            <div className="lg:col-span-4 py-8 lg:py-5 lg:pr-10 lg:border-r lg:border-blue-900/80">
+          <div className="grid lg:grid-cols-12 border-y border-[#52728C]/35 divide-y divide-blue-900/80 lg:divide-y-0">
+            <div className="lg:col-span-4 py-8 lg:py-5 lg:pr-10 lg:border-r lg:border-[#52728C]/35">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 border border-blue-200/30 bg-white p-1.5 flex items-center justify-center">
+                <div className="w-12 h-12 border border-[#52728C]/30 bg-white p-1.5 flex items-center justify-center">
                   <StardellEmblemSvg className="w-9 h-9" />
                 </div>
                 <div>
                   <span className="block font-extrabold text-white text-lg leading-none tracking-tight">
                     STARDELL ELECTRICAL
                   </span>
-                  <span className="block text-[11px] text-blue-300 font-semibold tracking-[0.18em] uppercase mt-1">
+                  <span className="block text-[11px] text-[#AFC3D4] font-semibold tracking-[0.18em] uppercase mt-1">
                     Electrical Contractors · KZN
                   </span>
                 </div>
               </div>
-              <p className="mt-6 max-w-sm text-sm text-blue-200 leading-7">
+              <p className="mt-6 max-w-sm text-sm text-[#D6E2EC] leading-7">
                 Safe, compliant and reliable electrical services for residential and commercial properties.
               </p>
-              <div className="mt-7 pt-4 border-t border-blue-900/80 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-blue-300">
-                <span className="w-1.5 h-1.5 bg-[#5278FF]" />
+              <div className="mt-7 pt-4 border-t border-[#52728C]/35 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#AFC3D4]">
+                <span className="w-1.5 h-1.5 bg-[#52728C]" />
                 Safety · Compliance · Reliability
+              </div>
+
+              <div className="mt-6 flex items-center gap-4 text-[#D6E2EC]" aria-label="Social media">
+                <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#AFC3D4] mr-1">Social</span>
+                <span aria-label="Instagram" aria-disabled="true" className="inline-flex items-center justify-center">
+                  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <span aria-label="Facebook" aria-disabled="true" className="inline-flex items-center justify-center">
+                  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor" aria-hidden="true">
+                    <path d="M13.4 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.5 1.6-1.5h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.2v3.2H10V21h3.4Z" />
+                  </svg>
+                </span>
+                <span aria-label="X" aria-disabled="true" className="inline-flex items-center justify-center">
+                  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor" aria-hidden="true">
+                    <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.4L5.6 22H2.5l7.3-8.4L1.8 2h6.5l4.4 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z" />
+                  </svg>
+                </span>
+              </div>
+
+              <div className="mt-6 pt-4 border-t border-[#52728C]/35">
+                <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#AFC3D4] mb-3">Industry affiliations</p>
+                <div className="flex items-center gap-3">
+                  <a href="https://ecasa.co.za/" target="_blank" rel="noreferrer" className="h-11 w-28 bg-white px-2 flex items-center justify-center">
+                    <img src="/eca.png" alt="ECA(SA)" className="max-h-full max-w-full object-contain" />
+                  </a>
+                  <a href="https://elpasa.org.za/" target="_blank" rel="noreferrer" className="h-11 w-28 bg-white px-2 flex items-center justify-center">
+                    <img src="/elpa-email-logo.jpg" alt="ELPA" className="max-h-full max-w-full object-contain" />
+                  </a>
+                </div>
               </div>
             </div>
 
-            <div className="lg:col-span-2 py-7 lg:py-5 px-0 lg:px-7 lg:border-r lg:border-blue-900/80">
-              <h3 className="flex items-center justify-between gap-3 text-xs text-blue-300 font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-blue-900/80">
+            <div className="lg:col-span-2 py-7 lg:py-5 px-0 lg:px-7 lg:border-r lg:border-[#52728C]/35">
+              <h3 className="flex items-center justify-between gap-3 text-xs text-[#AFC3D4] font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-[#52728C]/35">
                 <span>Explore</span>
-                <span className="text-[10px] text-blue-500 tabular-nums">01</span>
+                <span className="text-[10px] text-[#52728C] tabular-nums">01</span>
               </h3>
               <ul className="space-y-3 text-sm">
                 {navItems.map((item) => (
                   <li key={item.id}>
                     <button
                       onClick={() => navigateTo(item.id)}
-                      className="text-blue-100 hover:text-white transition-colors"
+                      className="text-[#EAF1F6] hover:text-white transition-colors"
                     >
                       {item.label}
                     </button>
@@ -1480,12 +1521,12 @@ export default function App() {
               </ul>
             </div>
 
-            <div className="lg:col-span-3 py-7 lg:py-5 px-0 lg:px-7 lg:border-r lg:border-blue-900/80">
-              <h3 className="flex items-center justify-between gap-3 text-xs text-blue-300 font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-blue-900/80">
+            <div className="lg:col-span-3 py-7 lg:py-5 px-0 lg:px-7 lg:border-r lg:border-[#52728C]/35">
+              <h3 className="flex items-center justify-between gap-3 text-xs text-[#AFC3D4] font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-[#52728C]/35">
                 <span>Electrical Services</span>
-                <span className="text-[10px] text-blue-500 tabular-nums">02</span>
+                <span className="text-[10px] text-[#52728C] tabular-nums">02</span>
               </h3>
-              <ul className="space-y-3 text-sm text-blue-100">
+              <ul className="space-y-3 text-sm text-[#EAF1F6]">
                 <li>New Solar Equipment Installation</li>
                 <li>Inverter &amp; Generator Installation</li>
                 <li>Earthing &amp; Lightning Protection</li>
@@ -1495,37 +1536,37 @@ export default function App() {
             </div>
 
             <div className="lg:col-span-3 py-7 lg:py-5 px-0 lg:pl-7">
-              <h3 className="flex items-center justify-between gap-3 text-xs text-blue-300 font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-blue-900/80">
+              <h3 className="flex items-center justify-between gap-3 text-xs text-[#AFC3D4] font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-[#52728C]/35">
                 <span>Get in Touch</span>
-                <span className="text-[10px] text-blue-500 tabular-nums">03</span>
+                <span className="text-[10px] text-[#52728C] tabular-nums">03</span>
               </h3>
               <ul className="text-sm divide-y divide-blue-900/80">
                 <li className="flex items-start gap-3 py-3 first:pt-0">
-                  <Phone className="w-4 h-4 text-blue-300 shrink-0 mt-0.5" />
+                  <Phone className="w-4 h-4 text-[#AFC3D4] shrink-0 mt-0.5" />
                   <div>
-                    <span className="block text-[10px] text-blue-300 uppercase tracking-[0.14em] mb-1">Telephone</span>
+                    <span className="block text-[10px] text-[#AFC3D4] uppercase tracking-[0.14em] mb-1">Telephone</span>
                     <a href="tel:0314645099" className="font-semibold text-white hover:underline">
                       031 464 5099
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-3 py-3">
-                  <Mail className="w-4 h-4 text-blue-300 shrink-0 mt-0.5" />
+                  <Mail className="w-4 h-4 text-[#AFC3D4] shrink-0 mt-0.5" />
                   <div>
-                    <span className="block text-[10px] text-blue-300 uppercase tracking-[0.14em] mb-1">Email</span>
+                    <span className="block text-[10px] text-[#AFC3D4] uppercase tracking-[0.14em] mb-1">Email</span>
                     <a href="mailto:info@stardell.co.za" className="text-white hover:underline">
                       info@stardell.co.za
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-3 py-3 last:pb-0">
-                  <MapPin className="w-4 h-4 text-blue-300 shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#AFC3D4] shrink-0 mt-0.5" />
                   <div>
-                    <span className="block text-[10px] text-blue-300 uppercase tracking-[0.14em] mb-1">Visit</span>
-                    <span className="text-blue-100 leading-6">
+                    <span className="block text-[10px] text-[#AFC3D4] uppercase tracking-[0.14em] mb-1">Visit</span>
+                    <span className="text-[#EAF1F6] leading-6">
                       Factory 2, 59 Carrick Road<br />
                       Queensburgh, Malvern, 4092<br />
-                      <span className="text-blue-300">Above Toms Hardware</span>
+                      <span className="text-[#AFC3D4]">Above Toms Hardware</span>
                     </span>
                   </div>
                 </li>
@@ -1533,9 +1574,9 @@ export default function App() {
             </div>
           </div>
 
-          <div className="pt-5 mt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-blue-300">
+          <div className="pt-5 mt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#AFC3D4]">
             <p>© {new Date().getFullYear()} Stardell Electrical. All rights reserved.</p>
-            <p className="border-l-2 border-[#5278FF] pl-3">Safe · Compliant · Reliable</p>
+            <p className="border-l-2 border-[#52728C] pl-3">Safe · Compliant · Reliable</p>
           </div>
         </div>
       </footer>
@@ -1544,9 +1585,9 @@ export default function App() {
       <div className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-slate-200 px-3 py-2.5 grid grid-cols-3 gap-2 shadow-2xl">
         <a
           href="tel:0314645099"
-          className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-slate-100 text-[#02083D] font-bold text-xs"
+          className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-slate-100 text-[#10263D] font-bold text-xs"
         >
-          <Phone className="w-4 h-4 text-[#002EE6]" />
+          <Phone className="w-4 h-4 text-[#123B63]" />
           Call
         </a>
         <a
@@ -1560,7 +1601,7 @@ export default function App() {
         </a>
         <button
           onClick={() => navigateTo('contact')}
-          className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#002EE6] text-white font-bold text-xs"
+          className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#123B63] text-white font-bold text-xs"
         >
           Get Quote
         </button>
