@@ -350,10 +350,10 @@ export default function App() {
         }
         @keyframes pulseGlowRing {
           0%, 100% {
-            box-shadow: 0 0 0 0 rgba(0, 46, 230, 0.22);
+            box-shadow: 0 0 0 0 rgba(18, 59, 99, 0.18);
           }
           50% {
-            box-shadow: 0 0 0 12px rgba(0, 46, 230, 0);
+            box-shadow: 0 0 0 12px rgba(18, 59, 99, 0);
           }
         }
         .animate-emblem-float {
