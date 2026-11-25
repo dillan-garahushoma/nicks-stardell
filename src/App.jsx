@@ -27,8 +27,6 @@ import {
   Award,
   Layers,
   PhoneCall,
-  Sun,
-  Moon,
 } from 'lucide-react';
 
 // Branded Star-"A" Emblem matching the uploaded Stardell Electrical logo
@@ -282,23 +280,6 @@ export default function App() {
     description: '',
   });
   const [quoteSubmitted, setQuoteSubmitted] = useState(false);
-  const getScheduledTheme = () => {
-    const hour = Number(new Intl.DateTimeFormat('en-ZA', { timeZone: 'Africa/Johannesburg', hour: '2-digit', hourCycle: 'h23' }).format(new Date()));
-    return hour >= 7 && hour < 18 ? 'light' : 'dark';
-  };
-  const [isDarkMode, setIsDarkMode] = useState(() => getScheduledTheme() === 'dark');
-  useEffect(() => {
-    let scheduledTheme = getScheduledTheme();
-    const interval = window.setInterval(() => {
-      const nextTheme = getScheduledTheme();
-      if (nextTheme !== scheduledTheme) {
-        scheduledTheme = nextTheme;
-        setIsDarkMode(nextTheme === 'dark');
-      }
-    }, 30000);
-    return () => window.clearInterval(interval);
-  }, []);
-
   // Set page title and dynamic SVG favicon matching the uploaded Star-A logo
   useEffect(() => {
     document.title = 'Stardell Electrical | Queensburgh & KZN Electrical Contractors';
@@ -352,7 +333,7 @@ export default function App() {
     'https://wa.me/27314645099?text=Hi%20Stardell%20Electrical%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20electrical%20work.';
 
   return (
-    <div className={`site-shell min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-700 selection:text-white ${isDarkMode ? "theme-dark" : ""}`}>
+    <div className="site-shell min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-700 selection:text-white">
       <div className="viewport-border-trace" aria-hidden="true">
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
           <rect x="0.5" y="0.5" width="99" height="99" pathLength="1000" />
@@ -481,11 +462,8 @@ export default function App() {
             </button>
           </div>
 
-          {/* Mobile theme and menu controls */}
-          <div className="lg:hidden flex items-center gap-1.5">
-            <button type="button" onClick={() => { setIsDarkMode((current) => !current); }} className="theme-toggle p-2 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors" aria-label={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'} title={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'}>
-              {isDarkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
-            </button>
+          {/* Mobile menu control */}
+          <div className="lg:hidden flex items-center">
             <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Toggle Menu">
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
