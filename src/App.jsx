@@ -108,7 +108,7 @@ const SERVICES_DATA = [
     fullDesc:
       'Safe, SANS-compliant electrical installations for houses, townhouses, and apartments across Queensburgh, Malvern, and greater KZN. From adding extra wall sockets to full property rewires.',
     image:
-      'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=900&q=80',
     icon: HomeIcon,
     highlights: [
       'New plug points & dedicated stove/geyser circuits',
@@ -144,7 +144,7 @@ const SERVICES_DATA = [
     fullDesc:
       'Buying, selling, or insuring a property requires a valid Electrical Certificate of Compliance. We conduct full installation testing and assist with any required remedial repairs.',
     image:
-      'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=900&q=80',
     icon: FileText,
     highlights: [
       'Pre-sale & transfer electrical inspections',
@@ -162,7 +162,7 @@ const SERVICES_DATA = [
     fullDesc:
       'When part of your home or business loses power or trips intermittently, we trace the root cause accurately and carry out lasting, compliant repairs.',
     image:
-      'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
     icon: AlertTriangle,
     highlights: [
       'Short-circuit & open-neutral tracing',
@@ -196,9 +196,9 @@ const SERVICES_DATA = [
     shortDesc:
       'Reliable electrical maintenance, office lighting upgrades, three-phase checks, and distribution repairs for local businesses.',
     fullDesc:
-      'Supporting shops, offices, workshops, and commercial premises in Queensburgh and surrounding KZN industrial hubs with dependable electrical installations and preventative maintenance.',
+      'Supporting shops, offices, workshops, and commercial premises in Queensburgh and surrounding KZN industrial hubs with reliable electrical installations and preventative maintenance.',
     image:
-      'https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=900&q=80',
     icon: Building2,
     highlights: [
       'Office & retail lighting and power distribution',
@@ -235,7 +235,7 @@ const SERVICES_DATA = [
     title: 'Generator Installation',
     shortDesc: 'Generator installation and electrical integration for backup power requirements.',
     fullDesc: 'Generator installation services for homes and businesses, including electrical integration suited to the property and its backup power needs.',
-    image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
     icon: Building2,
     highlights: ['Generator installation', 'Electrical integration and changeover arrangements', 'Backup power solutions for homes and businesses'],
     verificationNote: 'Confirm generator supply, capacity range and changeover scope',
@@ -250,57 +250,6 @@ const SERVICES_DATA = [
     icon: ShieldCheck,
     highlights: ['Lightning protection system installation', 'Earthing system installation', 'Inspection and certification of lightning protection systems'],
     verificationNote: 'Confirm applicable ELPA membership/certification details and certification authority',
-  },
-];
-
-const PORTFOLIO_SLOTS = [
-  {
-    slotNumber: '01',
-    title: 'Residential DB Board Upgrade',
-    area: 'Queensburgh, KZN',
-    category: 'Residential',
-    instruction:
-      'Replace with real before/after photograph of a completed distribution board installation.',
-  },
-  {
-    slotNumber: '02',
-    title: 'COC Inspection & Compliance Rectification',
-    area: 'Malvern, KZN',
-    category: 'Compliance',
-    instruction:
-      'Replace with approved client photo showing testing equipment or neat compliant board wiring.',
-  },
-  {
-    slotNumber: '03',
-    title: 'Commercial Office & Workshop Lighting',
-    area: 'Cavendish / Queensburgh',
-    category: 'Commercial',
-    instruction:
-      'Replace with real photograph of an indoor or commercial lighting project.',
-  },
-  {
-    slotNumber: '04',
-    title: 'Exterior Security & Perimeter Floodlights',
-    area: 'Greater KZN',
-    category: 'Residential',
-    instruction:
-      'Replace with real photo of outdoor weatherproof conduit and security lighting.',
-  },
-  {
-    slotNumber: '05',
-    title: 'Fault Finding & Circuit Restoration',
-    area: 'Queensburgh / Malvern',
-    category: 'Maintenance',
-    instruction:
-      'Replace with approved photo from a diagnostic or repair job.',
-  },
-  {
-    slotNumber: '06',
-    title: 'Stardell Electrical Team / Service Vehicle',
-    area: 'Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 — ABOVE TOMS HARDWARE',
-    category: 'Company',
-    instruction:
-      'Replace with an authentic team portrait or branded Stardell Electrical vehicle photo.',
   },
 ];
 
@@ -416,7 +365,6 @@ export default function App() {
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'About Us' },
     { id: 'services', label: 'Services' },
-    { id: 'work', label: 'Our Work' },
     { id: 'faqs', label: 'FAQs' },
     { id: 'contact', label: 'Contact Us' },
   ];
@@ -698,7 +646,7 @@ export default function App() {
                   <div className="relative rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-xl">
                     <div className="relative h-72 sm:h-80 overflow-hidden">
                       <img
-                        src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80"
+                        src="https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=1000&q=80"
                         alt="Qualified electrician inspecting distribution board wiring"
                         className="w-full h-full object-cover"
                       />
@@ -837,7 +785,7 @@ export default function App() {
                     Trusted Local Electrical Craftsmanship in Queensburgh &amp; KZN
                   </h2>
                   <p className="text-slate-600 text-base leading-relaxed">
-                    Stardell Electrical provides dependable electrical installations, fault diagnostics,
+                    Stardell Electrical provides reliable electrical installations, fault diagnostics,
                     and maintenance services for homeowners, landlords, and businesses. Based at{' '}
                     <strong className="text-slate-800">Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 (Above Toms Hardware)</strong>, we focus on clean
                     workmanship, transparent communication, and strict adherence to South African
@@ -1362,7 +1310,7 @@ export default function App() {
               <div className="lg:col-span-6">
                 <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg">
                   <img
-                    src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=80"
+                    src="https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=1000&q=80"
                     alt="Electrical engineering and safety inspection"
                     className="w-full h-80 sm:h-96 object-cover"
                   />
@@ -1401,7 +1349,7 @@ export default function App() {
                 },
                 {
                   title: 'Local KZN Accountability',
-                  desc: 'As a Queensburgh-based electrical business, our reputation relies on dependable follow-through and tidy workmanship.',
+                  desc: 'As a Queensburgh-based electrical business, our reputation relies on reliable follow-through and tidy workmanship.',
                   badge: 'Local Presence',
                 },
               ].map((val, idx) => (
@@ -1523,95 +1471,6 @@ export default function App() {
 
       {/* ===================================================================== */}
       {/* PAGE 4: OUR WORK (ZERO FAKE PROJECTS — HONEST CLIENT PHOTO SLOTS)     */}
-      {/* ===================================================================== */}
-      {activePage === 'work' && (
-        <main className="py-14 bg-white">
-          <ViewportBreatheSection className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-            <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-              <div className="max-w-3xl">
-                <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                  Verified Client Portfolio Layout
-                </span>
-                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] mt-1">
-                  Our Work &amp; Project Gallery
-                </h1>
-                <p className="text-slate-600 mt-3 text-base leading-relaxed">
-                  To protect your business credibility, no fabricated or stock project claims are
-                  displayed here. Once you supply your approved job photographs and captions, they
-                  will populate these gallery slots.
-                </p>
-              </div>
-
-              <button
-                onClick={() => navigateTo('contact')}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white text-sm font-bold shrink-0 self-start lg:self-auto transition-colors"
-              >
-                Enquire About Similar Work
-                <ArrowRight className="w-4 h-4" />
-              </button>
-            </div>
-
-            {/* Client Photo Slots Grid */}
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {PORTFOLIO_SLOTS.map((slot) => (
-                <div
-                  key={slot.slotNumber}
-                  className="rounded-2xl border-2 border-dashed border-blue-200 bg-slate-50/70 p-6 flex flex-col justify-between hover:border-[#002EE6] hover:bg-blue-50/20 transition-all"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-5">
-                      <span className="px-2.5 py-1 rounded-md bg-blue-100/80 text-[#002EE6] text-xs font-bold">
-                        Photo Slot #{slot.slotNumber}
-                      </span>
-                      <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-600 text-xs font-semibold">
-                        {slot.category}
-                      </span>
-                    </div>
-
-                    {/* Empty Photo Frame Placeholder */}
-                    <div className="h-44 rounded-xl bg-white border border-slate-200 flex flex-col items-center justify-center text-center p-4 mb-5">
-                      <div className="w-12 h-12 rounded-full bg-blue-50 text-[#002EE6] flex items-center justify-center mb-2.5">
-                        <ImagePlus className="w-6 h-6" />
-                      </div>
-                      <span className="text-xs font-bold text-slate-700">
-                        Awaiting Client Photograph
-                      </span>
-                      <span className="text-[11px] text-slate-400 mt-0.5">
-                        High-res JPG / PNG supplied by owner
-                      </span>
-                    </div>
-
-                    <h2 className="text-lg font-bold text-[#02083D]">{slot.title}</h2>
-                    <p className="text-xs font-semibold text-[#002EE6] mt-1 flex items-center gap-1">
-                      <MapPin className="w-3.5 h-3.5" />
-                      {slot.area}
-                    </p>
-                    <p className="text-xs text-slate-500 mt-3 leading-relaxed">
-                      {slot.instruction}
-                    </p>
-                  </div>
-
-                  <div className="mt-5 pt-4 border-t border-slate-200/70 flex items-center justify-between">
-                    <span className="text-[11px] font-medium text-emerald-700 flex items-center gap-1">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                      Ready for real photo
-                    </span>
-                    <button
-                      onClick={() => navigateTo('contact', slot.title)}
-                      className="text-xs font-bold text-[#002EE6] hover:underline"
-                    >
-                      Request Quote →
-                    </button>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </ViewportBreatheSection>
-        </main>
-      )}
-
-      {/* ===================================================================== */}
       {/* PAGE 5: FAQS                                                          */}
       {/* ===================================================================== */}
       {activePage === 'faqs' && (
