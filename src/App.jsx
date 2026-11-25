@@ -308,8 +308,6 @@ const SERVICE_AREAS = [
 ];
 
 export default function App() {
-  const [showSplash, setShowSplash] = useState(true);
-  const [splashFading, setSplashFading] = useState(false);
   const [activePage, setActivePage] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showScopeNotes, setShowScopeNotes] = useState(true);
@@ -346,21 +344,6 @@ export default function App() {
       document.head.appendChild(link);
     }
     link.href = encoded;
-  }, []);
-
-  // 3.5-second branded entrance splash screen
-  useEffect(() => {
-    const fadeTimer = setTimeout(() => {
-      setSplashFading(true);
-    }, 3050);
-    const hideTimer = setTimeout(() => {
-      setShowSplash(false);
-    }, 3550);
-
-    return () => {
-      clearTimeout(fadeTimer);
-      clearTimeout(hideTimer);
-    };
   }, []);
 
   useEffect(() => {
@@ -405,10 +388,6 @@ export default function App() {
           0%, 100% { transform: translateY(0px) scale(1); }
           50% { transform: translateY(-7px) scale(1.03); }
         }
-        @keyframes splashProgress {
-          0% { width: 0%; }
-          100% { width: 100%; }
-        }
         @keyframes viewportBreathe {
           0%, 100% {
             transform: translateY(0px) scale(1);
@@ -428,9 +407,6 @@ export default function App() {
         .animate-emblem-float {
           animation: emblemFloat 2.6s ease-in-out infinite;
         }
-        .animate-splash-bar {
-          animation: splashProgress 3.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-        }
         .viewport-breathing {
           animation: viewportBreathe 5.5s ease-in-out infinite;
         }
@@ -438,59 +414,6 @@ export default function App() {
           animation: pulseGlowRing 2.4s ease-in-out infinite;
         }
       `}</style>
-
-      {/* ===================================================================== */}
-      {/* 3.5-SECOND BRANDED ENTRANCE SPLASH SCREEN                             */}
-      {/* ===================================================================== */}
-      {showSplash && (
-        <div
-          className={`fixed inset-0 z-[100] bg-white flex flex-col items-center justify-center px-6 transition-opacity duration-500 ${
-            splashFading ? 'opacity-0 pointer-events-none' : 'opacity-100'
-          }`}
-        >
-          {/* Subtle architectural grid background */}
-          <div
-            className="absolute inset-0 opacity-[0.04]"
-            style={{
-              backgroundImage:
-                'radial-gradient(#002EE6 1.5px, transparent 1.5px)',
-              backgroundSize: '28px 28px',
-            }}
-          />
-
-          <div className="relative z-10 flex flex-col items-center text-center max-w-md">
-            <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-3xl bg-blue-50/70 border border-blue-100 flex items-center justify-center shadow-xl shadow-blue-900/10 mb-6 animate-pulse-ring">
-              <StardellEmblemSvg className="w-20 h-20 sm:w-24 sm:h-24" animated />
-            </div>
-
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold mb-3">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-              Queensburgh • Malvern • Durban
-            </div>
-
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#02083D]">
-              STARDELL{' '}
-              <span className="text-[#002EE6]">ELECTRICAL</span>
-            </h1>
-
-            <p className="text-slate-600 text-sm sm:text-base mt-2.5 font-medium">
-              Safe, Compliant &amp; Dependable Electrical Solutions
-            </p>
-
-            {/* 3.5s Progress Indicator */}
-            <div className="w-56 h-1.5 bg-slate-100 rounded-full overflow-hidden mt-7 border border-slate-200/70">
-              <div className="h-full bg-gradient-to-r from-[#02083D] via-[#002EE6] to-emerald-500 rounded-full animate-splash-bar" />
-            </div>
-
-            <button
-              onClick={() => setShowSplash(false)}
-              className="mt-5 text-xs font-semibold text-slate-400 hover:text-[#002EE6] transition-colors"
-            >
-              Skip Intro →
-            </button>
-          </div>
-        </div>
-      )}
 
       {/* Client Mockup Presentation Bar */}
       <div className="bg-[#02083D] text-white text-xs border-b border-blue-900">
@@ -506,13 +429,6 @@ export default function App() {
             </span>
           </div>
           <div className="flex items-center gap-2">
-            <button
-              onClick={() => setShowSplash(true) || setSplashFading(false)}
-              className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 text-blue-100 transition-colors"
-              title="Replay 3.5s Intro Animation"
-            >
-              Replay Intro
-            </button>
             <button
               onClick={() => setShowScopeNotes(!showScopeNotes)}
               className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-white/10 hover:bg-white/20 text-white transition-colors font-medium"
