@@ -510,19 +510,27 @@ export default function App() {
         <main className="bg-white">
           {/* Homepage introduction */}
           <section className="border-b border-slate-300">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-              <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-                <div className="lg:col-span-7">
-                  <div className="flex items-center gap-3 mb-6">
-                    <span className="h-px w-12 bg-[#002EE6]" />
-                    <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#002EE6]">Electrical Contractors · KwaZulu-Natal</span>
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-14 lg:pt-16 lg:pb-18">
+              <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
+                <div className="lg:col-span-7 flex flex-col justify-center">
+                  <div className="flex flex-wrap items-center justify-between gap-3 mb-7">
+                    <div className="inline-flex items-center gap-3 border border-blue-200 bg-blue-50/60 px-3.5 py-2">
+                      <span className="h-2 w-2 bg-[#002EE6]" />
+                      <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#002EE6]">Electrical Contractors · KwaZulu-Natal</span>
+                    </div>
+                    <span className="text-xs font-semibold tracking-wide text-slate-500">QUEENSBURGH · MALVERN · KZN</span>
                   </div>
+
                   <h1 className="max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#02083D] leading-[1.04]">
                     Safe, Compliant &amp; Reliable <span className="text-[#002EE6]">Electrical Services</span> in KZN.
                   </h1>
-                  <p className="mt-7 max-w-2xl text-lg text-slate-600 leading-relaxed">
-                    Specialising in new solar equipment installation, inverter installation, generator installation, and earthing and lightning protection, alongside residential wiring, DB board upgrades, electrical fault finding, COC inspections, lighting, and commercial maintenance.
-                  </p>
+
+                  <div className="mt-7 border-l-[3px] border-[#002EE6] pl-5">
+                    <p className="max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed">
+                      Specialising in new solar equipment installation, inverter installation, generator installation, and earthing and lightning protection, alongside residential wiring, DB board upgrades, electrical fault finding, COC inspections, lighting, and commercial maintenance.
+                    </p>
+                  </div>
+
                   <div className="mt-8 flex flex-wrap gap-3">
                     <button onClick={() => navigateTo('contact')} className="inline-flex items-center gap-3 bg-[#002EE6] hover:bg-[#02083D] text-white px-6 py-4 text-sm font-bold transition-colors">
                       Request a Quotation <ArrowRight className="w-4 h-4" />
@@ -535,23 +543,24 @@ export default function App() {
                     </a>
                   </div>
                 </div>
+
                 <div className="lg:col-span-5">
-                  <div className="relative border border-slate-300 p-2">
-                    <div className="relative aspect-[5/4] overflow-hidden">
+                  <div className="h-full border border-slate-300 bg-slate-50 p-2">
+                    <div className="relative h-full min-h-[280px] overflow-hidden">
                       <img
                         src="https://images.pexels.com/photos/28942196/pexels-photo-28942196/free-photo-of-detailed-interior-of-an-electrical-control-panel.jpeg?auto=compress&cs=tinysrgb&w=1600"
                         alt="Detailed interior of an electrical control panel with organised circuits and connections"
-                        className="w-full h-full object-cover"
+                        className="absolute inset-0 w-full h-full object-cover"
                       />
-                    </div>
-                    <div className="grid grid-cols-2 divide-x divide-slate-300 border-t border-slate-300 mt-2">
-                      <div className="px-4 py-4">
-                        <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Service focus</span>
-                        <span className="block mt-1 text-sm font-bold text-[#02083D]">Installations &amp; protection</span>
-                      </div>
-                      <div className="px-4 py-4">
-                        <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Based in</span>
-                        <span className="block mt-1 text-sm font-bold text-[#02083D]">Queensburgh, KZN</span>
+                      <div className="absolute inset-x-0 bottom-0 bg-[#02083D]/95 text-white grid grid-cols-2 divide-x divide-blue-800">
+                        <div className="px-4 py-4 sm:px-5">
+                          <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-blue-300">Service focus</span>
+                          <span className="block mt-1 text-sm font-bold">Installations &amp; protection</span>
+                        </div>
+                        <div className="px-4 py-4 sm:px-5">
+                          <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-blue-300">Based in</span>
+                          <span className="block mt-1 text-sm font-bold">Queensburgh, KZN</span>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -1453,16 +1462,6 @@ export default function App() {
               <p className="mt-6 max-w-sm text-sm text-blue-200 leading-7">
                 Safe, compliant and reliable electrical services for residential and commercial properties.
               </p>
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-6 inline-flex items-center gap-2 border border-blue-700 px-4 py-3 text-sm font-bold text-white hover:bg-blue-900 transition-colors"
-              >
-                <MessageCircle className="w-4 h-4 text-emerald-400" />
-                Enquire on WhatsApp
-                <ArrowRight className="w-4 h-4" />
-              </a>
             </div>
 
             <div className="lg:col-span-2 lg:border-l lg:border-blue-900 lg:pl-8">
