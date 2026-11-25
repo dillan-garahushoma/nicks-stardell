@@ -287,14 +287,12 @@ export default function App() {
     return hour >= 7 && hour < 18 ? 'light' : 'dark';
   };
   const [isDarkMode, setIsDarkMode] = useState(() => getScheduledTheme() === 'dark');
-  const [manualTheme, setManualTheme] = useState(false);
   useEffect(() => {
     let scheduledTheme = getScheduledTheme();
     const interval = window.setInterval(() => {
       const nextTheme = getScheduledTheme();
       if (nextTheme !== scheduledTheme) {
         scheduledTheme = nextTheme;
-        setManualTheme(false);
         setIsDarkMode(nextTheme === 'dark');
       }
     }, 30000);
@@ -485,7 +483,7 @@ export default function App() {
 
           {/* Mobile theme and menu controls */}
           <div className="lg:hidden flex items-center gap-1.5">
-            <button type="button" onClick={() => { setIsDarkMode((current) => !current); setManualTheme(true); }} className="theme-toggle p-2 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors" aria-label={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'} title={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'}>
+            <button type="button" onClick={() => { setIsDarkMode((current) => !current); }} className="theme-toggle p-2 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors" aria-label={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'} title={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'}>
               {isDarkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
             </button>
             <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Toggle Menu">
