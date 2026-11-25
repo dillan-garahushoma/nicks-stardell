@@ -27,6 +27,8 @@ import {
   Award,
   Layers,
   PhoneCall,
+  Sun,
+  Moon,
 } from 'lucide-react';
 
 // Branded Star-"A" Emblem matching the uploaded Stardell Electrical logo
@@ -280,6 +282,22 @@ export default function App() {
     description: '',
   });
   const [quoteSubmitted, setQuoteSubmitted] = useState(false);
+  const getScheduledTheme = () => {
+    const hour = Number(new Intl.DateTimeFormat('en-ZA', { timeZone: 'Africa/Johannesburg', hour: '2-digit', hourCycle: 'h23' }).format(new Date()));
+    return hour >= 7 && hour < 18 ? 'light' : 'dark';
+  };
+  const [isDarkMode, setIsDarkMode] = useState(() => getScheduledTheme() === 'dark');
+  useEffect(() => {
+    let scheduledTheme = getScheduledTheme();
+    const interval = window.setInterval(() => {
+      const nextTheme = getScheduledTheme();
+      if (nextTheme !== scheduledTheme) {
+        scheduledTheme = nextTheme;
+        setIsDarkMode(nextTheme === 'dark');
+      }
+    }, 30000);
+    return () => window.clearInterval(interval);
+  }, []);
 
   // Set page title and dynamic SVG favicon matching the uploaded Star-A logo
   useEffect(() => {
@@ -334,7 +352,7 @@ export default function App() {
     'https://wa.me/27314645099?text=Hi%20Stardell%20Electrical%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20electrical%20work.';
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-700 selection:text-white">
+    <div className={`site-shell min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-700 selection:text-white ${isDarkMode ? "theme-dark" : ""}`}>
       <div className="viewport-border-trace" aria-hidden="true">
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
           <rect x="0.5" y="0.5" width="99" height="99" pathLength="1000" />
@@ -463,14 +481,15 @@ export default function App() {
             </button>
           </div>
 
-          {/* Mobile Menu Toggle */}
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100"
-            aria-label="Toggle Menu"
-          >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          {/* Mobile theme and menu controls */}
+          <div className="lg:hidden flex items-center gap-1.5">
+            <button type="button" onClick={() => { setIsDarkMode((current) => !current); }} className="theme-toggle p-2 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors" aria-label={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'} title={isDarkMode ? 'Switch to light mode' : 'Switch to dark mode'}>
+              {isDarkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+            </button>
+            <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Toggle Menu">
+              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Dropdown Navigation */}
@@ -829,7 +848,7 @@ export default function App() {
                       </div>
                     </div>
 
-                    <div className="mt-8 pt-6 border-t border-slate-300 flex justify-end">
+                    <div className="mt-8 pt-6 border-t border-slate-300 flex justify-center">
                       <button type="submit" className="inline-flex items-center justify-center gap-3 bg-[#002EE6] hover:bg-[#02083D] text-white px-7 py-4 text-sm font-bold transition-colors shrink-0">
                         Submit quotation request <Send className="w-4 h-4" />
                       </button>
@@ -837,7 +856,16 @@ export default function App() {
                   </form>
                 )}
               </div>
-
+              <div className="mt-6 border border-slate-300 bg-white">
+                <div className="px-5 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-slate-200">
+                  <div>
+                    <h3 className="text-sm font-extrabold text-[#02083D]">Find Stardell Electrical</h3>
+                    <p className="mt-1 text-xs text-slate-500">Factory 2, 59 Carrick Road, Queensburgh, Malvern, 4092</p>
+                  </div>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Factory%202%2C%2059%20Carrick%20Road%2C%20Queensburgh%2C%20Malvern%2C%204092" target="_blank" rel="noreferrer" className="text-xs font-bold text-[#002EE6] hover:underline shrink-0">Open in Google Maps</a>
+                </div>
+                <iframe title="Stardell Electrical location in Queensburgh, KwaZulu-Natal" src="https://www.google.com/maps?q=Factory%202%2C%2059%20Carrick%20Road%2C%20Queensburgh%2C%20Malvern%2C%204092&output=embed" className="w-full h-64 sm:h-80 border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+              </div>
             </div>
           </section>
         </main>

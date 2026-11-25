@@ -97,3 +97,25 @@ select {
     stroke-dashoffset: 0;
   }
 }
+
+/* Time-scheduled dark appearance. */
+.site-shell { min-height: 100vh; color-scheme: light; transition: background-color 240ms ease, color 240ms ease; }
+.site-shell.theme-dark { color-scheme: dark; background: #101722 !important; color: #e5eaf2 !important; }
+.theme-dark .bg-white, .theme-dark [class~="bg-white/95"] { background-color: #151f2c !important; }
+.theme-dark .bg-slate-50, .theme-dark .hover\\:bg-slate-50:hover { background-color: #1c2938 !important; }
+.theme-dark .bg-slate-100, .theme-dark .hover\\:bg-slate-100:hover { background-color: #243244 !important; }
+.theme-dark .bg-blue-50, .theme-dark [class~="bg-blue-50/70"] { background-color: #1a2c49 !important; }
+.theme-dark .bg-blue-100 { background-color: #203a61 !important; }
+.theme-dark .text-slate-900, .theme-dark .text-slate-800, .theme-dark .text-slate-700, .theme-dark .text-slate-600, .theme-dark .text-slate-500 { color: #d8e1ed !important; }
+.theme-dark [class~="text-[#02083D]"] { color: #e6edf7 !important; }
+.theme-dark .border-slate-200, .theme-dark .border-slate-300, .theme-dark .border-slate-400 { border-color: #344255 !important; }
+.theme-dark input, .theme-dark textarea, .theme-dark select { background-color: #101a27 !important; color: #e5eaf2 !important; border-color: #46566c !important; }
+.theme-dark input::placeholder, .theme-dark textarea::placeholder { color: #8b9bb0 !important; }
+.theme-dark .blueprint-surface, .theme-dark .blueprint-panel, .theme-dark .blueprint-surface--compliance { background-color: #151f2c !important; background-image: linear-gradient(rgba(80,112,153,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(80,112,153,.12) 1px, transparent 1px) !important; }
+.theme-dark .theme-toggle { background: #1c2938; border-color: #40516a; color: #e5eaf2; }
+.theme-dark .bg-emerald-50 { background-color: #15352f !important; }
+.theme-dark .text-emerald-700 { color: #7ee0bb !important; }
+.theme-dark .border-emerald-200 { border-color: #276452 !important; }
+.theme-dark .bg-amber-100 { background-color: #49391d !important; }
+.theme-dark .text-slate-400 { color: #91a0b3 !important; }
+@media (prefers-reduced-motion: reduce) { .site-shell { transition: none; } }
