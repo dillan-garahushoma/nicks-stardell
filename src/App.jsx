@@ -616,13 +616,35 @@ export default function App() {
                 </button>
               </div>
               <div className="lg:col-span-3">
-                <div className="blueprint-panel h-full border border-slate-300 p-6 flex flex-col justify-between">
+                <div className="blueprint-panel h-full border border-slate-300 p-6 flex flex-col">
                   <div>
                     <Award className="w-7 h-7 text-[#123B63]" />
                     <p className="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Professional credential</p>
                     <h3 className="mt-2 text-xl font-extrabold text-[#10263D]">Master Electrical Licence</h3>
+                    <p className="mt-3 text-xs leading-relaxed text-slate-600">A professional credential held by Stardell Electrical.</p>
                   </div>
-                  <p className="mt-8 pt-4 border-t border-slate-300 text-xs leading-relaxed text-slate-600">A professional credential held by Stardell Electrical.</p>
+                  <div className="mt-6 pt-5 border-t border-slate-300">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Industry affiliations</p>
+                    <p className="mt-2 text-xs leading-relaxed text-slate-600">Stardell Electrical is affiliated with recognised industry organisations.</p>
+                    <div className="mt-4 grid grid-cols-2 gap-3">
+                      <div className="min-w-0">
+                        <div className="h-14 bg-white border border-slate-200 p-2 flex items-center justify-center">
+                          <img src="/eca.png" alt="Electrical Contractors' Association of South Africa (ECA)" className="max-h-full max-w-full object-contain" />
+                        </div>
+                        <a href="https://ecasa.co.za/" target="_blank" rel="noreferrer" className="mt-2 inline-flex w-full items-center justify-center gap-1 border border-slate-300 px-2 py-2 text-[11px] font-bold text-[#123B63] hover:border-[#123B63] hover:bg-white transition-colors">
+                          Visit ECA <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
+                      <div className="min-w-0">
+                        <div className="h-14 bg-white border border-slate-200 p-2 flex items-center justify-center">
+                          <img src="/elpa-email-logo.jpg" alt="Earthing and Lightning Protection Association (ELPA)" className="max-h-full max-w-full object-contain" />
+                        </div>
+                        <a href="https://elpasa.org.za/" target="_blank" rel="noreferrer" className="mt-2 inline-flex w-full items-center justify-center gap-1 border border-slate-300 px-2 py-2 text-[11px] font-bold text-[#123B63] hover:border-[#123B63] hover:bg-white transition-colors">
+                          Visit ELPA <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
