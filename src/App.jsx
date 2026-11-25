@@ -1463,11 +1463,11 @@ export default function App() {
       {/* ===================================================================== */}
       {/* FOOTER */}
       <footer className="bg-[#02083D] text-blue-100 border-t-4 border-[#002EE6] pb-20 md:pb-0">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
-          <div className="grid gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-4 lg:pr-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
+          <div className="grid lg:grid-cols-12 border-y border-blue-900/80 divide-y divide-blue-900/80 lg:divide-y-0">
+            <div className="lg:col-span-4 py-8 lg:py-5 lg:pr-10 lg:border-r lg:border-blue-900/80">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center">
+                <div className="w-12 h-12 border border-blue-200/30 bg-white p-1.5 flex items-center justify-center">
                   <StardellEmblemSvg className="w-9 h-9" />
                 </div>
                 <div>
@@ -1482,11 +1482,16 @@ export default function App() {
               <p className="mt-6 max-w-sm text-sm text-blue-200 leading-7">
                 Safe, compliant and reliable electrical services for residential and commercial properties.
               </p>
+              <div className="mt-7 pt-4 border-t border-blue-900/80 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-blue-300">
+                <span className="w-1.5 h-1.5 bg-[#5278FF]" />
+                Safety · Compliance · Reliability
+              </div>
             </div>
 
-            <div className="lg:col-span-2 lg:border-l lg:border-blue-900 lg:pl-8">
-              <h3 className="text-xs text-blue-300 font-bold uppercase tracking-[0.18em] mb-5">
-                Explore
+            <div className="lg:col-span-2 py-7 lg:py-5 px-0 lg:px-7 lg:border-r lg:border-blue-900/80">
+              <h3 className="flex items-center justify-between gap-3 text-xs text-blue-300 font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-blue-900/80">
+                <span>Explore</span>
+                <span className="text-[10px] text-blue-500 tabular-nums">01</span>
               </h3>
               <ul className="space-y-3 text-sm">
                 {navItems.map((item) => (
@@ -1502,9 +1507,10 @@ export default function App() {
               </ul>
             </div>
 
-            <div className="lg:col-span-3 lg:border-l lg:border-blue-900 lg:pl-8">
-              <h3 className="text-xs text-blue-300 font-bold uppercase tracking-[0.18em] mb-5">
-                Electrical Services
+            <div className="lg:col-span-3 py-7 lg:py-5 px-0 lg:px-7 lg:border-r lg:border-blue-900/80">
+              <h3 className="flex items-center justify-between gap-3 text-xs text-blue-300 font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-blue-900/80">
+                <span>Electrical Services</span>
+                <span className="text-[10px] text-blue-500 tabular-nums">02</span>
               </h3>
               <ul className="space-y-3 text-sm text-blue-100">
                 <li>New Solar Equipment Installation</li>
@@ -1515,33 +1521,34 @@ export default function App() {
               </ul>
             </div>
 
-            <div className="lg:col-span-3 lg:border-l lg:border-blue-900 lg:pl-8">
-              <h3 className="text-xs text-blue-300 font-bold uppercase tracking-[0.18em] mb-5">
-                Get in Touch
+            <div className="lg:col-span-3 py-7 lg:py-5 px-0 lg:pl-7">
+              <h3 className="flex items-center justify-between gap-3 text-xs text-blue-300 font-bold uppercase tracking-[0.18em] pb-3 mb-4 border-b border-blue-900/80">
+                <span>Get in Touch</span>
+                <span className="text-[10px] text-blue-500 tabular-nums">03</span>
               </h3>
-              <ul className="space-y-4 text-sm">
-                <li className="flex items-start gap-3">
-                  <Phone className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+              <ul className="text-sm divide-y divide-blue-900/80">
+                <li className="flex items-start gap-3 py-3 first:pt-0">
+                  <Phone className="w-4 h-4 text-blue-300 shrink-0 mt-0.5" />
                   <div>
-                    <span className="block text-xs text-blue-300 mb-1">Telephone</span>
+                    <span className="block text-[10px] text-blue-300 uppercase tracking-[0.14em] mb-1">Telephone</span>
                     <a href="tel:0314645099" className="font-semibold text-white hover:underline">
                       031 464 5099
                     </a>
                   </div>
                 </li>
-                <li className="flex items-start gap-3">
-                  <Mail className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                <li className="flex items-start gap-3 py-3">
+                  <Mail className="w-4 h-4 text-blue-300 shrink-0 mt-0.5" />
                   <div>
-                    <span className="block text-xs text-blue-300 mb-1">Email</span>
+                    <span className="block text-[10px] text-blue-300 uppercase tracking-[0.14em] mb-1">Email</span>
                     <a href="mailto:info@stardell.co.za" className="text-white hover:underline">
                       info@stardell.co.za
                     </a>
                   </div>
                 </li>
-                <li className="flex items-start gap-3">
-                  <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                <li className="flex items-start gap-3 py-3 last:pb-0">
+                  <MapPin className="w-4 h-4 text-blue-300 shrink-0 mt-0.5" />
                   <div>
-                    <span className="block text-xs text-blue-300 mb-1">Visit</span>
+                    <span className="block text-[10px] text-blue-300 uppercase tracking-[0.14em] mb-1">Visit</span>
                     <span className="text-blue-100 leading-6">
                       Factory 2, 59 Carrick Road<br />
                       Queensburgh, Malvern, 4092<br />
@@ -1553,9 +1560,9 @@ export default function App() {
             </div>
           </div>
 
-          <div className="mt-14 border-t border-blue-900 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-blue-300">
+          <div className="pt-5 mt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-blue-300">
             <p>© {new Date().getFullYear()} Stardell Electrical. All rights reserved.</p>
-            <p>Safe · Compliant · Reliable</p>
+            <p className="border-l-2 border-[#5278FF] pl-3">Safe · Compliant · Reliable</p>
           </div>
         </div>
       </footer>
