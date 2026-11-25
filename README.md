@@ -1,6 +1,6 @@
 # Stardell Electrical — Website Demo (`stardell.co.za`)
 
-Interactive multi-page React + Vite + Tailwind CSS website mockup built for **Stardell Electrical** (Queensburgh / Malvern / Cavendish, Durban).
+Interactive multi-page React + Vite + Tailwind CSS website mockup built for **Stardell Electrical** (Queensburgh / Malvern / Cavendish, KZN).
 
 ## Features Included
 - **3.5-Second Branded Intro Splash:** Animated Star-'A' emblem, company title, tagline, and skip control.
