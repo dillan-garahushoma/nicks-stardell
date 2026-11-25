@@ -533,9 +533,11 @@ export default function App() {
                   </h1>
 
                   <p className="text-lg text-slate-600 max-w-2xl leading-relaxed">
-                    From residential wiring, DB board upgrades, and electrical fault finding to
-                    compliance inspections and commercial maintenance—Stardell Electrical delivers
-                    workmanship built on safety and reliability.
+                    Specialising in new solar equipment installation, inverter installation,
+                    generator installation, and earthing and lightning protection, alongside
+                    residential wiring, DB board upgrades, electrical fault finding, COC inspections,
+                    lighting, and commercial maintenance—Stardell Electrical delivers workmanship
+                    built on safety and reliability.
                   </p>
 
                   {/* Primary Action Row */}
