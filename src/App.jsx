@@ -507,135 +507,51 @@ export default function App() {
       {/* PAGE 1: HOME (HIGH-DENSITY LANDING PAGE WITH PREVIEWS OF ALL PAGES)    */}
       {/* ===================================================================== */}
       {activePage === 'home' && (
-        <main className="space-y-4">
-          {/* 1. HERO SECTION */}
-          <section className="relative bg-gradient-to-b from-blue-50/75 via-white to-white border-b border-slate-100 overflow-hidden">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
-              <div className="grid lg:grid-cols-12 gap-12 items-center">
-                {/* Left Column */}
-                <div className="lg:col-span-7 space-y-6">
-
-                  <h1 className="text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-[#02083D] leading-[1.1]">
-                    Safe, Compliant &amp; Reliable{' '}
-                    <span className="text-[#002EE6]">Electrical Services</span> in KZN.
-                  </h1>
-
-                  <p className="text-lg text-slate-600 max-w-2xl leading-relaxed">
-                    Specialising in new solar equipment installation, inverter installation,
-                    generator installation, and earthing and lightning protection, alongside
-                    residential wiring, DB board upgrades, electrical fault finding, COC inspections,
-                    lighting, and commercial maintenance—Stardell Electrical delivers workmanship
-                    built on safety and reliability.
-                  </p>
-
-                  {/* Primary Action Row */}
-                  <div className="flex flex-wrap items-center gap-3.5 pt-1">
-                    <button
-                      onClick={() => navigateTo('contact')}
-                      className="inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white font-bold text-base shadow-lg shadow-blue-700/20 transition-all"
-                    >
-                      Request a Free Quote
-                      <ArrowRight className="w-5 h-5" />
-                    </button>
-
-                    <a
-                      href="tel:0314645099"
-                      className="inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-white hover:bg-slate-50 text-[#02083D] font-bold text-base border border-slate-300 shadow-xs transition-all"
-                    >
-                      <Phone className="w-5 h-5 text-[#002EE6]" />
-                      031 464 5099
-                    </a>
-
-                    <a
-                      href={whatsappUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold text-base transition-all"
-                    >
-                      <MessageCircle className="w-5 h-5 text-emerald-600" />
-                      WhatsApp Us
-                    </a>
+        <main className="bg-white">
+          {/* Homepage introduction */}
+          <section className="border-b border-slate-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+              <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                <div className="lg:col-span-7">
+                  <div className="flex items-center gap-3 mb-6">
+                    <span className="h-px w-12 bg-[#002EE6]" />
+                    <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#002EE6]">Electrical Contractors · KwaZulu-Natal</span>
                   </div>
-
-                  {/* Quick Navigation Jump Pills */}
-                  <div className="pt-2 flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500">
-                    <span>Jump to section:</span>
-                    <a href="#preview-about" className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 hover:text-[#002EE6] transition-colors">
-                      About Stardell
+                  <h1 className="max-w-3xl text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#02083D] leading-[1.04]">
+                    Safe, Compliant &amp; Reliable <span className="text-[#002EE6]">Electrical Services</span> in KZN.
+                  </h1>
+                  <p className="mt-7 max-w-2xl text-lg text-slate-600 leading-relaxed">
+                    Specialising in new solar equipment installation, inverter installation, generator installation, and earthing and lightning protection, alongside residential wiring, DB board upgrades, electrical fault finding, COC inspections, lighting, and commercial maintenance.
+                  </p>
+                  <div className="mt-8 flex flex-wrap gap-3">
+                    <button onClick={() => navigateTo('contact')} className="inline-flex items-center gap-3 bg-[#002EE6] hover:bg-[#02083D] text-white px-6 py-4 text-sm font-bold transition-colors">
+                      Request a Quotation <ArrowRight className="w-4 h-4" />
+                    </button>
+                    <a href="tel:0314645099" className="inline-flex items-center gap-3 border border-slate-400 hover:border-[#002EE6] text-[#02083D] px-6 py-4 text-sm font-bold transition-colors">
+                      <Phone className="w-4 h-4 text-[#002EE6]" /> 031 464 5099
                     </a>
-                    <a href="#preview-services" className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 hover:text-[#002EE6] transition-colors">
-                      Electrical Services
-                    </a>
-                    <a href="#preview-work" className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 hover:text-[#002EE6] transition-colors">
-                      Work Gallery
-                    </a>
-                    <a href="#preview-faqs" className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 hover:text-[#002EE6] transition-colors">
-                      FAQs
+                    <a href={whatsappUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 border border-slate-300 hover:border-[#002EE6] text-[#02083D] px-6 py-4 text-sm font-bold transition-colors">
+                      <MessageCircle className="w-4 h-4 text-[#002EE6]" /> WhatsApp
                     </a>
                   </div>
                 </div>
-
-                {/* Right Column: Hero Visual + Branded Floating Card */}
                 <div className="lg:col-span-5">
-                  <div className="relative rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-xl">
-                    <div className="relative h-72 sm:h-80 overflow-hidden">
+                  <div className="relative border border-slate-300 p-2">
+                    <div className="relative aspect-[5/4] overflow-hidden">
                       <img
                         src="https://images.pexels.com/photos/28942196/pexels-photo-28942196/free-photo-of-detailed-interior-of-an-electrical-control-panel.jpeg?auto=compress&cs=tinysrgb&w=1600"
                         alt="Detailed interior of an electrical control panel with organised circuits and connections"
                         className="w-full h-full object-cover"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#02083D]/90 via-[#02083D]/25 to-transparent" />
-
-                      {/* Branded Emblem Badge */}
-                      <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3 py-2 rounded-2xl shadow-md flex items-center gap-2.5 border border-blue-100">
-                        <StardellEmblemSvg className="w-7 h-7" />
-                        <div className="text-left">
-                          <span className="block text-xs font-extrabold text-[#02083D] leading-none">
-                            STARDELL
-                          </span>
-                          <span className="block text-[10px] font-semibold text-[#002EE6] mt-0.5">
-                            stardell.co.za
-                          </span>
-                        </div>
-                      </div>
-
-                      <div className="absolute bottom-4 left-5 right-5 text-white">
-                        <p className="text-xs font-semibold uppercase tracking-wider text-emerald-300">
-                          Local KZN Electrical Contractors
-                        </p>
-                        <p className="text-lg font-bold mt-0.5">
-                          Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 / Malvern
-                        </p>
-                      </div>
                     </div>
-
-                    {/* Quick Info Footer inside Card */}
-                    <div className="p-5 bg-white grid grid-cols-2 gap-4 border-t border-slate-100">
-                      <div className="flex items-start gap-2.5">
-                        <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-[#002EE6] shrink-0">
-                          <ShieldCheck className="w-4 h-4" />
-                        </div>
-                        <div>
-                          <span className="block text-xs font-bold text-[#02083D]">
-                            Safety &amp; SANS Standards
-                          </span>
-                          <span className="text-[11px] text-slate-500">
-                            Neat, compliant installations
-                          </span>
-                        </div>
+                    <div className="grid grid-cols-2 divide-x divide-slate-300 border-t border-slate-300 mt-2">
+                      <div className="px-4 py-4">
+                        <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Service focus</span>
+                        <span className="block mt-1 text-sm font-bold text-[#02083D]">Installations &amp; protection</span>
                       </div>
-                      <div className="flex items-start gap-2.5">
-                        <div className="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600 shrink-0">
-                          <Mail className="w-4 h-4" />
-                        </div>
-                        <div>
-                          <span className="block text-xs font-bold text-[#02083D]">
-                            Direct Enquiries
-                          </span>
-                          <span className="text-[11px] text-slate-500">
-                            info@stardell.co.za
-                          </span>
-                        </div>
+                      <div className="px-4 py-4">
+                        <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Based in</span>
+                        <span className="block mt-1 text-sm font-bold text-[#02083D]">Queensburgh, KZN</span>
                       </div>
                     </div>
                   </div>
@@ -644,339 +560,220 @@ export default function App() {
             </div>
           </section>
 
-          {/* 2. KEY VALUE PILLARS STRIP */}
-          <ViewportBreatheSection className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {[
-                {
-                  icon: MapPin,
-                  title: 'Locally Based in KZN',
-                  desc: 'Operating from 59 Carrick Road serving Queensburgh, Malvern & Cavendish.',
-                  accent: 'blue',
-                },
-                {
-                  icon: ShieldCheck,
-                  title: 'SANS-Compliant Work',
-                  desc: 'Safety-first wiring, earth leakage protection & circuit testing.',
-                  accent: 'emerald',
-                },
-                {
-                  icon: Layers,
-                  title: 'Residential & Commercial',
-                  desc: 'Tailored electrical support for homes, complexes, shops & offices.',
-                  accent: 'blue',
-                },
-                {
-                  icon: PhoneCall,
-                  title: 'Direct Communication',
-                  desc: 'Fast responses via 031 464 5099, WhatsApp, or info@stardell.co.za.',
-                  accent: 'emerald',
-                },
-              ].map((pillar, idx) => {
-                const Icon = pillar.icon;
-                return (
-                  <div
-                    key={idx}
-                    className="p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:border-blue-300 hover:shadow-md transition-all flex items-start gap-3.5"
-                  >
-                    <div
-                      className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
-                        pillar.accent === 'emerald'
-                          ? 'bg-emerald-50 text-emerald-600 border border-emerald-100'
-                          : 'bg-blue-50 text-[#002EE6] border border-blue-100'
-                      }`}
-                    >
-                      <Icon className="w-5 h-5" />
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#02083D] text-sm">{pillar.title}</h3>
-                      <p className="text-xs text-slate-600 mt-1 leading-relaxed">{pillar.desc}</p>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </ViewportBreatheSection>
-
-          {/* 3. ABOUT US PAGE PREVIEW SECTION */}
-          <ViewportBreatheSection
-            id="preview-about"
-            className="py-14 bg-slate-50/75 border-y border-slate-200/70"
-          >
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="grid lg:grid-cols-12 gap-10 items-center">
-                <div className="lg:col-span-6 space-y-5">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#002EE6] text-xs font-bold uppercase tracking-wider">
-                    About Stardell Electrical
-                  </div>
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] leading-tight">
-                    Trusted Local Electrical Craftsmanship in Queensburgh &amp; KZN
-                  </h2>
-                  <p className="text-slate-600 text-base leading-relaxed">
-                    Stardell Electrical provides reliable electrical installations, fault diagnostics,
-                    and maintenance services for homeowners, landlords, and businesses. Based at{' '}
-                    <strong className="text-slate-800">Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 (Above Toms Hardware)</strong>, we focus on clean
-                    workmanship, transparent communication, and strict adherence to South African
-                    wiring standards.
-                  </p>
-
-                  <div className="grid sm:grid-cols-2 gap-3 pt-1">
-                    {[
-                      'Transparent quotations before work starts',
-                      'Neat, clearly labelled DB board layouts',
-                      'Residential, rental & commercial support',
-                      'Direct owner accountability on every call-out',
-                    ].map((point, idx) => (
-                      <div key={idx} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
-                        <span className="text-sm font-medium text-slate-700">{point}</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="pt-3 flex flex-wrap items-center gap-4">
-                    <button
-                      onClick={() => navigateTo('about')}
-                      className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#02083D] hover:bg-[#002EE6] text-white font-bold text-sm shadow-sm transition-colors"
-                    >
-                      Learn More About Us
-                      <ArrowRight className="w-4 h-4" />
-                    </button>
-                    <button
-                      onClick={() => navigateTo('contact')}
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-[#002EE6] hover:text-[#02083D]"
-                    >
-                      View Location &amp; Service Areas →
-                    </button>
-                  </div>
-                </div>
-
-                {/* Right Snapshot Card */}
-                <div className="lg:col-span-6">
-                  <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
-                    <div className="flex items-center justify-between border-b border-slate-100 pb-5">
-                      <div className="flex items-center gap-3.5">
-                        <StardellEmblemSvg className="w-12 h-12" />
-                        <div>
-                          <h3 className="font-extrabold text-lg text-[#02083D]">
-                            Stardell Electrical
-                          </h3>
-                          <p className="text-xs text-slate-500 font-medium">
-                            Electrical Contractors • KwaZulu-Natal
-                          </p>
-                        </div>
-                      </div>
-                      <span className="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
-                        KZN Local
-                      </span>
-                    </div>
-
-                    <div className="grid sm:grid-cols-2 gap-4">
-                      <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                          Base Location
-                        </span>
-                        <p className="font-bold text-slate-900 text-sm mt-1">
-                          Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 / Malvern
-                        </p>
-                      </div>
-                      <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                          Compliance &amp; COCs
-                        </span>
-                        <p className="font-bold text-slate-900 text-sm mt-1">
-                          SANS 10142-1 Wiring &amp; COC Inspections*
-                        </p>
-                      </div>
-                    </div>
-
-
-                  </div>
-                </div>
+          {/* Practical service and business information */}
+          <section className="border-b border-slate-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-300">
+              <div className="py-5 sm:px-5 lg:px-6">
+                <ShieldCheck className="w-5 h-5 text-[#002EE6] mb-3" />
+                <h2 className="text-sm font-bold text-[#02083D]">Safety-led work</h2>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">Electrical installations and maintenance with safety and compliance in focus.</p>
+              </div>
+              <div className="py-5 sm:px-5 lg:px-6">
+                <HomeIcon className="w-5 h-5 text-[#002EE6] mb-3" />
+                <h2 className="text-sm font-bold text-[#02083D]">Residential services</h2>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">Electrical work for homes, renovations and property maintenance.</p>
+              </div>
+              <div className="py-5 sm:px-5 lg:px-6">
+                <Building2 className="w-5 h-5 text-[#002EE6] mb-3" />
+                <h2 className="text-sm font-bold text-[#02083D]">Commercial services</h2>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">Electrical installations and maintenance for business premises.</p>
+              </div>
+              <div className="py-5 sm:px-5 lg:px-6">
+                <PhoneCall className="w-5 h-5 text-[#002EE6] mb-3" />
+                <h2 className="text-sm font-bold text-[#02083D]">Direct enquiries</h2>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">Speak to Stardell about quotations, inspections and electrical work.</p>
               </div>
             </div>
-          </ViewportBreatheSection>
+          </section>
 
-          {/* 4. SERVICES PAGE PREVIEW SECTION */}
-          <ViewportBreatheSection id="preview-services" className="py-16 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-                <div>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#002EE6]">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                    What We Do
-                  </span>
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-[#02083D] mt-1.5">
-                    Core Electrical Services
-                  </h2>
-                  <p className="text-slate-600 mt-2 max-w-2xl">
-                    Comprehensive electrical solutions for homeowners, property managers, and
-                    businesses across Queensburgh and greater KZN.
-                  </p>
+          {/* Company introduction */}
+          <section id="preview-about" className="border-b border-slate-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 grid lg:grid-cols-12 gap-10 lg:gap-16">
+              <div className="lg:col-span-4">
+                <div className="flex items-center gap-3 mb-5">
+                  <span className="h-px w-10 bg-[#002EE6]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">About Stardell</span>
                 </div>
-                <button
-                  onClick={() => navigateTo('services')}
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-50 hover:bg-[#002EE6] text-[#002EE6] hover:text-white font-bold text-sm border border-blue-200 hover:border-[#002EE6] transition-all self-start md:self-auto"
-                >
-                  Explore All Services
-                  <ArrowRight className="w-4 h-4" />
+                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Electrical contracting built on safe, reliable work.</h2>
+              </div>
+              <div className="lg:col-span-5">
+                <p className="text-base leading-relaxed text-slate-600">
+                  Stardell Electrical provides reliable electrical installations, fault diagnostics and maintenance for homeowners, landlords and businesses. Based at <strong className="text-slate-800">Factory 2, 59 Carrick Road, Queensburgh, Malvern, 4092 (Above Toms Hardware)</strong>, the business focuses on clean workmanship, clear communication and South African electrical standards.
+                </p>
+                <div className="mt-7 grid sm:grid-cols-2 gap-x-6 gap-y-4">
+                  {[
+                    'Residential and commercial electrical work',
+                    'New solar and backup power installations',
+                    'Electrical inspections and COC enquiries',
+                    'Earthing and lightning protection',
+                  ].map((point) => (
+                    <div key={point} className="flex items-start gap-3 border-t border-slate-300 pt-3">
+                      <CheckCircle2 className="w-4 h-4 text-[#002EE6] shrink-0 mt-0.5" />
+                      <span className="text-sm font-medium text-slate-700">{point}</span>
+                    </div>
+                  ))}
+                </div>
+                <button onClick={() => navigateTo('about')} className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6] hover:text-[#02083D]">
+                  More about Stardell <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
+              <div className="lg:col-span-3">
+                <div className="h-full border border-slate-300 p-6 flex flex-col justify-between">
+                  <div>
+                    <Award className="w-7 h-7 text-[#002EE6]" />
+                    <p className="mt-5 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Professional credential</p>
+                    <h3 className="mt-2 text-xl font-extrabold text-[#02083D]">Master Electrical Licence</h3>
+                  </div>
+                  <p className="mt-8 pt-4 border-t border-slate-300 text-xs leading-relaxed text-slate-600">A professional credential held by Stardell Electrical.</p>
+                </div>
+              </div>
+            </div>
+          </section>
 
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-                {SERVICES_DATA.map((service) => {
+          {/* Priority installation services */}
+          <section id="preview-services" className="border-b border-slate-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+              <div className="grid lg:grid-cols-12 gap-8 items-end mb-9">
+                <div className="lg:col-span-8">
+                  <div className="flex items-center gap-3 mb-5">
+                    <span className="h-px w-10 bg-[#002EE6]" />
+                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Specialist installations</span>
+                  </div>
+                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.05] tracking-tight text-[#02083D]">Power, backup &amp; electrical protection.</h2>
+                </div>
+                <p className="lg:col-span-4 text-sm leading-relaxed text-slate-600">The principal installation services offered by Stardell Electrical, set out clearly by area of work.</p>
+              </div>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px border border-slate-300 bg-slate-300">
+                {SERVICES_DATA.filter((service) => ['solar', 'inverters', 'generators', 'lightning-protection'].includes(service.id)).map((service, index) => {
                   const IconComponent = service.icon;
                   return (
-                    <div
-                      key={service.id}
-                      className="group rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-blue-300 hover:shadow-xl hover:shadow-blue-900/5 transition-all flex flex-col"
-                    >
-                      <div className="relative h-48 overflow-hidden bg-slate-100">
-                        <img
-                          src={service.image}
-                          alt={service.title}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        />
-                        <div className="absolute top-3 left-3">
-                          <span className="px-3 py-1 rounded-full bg-white/95 text-[#02083D] text-xs font-bold shadow-xs">
-                            {service.category}
-                          </span>
-                        </div>
+                    <article key={service.id} className="group bg-white flex flex-col">
+                      <div className="relative aspect-[5/3] overflow-hidden border-b border-slate-200">
+                        <img src={service.image} alt={service.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                        <span className="absolute top-0 left-0 bg-white border-r border-b border-slate-300 px-3 py-2 text-xs font-bold text-[#02083D]">0{index + 1}</span>
                       </div>
-
-                      <div className="p-6 flex-1 flex flex-col">
-                        <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#002EE6] mb-3.5">
-                          <IconComponent className="w-5 h-5" />
-                        </div>
-                        <h3 className="text-xl font-bold text-[#02083D]">{service.title}</h3>
-                        <p className="text-slate-600 text-sm mt-2 leading-relaxed flex-1">
-                          {service.shortDesc}
-                        </p>
-
-                        <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
-                          <button
-                            onClick={() => navigateTo('services')}
-                            className="text-xs font-bold text-slate-500 hover:text-[#02083D] transition-colors"
-                          >
-                            Service Details
-                          </button>
-                          <button
-                            onClick={() => navigateTo('contact', service.title)}
-                            className="inline-flex items-center gap-1.5 text-sm font-bold text-[#002EE6] hover:text-[#02083D] transition-colors"
-                          >
-                            Enquire Now
-                            <ArrowRight className="w-4 h-4" />
-                          </button>
-                        </div>
+                      <div className="p-5 sm:p-6 flex flex-col flex-1">
+                        <IconComponent className="w-5 h-5 text-[#002EE6] mb-4" />
+                        <h3 className="text-lg font-extrabold leading-tight text-[#02083D]">{service.title}</h3>
+                        <p className="mt-3 text-sm text-slate-600 leading-relaxed flex-1">{service.shortDesc}</p>
+                        <button onClick={() => navigateTo('contact', service.title)} className="mt-6 pt-4 border-t border-slate-300 flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wide text-[#002EE6] text-left">
+                          Enquire about this service <ArrowRight className="w-4 h-4 shrink-0" />
+                        </button>
                       </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+          </section>
+
+          {/* Wider electrical service range */}
+          <section className="border-b border-slate-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+              <div className="grid lg:grid-cols-12 gap-8 items-end mb-8">
+                <div className="lg:col-span-8">
+                  <div className="flex items-center gap-3 mb-5">
+                    <span className="h-px w-10 bg-[#002EE6]" />
+                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Additional services</span>
+                  </div>
+                  <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Electrical work for homes and businesses.</h2>
+                </div>
+                <p className="lg:col-span-4 text-sm leading-relaxed text-slate-600">Explore the wider range of electrical maintenance, repair and compliance services.</p>
+              </div>
+              <div className="border-y border-slate-300 divide-y divide-slate-300">
+                {SERVICES_DATA.filter((service) => !['solar', 'inverters', 'generators', 'lightning-protection'].includes(service.id)).map((service, index) => {
+                  const IconComponent = service.icon;
+                  return (
+                    <button key={service.id} onClick={() => navigateTo('contact', service.title)} className="w-full group py-5 grid grid-cols-[34px_1fr_auto] sm:grid-cols-[42px_1.1fr_1.5fr_auto] gap-3 sm:gap-6 items-center text-left hover:bg-slate-50 transition-colors">
+                      <span className="text-xs font-bold text-slate-400">0{index + 1}</span>
+                      <span className="flex items-center gap-3 min-w-0">
+                        <IconComponent className="w-5 h-5 text-[#002EE6] shrink-0" />
+                        <span className="font-bold text-sm sm:text-base text-[#02083D]">{service.title}</span>
+                      </span>
+                      <span className="hidden sm:block text-sm leading-relaxed text-slate-500">{service.shortDesc}</span>
+                      <ArrowRight className="w-4 h-4 text-[#002EE6] group-hover:translate-x-1 transition-transform" />
+                    </button>
+                  );
+                })}
+              </div>
+              <button onClick={() => navigateTo('services')} className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6] hover:text-[#02083D]">
+                View all service details <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
+          </section>
+
+          {/* Compliance information */}
+          <section className="border-b border-slate-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-8">
+                <div className="flex items-center gap-3 mb-5">
+                  <span className="h-px w-10 bg-[#002EE6]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Safety &amp; compliance</span>
+                </div>
+                <h2 className="max-w-3xl text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Electrical safety is central to every installation.</h2>
+                <p className="mt-4 max-w-3xl text-slate-600 leading-relaxed">From electrical inspections and Certificates of Compliance enquiries to earthing and lightning protection, Stardell provides services focused on electrical safety and applicable standards.</p>
+              </div>
+              <div className="lg:col-span-4 border-l-2 border-[#002EE6] pl-6">
+                <ShieldCheck className="w-7 h-7 text-[#002EE6] mb-4" />
+                <h3 className="text-lg font-extrabold text-[#02083D]">Compliance enquiries</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">Discuss COC inspections, electrical testing and protection requirements.</p>
+                <button onClick={() => navigateTo('services')} className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6]">Explore services <ArrowRight className="w-4 h-4" /></button>
+              </div>
+            </div>
+          </section>
+
+          {/* Frequently asked questions */}
+          <section id="preview-faqs" className="border-b border-slate-300">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 grid lg:grid-cols-12 gap-10">
+              <div className="lg:col-span-4">
+                <div className="flex items-center gap-3 mb-5">
+                  <span className="h-px w-10 bg-[#002EE6]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Information</span>
+                </div>
+                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight text-[#02083D]">Frequently asked questions.</h2>
+                <p className="mt-4 text-sm leading-relaxed text-slate-600">Answers to common questions about electrical work, inspections and quotations.</p>
+                <button onClick={() => navigateTo('faqs')} className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#002EE6]">All FAQs <ArrowRight className="w-4 h-4" /></button>
+              </div>
+              <div className="lg:col-span-8 border-t border-slate-300">
+                {FAQS_DATA.slice(0, 4).map((faq, idx) => {
+                  const isOpen = homeFaqIndex === idx;
+                  return (
+                    <div key={idx} className="border-b border-slate-300">
+                      <button onClick={() => setHomeFaqIndex(isOpen ? -1 : idx)} className="w-full py-5 flex items-center justify-between gap-5 text-left">
+                        <span className="font-bold text-[#02083D]">{faq.question}</span>
+                        {isOpen ? <ChevronUp className="w-5 h-5 text-[#002EE6] shrink-0" /> : <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />}
+                      </button>
+                      {isOpen && <div className="pb-5 pr-8 text-sm leading-relaxed text-slate-600">{faq.answer}</div>}
                     </div>
                   );
                 })}
               </div>
-
-              <div className="mt-10 text-center">
-                <button
-                  onClick={() => navigateTo('services')}
-                  className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white font-bold text-sm shadow-md shadow-blue-700/15 transition-colors"
-                >
-                  View Full Service Breakdown &amp; Category Filter
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-              </div>
             </div>
-          </ViewportBreatheSection>
+          </section>
 
-          {/* 5. FAQ PREVIEW SECTION */}
-          <ViewportBreatheSection id="preview-faqs" className="py-16 bg-white">
-            <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="space-y-5">
-                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-                  <div>
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#002EE6]">Common Questions</span>
-                    <h2 className="text-3xl font-extrabold text-[#02083D] mt-1">Frequently Asked Questions</h2>
+          {/* Contact close */}
+          <section className="bg-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
+              <div className="border border-slate-300 grid lg:grid-cols-12">
+                <div className="lg:col-span-8 p-7 sm:p-10">
+                  <div className="flex items-center gap-3 mb-5">
+                    <span className="h-px w-10 bg-[#002EE6]" />
+                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Contact Stardell Electrical</span>
                   </div>
-                  <button onClick={() => navigateTo('faqs')} className="inline-flex items-center gap-1.5 text-sm font-bold text-[#002EE6] hover:text-[#02083D]">Read All FAQs <ArrowRight className="w-4 h-4" /></button>
+                  <h2 className="max-w-2xl text-3xl sm:text-4xl font-extrabold leading-tight text-[#02083D]">Discuss your electrical requirements.</h2>
+                  <p className="mt-4 max-w-2xl text-slate-600 leading-relaxed">Contact Stardell for service enquiries, quotations and electrical compliance assistance.</p>
                 </div>
-                <div className="space-y-3">
-                  {FAQS_DATA.slice(0, 3).map((faq, idx) => {
-                    const isOpen = homeFaqIndex === idx;
-                    return (
-                      <div key={idx} className={`rounded-2xl border transition-all ${
-                        isOpen ? 'border-blue-300 bg-blue-50/35 shadow-xs' : 'border-slate-200 bg-white'
-                      }`}>
-                        <button onClick={() => setHomeFaqIndex(isOpen ? -1 : idx)} className="w-full px-5 py-4 text-left flex items-center justify-between gap-4">
-                          <span className="font-bold text-[#02083D] text-sm sm:text-base">{faq.question}</span>
-                          {isOpen ? <ChevronUp className="w-5 h-5 text-[#002EE6] shrink-0" /> : <ChevronDown className="w-5 h-5 text-slate-400 shrink-0" />}
-                        </button>
-                        {isOpen && <div className="px-5 pb-4 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">{faq.answer}</div>}
-                      </div>
-                    );
-                  })}
-                </div>
-                <div className="pt-1">
-                  <button onClick={() => navigateTo('faqs')} className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-100 hover:bg-blue-50 text-[#02083D] hover:text-[#002EE6] font-bold text-sm transition-colors"><HelpCircle className="w-4 h-4 text-[#002EE6]" /> View All Frequently Asked Questions <ArrowRight className="w-4 h-4" /></button>
+                <div className="lg:col-span-4 border-t lg:border-t-0 lg:border-l border-slate-300 p-7 sm:p-10 flex flex-col justify-center gap-4">
+                  <a href="tel:0314645099" className="inline-flex items-center gap-3 font-bold text-[#02083D]"><Phone className="w-4 h-4 text-[#002EE6]" />031 464 5099</a>
+                  <a href="mailto:info@stardell.co.za" className="inline-flex items-center gap-3 font-bold text-[#02083D]"><Mail className="w-4 h-4 text-[#002EE6]" />info@stardell.co.za</a>
+                  <button onClick={() => navigateTo('contact')} className="mt-2 inline-flex items-center justify-center gap-2 bg-[#002EE6] hover:bg-[#02083D] text-white px-5 py-3.5 text-sm font-bold transition-colors">Request a Quotation <ArrowRight className="w-4 h-4" /></button>
                 </div>
               </div>
             </div>
-          </ViewportBreatheSection>
-
-          {/* 7. CLOSING CONTACT & QUOTE CONVERSION BANNER */}
-          <ViewportBreatheSection className="py-12 pb-20">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="rounded-3xl bg-gradient-to-r from-blue-50 via-white to-emerald-50/70 border border-blue-200 p-8 sm:p-12 shadow-sm flex flex-col lg:flex-row items-center justify-between gap-8">
-                <div className="space-y-3 max-w-2xl text-center lg:text-left">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-emerald-200 text-emerald-700 text-xs font-bold">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                    Fast Quotes &amp; Direct Assistance
-                  </div>
-                  <h2 className="text-3xl sm:text-4xl font-extrabold text-[#02083D]">
-                    Need an Electrician in Queensburgh or KZN?
-                  </h2>
-                  <p className="text-slate-600 text-base">
-                    Contact Stardell Electrical today for a straightforward quotation, fault
-                    inspection, or electrical compliance enquiry.
-                  </p>
-                  <div className="flex flex-wrap items-center justify-center lg:justify-start gap-5 pt-1 text-sm font-semibold text-slate-700">
-                    <span className="flex items-center gap-1.5">
-                      <Phone className="w-4 h-4 text-[#002EE6]" />
-                      031 464 5099
-                    </span>
-                    <span className="flex items-center gap-1.5">
-                      <Mail className="w-4 h-4 text-[#002EE6]" />
-                      info@stardell.co.za
-                    </span>
-                    <span className="flex items-center gap-1.5">
-                      <MapPin className="w-4 h-4 text-emerald-600" />
-                      59 Carrick Road
-                    </span>
-                  </div>
-                </div>
-
-                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0 w-full sm:w-auto">
-                  <button
-                    onClick={() => navigateTo('contact')}
-                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-[#002EE6] hover:bg-[#02083D] text-white font-bold text-base shadow-lg shadow-blue-700/20 transition-all"
-                  >
-                    Go to Contact &amp; Quote Form
-                    <ArrowRight className="w-5 h-5" />
-                  </button>
-                  <a
-                    href={whatsappUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition-colors"
-                  >
-                    <MessageCircle className="w-4 h-4" />
-                    Message on WhatsApp
-                  </a>
-                </div>
-              </div>
-            </div>
-          </ViewportBreatheSection>
+          </section>
         </main>
       )}
 
-      {/* ===================================================================== */}
       {/* PAGE 2: ABOUT US                                                      */}
       {/* ===================================================================== */}
       {activePage === 'about' && (
