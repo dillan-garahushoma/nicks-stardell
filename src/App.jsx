@@ -751,23 +751,91 @@ export default function App() {
             </div>
           </section>
 
-          {/* Contact close */}
+          {/* Homepage quotation request */}
           <section className="bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
-              <div className="border border-slate-300 grid lg:grid-cols-12">
-                <div className="lg:col-span-8 p-7 sm:p-10">
-                  <div className="flex items-center gap-3 mb-5">
-                    <span className="h-px w-10 bg-[#002EE6]" />
-                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Contact Stardell Electrical</span>
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+              <div className="max-w-3xl">
+                <div className="flex items-center gap-3 mb-5">
+                  <span className="h-px w-10 bg-[#002EE6]" />
+                  <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#002EE6]">Contact Stardell Electrical</span>
+                </div>
+                <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight text-[#02083D]">Discuss your electrical requirements.</h2>
+                <p className="mt-4 text-slate-600 leading-relaxed">Provide a few details about the work you need. Stardell Electrical can then follow up with you about your quotation.</p>
+              </div>
+
+              <div className="mt-9 border border-slate-300">
+                {quoteSubmitted ? (
+                  <div className="p-8 sm:p-12 text-center">
+                    <CheckCircle2 className="w-10 h-10 text-[#002EE6] mx-auto" />
+                    <h3 className="mt-4 text-2xl font-extrabold text-[#02083D]">Quotation request prepared</h3>
+                    <p className="mt-3 max-w-xl mx-auto text-sm leading-relaxed text-slate-600">
+                      Thank you, <strong>{quoteForm.fullName || 'Client'}</strong>. Your enquiry details are ready. This demo form does not transmit submissions; the live website will need an email or backend integration to deliver requests to Stardell.
+                    </p>
+                    <button onClick={() => setQuoteSubmitted(false)} className="mt-6 inline-flex items-center gap-2 border border-slate-400 px-5 py-3 text-sm font-bold text-[#02083D] hover:border-[#002EE6] hover:text-[#002EE6] transition-colors">
+                      Submit another enquiry <ArrowRight className="w-4 h-4" />
+                    </button>
                   </div>
-                  <h2 className="max-w-2xl text-3xl sm:text-4xl font-extrabold leading-tight text-[#02083D]">Discuss your electrical requirements.</h2>
-                  <p className="mt-4 max-w-2xl text-slate-600 leading-relaxed">Contact Stardell for service enquiries, quotations and electrical compliance assistance.</p>
-                </div>
-                <div className="lg:col-span-4 border-t lg:border-t-0 lg:border-l border-slate-300 p-7 sm:p-10 flex flex-col justify-center gap-4">
-                  <a href="tel:0314645099" className="inline-flex items-center gap-3 font-bold text-[#02083D]"><Phone className="w-4 h-4 text-[#002EE6]" />031 464 5099</a>
-                  <a href="mailto:info@stardell.co.za" className="inline-flex items-center gap-3 font-bold text-[#02083D]"><Mail className="w-4 h-4 text-[#002EE6]" />info@stardell.co.za</a>
-                  <button onClick={() => navigateTo('contact')} className="mt-2 inline-flex items-center justify-center gap-2 bg-[#002EE6] hover:bg-[#02083D] text-white px-5 py-3.5 text-sm font-bold transition-colors">Request a Quotation <ArrowRight className="w-4 h-4" /></button>
-                </div>
+                ) : (
+                  <form onSubmit={handleQuoteSubmit} className="p-6 sm:p-9 lg:p-10">
+                    <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-6 border-b border-slate-300">
+                      <div>
+                        <h3 className="text-xl font-extrabold text-[#02083D]">Request a quotation</h3>
+                        <p className="mt-1 text-sm text-slate-500">Fields marked with * are required.</p>
+                      </div>
+                      <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">Stardell Electrical · KZN</span>
+                    </div>
+
+                    <div className="grid md:grid-cols-2 gap-x-8 gap-y-6 mt-7">
+                      <div>
+                        <label htmlFor="home-quote-name" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Full name *</label>
+                        <input id="home-quote-name" type="text" required autoComplete="name" placeholder="Your full name" value={quoteForm.fullName} onChange={(e) => setQuoteForm({ ...quoteForm, fullName: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                      </div>
+                      <div>
+                        <label htmlFor="home-quote-phone" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Phone / WhatsApp number *</label>
+                        <input id="home-quote-phone" type="tel" required autoComplete="tel" placeholder="e.g. 082 123 4567" value={quoteForm.phone} onChange={(e) => setQuoteForm({ ...quoteForm, phone: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                      </div>
+                      <div>
+                        <label htmlFor="home-quote-email" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Email address</label>
+                        <input id="home-quote-email" type="email" autoComplete="email" placeholder="you@example.co.za" value={quoteForm.email} onChange={(e) => setQuoteForm({ ...quoteForm, email: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                      </div>
+                      <div>
+                        <label htmlFor="home-quote-suburb" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Property suburb / area *</label>
+                        <input id="home-quote-suburb" type="text" required autoComplete="address-level2" placeholder="Where is the work required?" value={quoteForm.suburb} onChange={(e) => setQuoteForm({ ...quoteForm, suburb: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none" />
+                      </div>
+                      <div>
+                        <label htmlFor="home-quote-service" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Electrical service needed *</label>
+                        <select id="home-quote-service" required value={quoteForm.serviceType} onChange={(e) => setQuoteForm({ ...quoteForm, serviceType: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none">
+                          {SERVICES_DATA.map((service) => <option key={service.id} value={service.title}>{service.title}</option>)}
+                          <option value="General Electrical Enquiry">General Electrical Enquiry</option>
+                        </select>
+                      </div>
+                      <div>
+                        <label htmlFor="home-quote-timeframe" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Timeframe *</label>
+                        <select id="home-quote-timeframe" required value={quoteForm.urgency} onChange={(e) => setQuoteForm({ ...quoteForm, urgency: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none">
+                          <option value="Standard Quotation">Standard quotation</option>
+                          <option value="Urgent Fault / Repair">Urgent fault / repair</option>
+                          <option value="Property Transfer / COC">Property transfer / COC</option>
+                        </select>
+                      </div>
+                      <div className="md:col-span-2">
+                        <label htmlFor="home-quote-description" className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Description of work or electrical issue *</label>
+                        <textarea id="home-quote-description" rows={5} required placeholder="Describe the work required, the property, or the electrical issue..." value={quoteForm.description} onChange={(e) => setQuoteForm({ ...quoteForm, description: e.target.value })} className="w-full px-4 py-3 border border-slate-300 bg-white text-sm text-[#02083D] placeholder:text-slate-400 focus:border-[#002EE6] focus:ring-2 focus:ring-blue-100 outline-none resize-y" />
+                      </div>
+                    </div>
+
+                    <div className="mt-8 pt-6 border-t border-slate-300 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                      <p className="text-xs leading-relaxed text-slate-500 max-w-lg">Submitting this demo form will display a confirmation only. A live submission endpoint must be connected before launch.</p>
+                      <button type="submit" className="inline-flex items-center justify-center gap-3 bg-[#002EE6] hover:bg-[#02083D] text-white px-7 py-4 text-sm font-bold transition-colors shrink-0">
+                        Submit quotation request <Send className="w-4 h-4" />
+                      </button>
+                    </div>
+                  </form>
+                )}
+              </div>
+
+              <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-slate-200 pt-5 text-sm">
+                <a href="tel:0314645099" className="inline-flex items-center gap-2 font-bold text-[#02083D] hover:text-[#002EE6]"><Phone className="w-4 h-4 text-[#002EE6]" />031 464 5099</a>
+                <a href="mailto:info@stardell.co.za" className="inline-flex items-center gap-2 font-semibold text-[#02083D] hover:text-[#002EE6]"><Mail className="w-4 h-4 text-[#002EE6]" />info@stardell.co.za</a>
               </div>
             </div>
           </section>
