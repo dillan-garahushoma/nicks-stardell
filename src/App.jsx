@@ -832,8 +832,7 @@ export default function App() {
                       </div>
                     </div>
 
-                    <div className="mt-8 pt-6 border-t border-slate-300 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
-                      <p className="text-xs leading-relaxed text-slate-500 max-w-lg">Submitting this demo form will display a confirmation only. A live submission endpoint must be connected before launch.</p>
+                    <div className="mt-8 pt-6 border-t border-slate-300 flex justify-end">
                       <button type="submit" className="inline-flex items-center justify-center gap-3 bg-[#002EE6] hover:bg-[#02083D] text-white px-7 py-4 text-sm font-bold transition-colors shrink-0">
                         Submit quotation request <Send className="w-4 h-4" />
                       </button>
@@ -842,10 +841,6 @@ export default function App() {
                 )}
               </div>
 
-              <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-slate-200 pt-5 text-sm">
-                <a href="tel:0314645099" className="inline-flex items-center gap-2 font-bold text-[#02083D] hover:text-[#002EE6]"><Phone className="w-4 h-4 text-[#002EE6]" />031 464 5099</a>
-                <a href="mailto:info@stardell.co.za" className="inline-flex items-center gap-2 font-semibold text-[#02083D] hover:text-[#002EE6]"><Mail className="w-4 h-4 text-[#002EE6]" />info@stardell.co.za</a>
-              </div>
             </div>
           </section>
         </main>
