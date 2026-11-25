@@ -57,9 +57,13 @@ select {
 }
 
 
-/* A restrained line traces the edge of the visible browser viewport once on load. */
+/* A restrained frame draws once, then remains around the full page height. */
+.site-shell {
+  position: relative;
+}
+
 .viewport-border-trace {
-  position: fixed;
+  position: absolute;
   inset: 9px;
   z-index: 60;
   pointer-events: none;
