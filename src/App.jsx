@@ -102,8 +102,7 @@ const SERVICES_DATA = [
       'Complete new-build residential wiring, partial home rewiring, plug point additions, and dedicated appliance circuits.',
     fullDesc:
       'Safe, SANS-compliant electrical installations for houses, townhouses, and apartments across Queensburgh, Malvern, and greater KZN. From adding extra wall sockets to full property rewires.',
-    image:
-      'https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.pexels.com/photos/5691642/pexels-photo-5691642.jpeg?auto=compress&cs=tinysrgb&w=1400',
     icon: HomeIcon,
     highlights: [
       'New plug points & dedicated stove/geyser circuits',
@@ -119,8 +118,7 @@ const SERVICES_DATA = [
       'Distribution board replacements, circuit breaker upgrades, earth leakage troubleshooting, and neat circuit labelling.',
     fullDesc:
       'Outdated or tripping distribution boards pose serious safety risks. We inspect, repair, and upgrade residential and small-business DB boards with clearly labelled breakers and compliant protection.',
-    image:
-      'https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.pexels.com/photos/38171184/pexels-photo-38171184/free-photo-of-close-up-of-electrical-circuit-breakers-panel.jpeg?auto=compress&cs=tinysrgb&w=1400',
     icon: ShieldCheck,
     highlights: [
       'Tripping breaker & earth leakage diagnosis',
@@ -136,8 +134,7 @@ const SERVICES_DATA = [
       'Thorough electrical safety inspections, fault rectification, and compliance certification for property transfers and insurance.',
     fullDesc:
       'Buying, selling, or insuring a property requires a valid Electrical Certificate of Compliance. We conduct full installation testing and assist with any required remedial repairs.',
-    image:
-      'https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.pexels.com/photos/5767595/pexels-photo-5767595.jpeg?auto=compress&cs=tinysrgb&w=1400',
     icon: FileText,
     highlights: [
       'Pre-sale & transfer electrical inspections',
@@ -153,8 +150,7 @@ const SERVICES_DATA = [
       'Systematic diagnostics for power outages, tripping circuits, overheating plugs, and damaged cabling.',
     fullDesc:
       'When part of your home or business loses power or trips intermittently, we trace the root cause accurately and carry out lasting, compliant repairs.',
-    image:
-      'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.pexels.com/photos/11679114/pexels-photo-11679114.jpeg?auto=compress&cs=tinysrgb&w=1400',
     icon: AlertTriangle,
     highlights: [
       'Short-circuit & open-neutral tracing',
@@ -170,8 +166,7 @@ const SERVICES_DATA = [
       'Energy-efficient LED downlights, day-night perimeter floodlights, garden lighting, and motion sensor installations.',
     fullDesc:
       'Improve visibility, security, and energy efficiency around your property with modern LED retrofits, automated day-night switches, and weatherproof exterior fittings.',
-    image:
-      'https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.pexels.com/photos/1253128/pexels-photo-1253128.jpeg?auto=compress&cs=tinysrgb&w=1400',
     icon: Lightbulb,
     highlights: [
       'LED downlight & indoor fixture upgrades',
@@ -187,8 +182,7 @@ const SERVICES_DATA = [
       'Reliable electrical maintenance, office lighting upgrades, three-phase checks, and distribution repairs for local businesses.',
     fullDesc:
       'Supporting shops, offices, workshops, and commercial premises in Queensburgh and surrounding KZN industrial hubs with reliable electrical installations and preventative maintenance.',
-    image:
-      'https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=900&q=80',
+    image: 'https://cdn.prod.website-files.com/642651aa49a5edc4b845ab95/642e8541874aa76cc3eddda0_3.webp',
     icon: Building2,
     highlights: [
       'Office & retail lighting and power distribution',
@@ -202,7 +196,7 @@ const SERVICES_DATA = [
     title: 'New Solar Equipment Installation',
     shortDesc: 'Installation of brand-new solar equipment for residential and business properties.',
     fullDesc: 'Stardell Electrical installs new solar equipment and associated electrical components. The service is limited to brand-new equipment; pre-owned and second-hand solar equipment is not installed.',
-    image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.pexels.com/photos/17762230/pexels-photo-17762230/free-photo-of-solar-panels-on-house-roof.jpeg?auto=compress&cs=tinysrgb&w=1400',
     icon: Zap,
     highlights: ['Installation of brand-new solar equipment only', 'Solar system setup for homes and businesses', 'Electrical integration and safety checks'],
   },
@@ -212,7 +206,7 @@ const SERVICES_DATA = [
     title: 'Inverter Installation',
     shortDesc: 'Installation and electrical integration of inverter systems for backup power.',
     fullDesc: 'Installation of inverter systems for residential and commercial properties, with the configuration tailored to site conditions and power requirements.',
-    image: 'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
+    image: 'https://ireland.apollo.olxcdn.com/v1/files/yj10ldfv4yzi-PL/image%3Bs%3D1080x1440',
     icon: Layers,
     highlights: ['New inverter system installation', 'Electrical connections and system integration', 'Site-specific backup power setup'],
   },
@@ -222,7 +216,7 @@ const SERVICES_DATA = [
     title: 'Generator Installation',
     shortDesc: 'Generator installation and electrical integration for backup power requirements.',
     fullDesc: 'Generator installation services for homes and businesses, including electrical integration suited to the property and its backup power needs.',
-    image: 'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
+    image: 'https://hga.com/wp-content/uploads/2017/12/General-Mitchell-International-Airport-interior-3.jpg',
     icon: Building2,
     highlights: ['Generator installation', 'Electrical integration and changeover arrangements', 'Backup power solutions for homes and businesses'],
   },
@@ -232,7 +226,7 @@ const SERVICES_DATA = [
     title: 'Earthing & Lightning Protection',
     shortDesc: 'Installation and certification of earthing and lightning protection systems.',
     fullDesc: 'Installation and certification of earthing and lightning protection systems to help protect people, buildings and electrical assets from lightning-related risks.',
-    image: 'https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=900&q=80',
+    image: 'https://www.earthcoreminerals.in/images/Earthing-Grade-Bentonite-th.jpg',
     icon: ShieldCheck,
     highlights: ['Lightning protection system installation', 'Earthing system installation', 'Inspection and certification of lightning protection systems'],
   },
@@ -596,8 +590,8 @@ export default function App() {
                   <div className="relative rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-xl">
                     <div className="relative h-72 sm:h-80 overflow-hidden">
                       <img
-                        src="https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=1000&q=80"
-                        alt="Qualified electrician inspecting distribution board wiring"
+                        src="https://images.pexels.com/photos/28942196/pexels-photo-28942196/free-photo-of-detailed-interior-of-an-electrical-control-panel.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                        alt="Detailed interior of an electrical control panel with organised circuits and connections"
                         className="w-full h-full object-cover"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#02083D]/90 via-[#02083D]/25 to-transparent" />
@@ -1144,8 +1138,8 @@ export default function App() {
               <div className="lg:col-span-6">
                 <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg">
                   <img
-                    src="https://images.unsplash.com/photo-1558402529-d2638a7023e9?auto=format&fit=crop&w=1000&q=80"
-                    alt="Electrical engineering and safety inspection"
+                    src="https://images.pexels.com/photos/14129563/pexels-photo-14129563.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                    alt="Exposed electrical conduits and lighting infrastructure in a modern building"
                     className="w-full h-80 sm:h-96 object-cover"
                   />
                   <div className="bg-slate-900 text-white p-6 flex items-center justify-between gap-4">
