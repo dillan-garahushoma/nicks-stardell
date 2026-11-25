@@ -207,6 +207,50 @@ const SERVICES_DATA = [
     ],
     verificationNote: 'Confirm exact commercial & industrial scope with owner',
   },
+  {
+    id: 'solar',
+    category: 'Solar',
+    title: 'New Solar Equipment Installation',
+    shortDesc: 'Installation of brand-new solar equipment for residential and business properties.',
+    fullDesc: 'Stardell Electrical installs new solar equipment and associated electrical components. The service is limited to brand-new equipment; pre-owned and second-hand solar equipment is not installed.',
+    image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80',
+    icon: Zap,
+    highlights: ['Installation of brand-new solar equipment only', 'Solar system setup for homes and businesses', 'Electrical integration and safety checks'],
+    verificationNote: 'Confirm solar system design, supply options and certification scope',
+  },
+  {
+    id: 'inverters',
+    category: 'Backup Power',
+    title: 'Inverter Installation',
+    shortDesc: 'Installation and electrical integration of inverter systems for backup power.',
+    fullDesc: 'Installation of inverter systems for residential and commercial properties, with the configuration tailored to site conditions and power requirements.',
+    image: 'https://images.unsplash.com/photo-1473341304170-971938b524f3?auto=format&fit=crop&w=900&q=80',
+    icon: Layers,
+    highlights: ['New inverter system installation', 'Electrical connections and system integration', 'Site-specific backup power setup'],
+    verificationNote: 'Confirm inverter brands, capacities and battery supply scope',
+  },
+  {
+    id: 'generators',
+    category: 'Backup Power',
+    title: 'Generator Installation',
+    shortDesc: 'Generator installation and electrical integration for backup power requirements.',
+    fullDesc: 'Generator installation services for homes and businesses, including electrical integration suited to the property and its backup power needs.',
+    image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80',
+    icon: Building2,
+    highlights: ['Generator installation', 'Electrical integration and changeover arrangements', 'Backup power solutions for homes and businesses'],
+    verificationNote: 'Confirm generator supply, capacity range and changeover scope',
+  },
+  {
+    id: 'lightning-protection',
+    category: 'Lightning Protection',
+    title: 'Earthing & Lightning Protection',
+    shortDesc: 'Installation and certification of earthing and lightning protection systems.',
+    fullDesc: 'Installation and certification of earthing and lightning protection systems to help protect people, buildings and electrical assets from lightning-related risks.',
+    image: 'https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=900&q=80',
+    icon: ShieldCheck,
+    highlights: ['Lightning protection system installation', 'Earthing system installation', 'Inspection and certification of lightning protection systems'],
+    verificationNote: 'Confirm applicable ELPA membership/certification details and certification authority',
+  },
 ];
 
 const PORTFOLIO_SLOTS = [
@@ -253,7 +297,7 @@ const PORTFOLIO_SLOTS = [
   {
     slotNumber: '06',
     title: 'Stardell Electrical Team / Service Vehicle',
-    area: '59 Carrick Road, Queensburgh',
+    area: 'Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 — ABOVE TOMS HARDWARE',
     category: 'Company',
     instruction:
       'Replace with an authentic team portrait or branded Stardell Electrical vehicle photo.',
@@ -264,7 +308,7 @@ const FAQS_DATA = [
   {
     question: 'Which areas in KZN does Stardell Electrical service?',
     answer:
-      'We are based at 59 Carrick Road in the Queensburgh / Malvern / Cavendish area and service residential and commercial clients across Queensburgh and surrounding KZN suburbs. Contact us to confirm call-out availability for your specific suburb.',
+      'We are based at Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 (above Toms Hardware) and service residential and commercial clients across KZN. Contact us to confirm call-out availability for your specific suburb.',
     verified: true,
   },
   {
@@ -446,7 +490,7 @@ export default function App() {
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-[#002EE6]" />
-              59 Carrick Road, Queensburgh / Malvern, KZN
+              Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 — ABOVE TOMS HARDWARE
             </span>
             <span className="flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
@@ -592,7 +636,7 @@ export default function App() {
                   </div>
 
                   <h1 className="text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-[#02083D] leading-[1.1]">
-                    Safe, Compliant &amp; Dependable{' '}
+                    Safe, Compliant &amp; Reliable{' '}
                     <span className="text-[#002EE6]">Electrical Services</span> in KZN.
                   </h1>
 
@@ -684,7 +728,7 @@ export default function App() {
                           Local KZN Electrical Contractors
                         </p>
                         <p className="text-lg font-bold mt-0.5">
-                          59 Carrick Road, Queensburgh / Malvern
+                          Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 / Malvern
                         </p>
                       </div>
                     </div>
@@ -795,7 +839,7 @@ export default function App() {
                   <p className="text-slate-600 text-base leading-relaxed">
                     Stardell Electrical provides dependable electrical installations, fault diagnostics,
                     and maintenance services for homeowners, landlords, and businesses. Based at{' '}
-                    <strong className="text-slate-800">59 Carrick Road</strong>, we focus on clean
+                    <strong className="text-slate-800">Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 (Above Toms Hardware)</strong>, we focus on clean
                     workmanship, transparent communication, and strict adherence to South African
                     wiring standards.
                   </p>
@@ -857,7 +901,7 @@ export default function App() {
                           Base Location
                         </span>
                         <p className="font-bold text-slate-900 text-sm mt-1">
-                          59 Carrick Road, Queensburgh / Malvern
+                          Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 / Malvern
                         </p>
                       </div>
                       <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100">
@@ -1078,7 +1122,7 @@ export default function App() {
                     Based in Queensburgh. Serving Greater KZN.
                   </h2>
                   <p className="text-blue-100 text-sm mt-3 leading-relaxed">
-                    Strategically located at <strong className="text-white">59 Carrick Road</strong>{' '}
+                    Strategically located at <strong className="text-white">Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 (Above Toms Hardware)</strong>{' '}
                     for convenient access to residential homes and commercial hubs across KZN.
                   </p>
 
@@ -1251,7 +1295,7 @@ export default function App() {
                 </h1>
                 <p className="text-slate-600 text-base leading-relaxed">
                   Stardell Electrical provides reliable residential and commercial electrical
-                  services from our base at <strong>59 Carrick Road</strong> in the
+                  services from our base at <strong>Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 (Above Toms Hardware)</strong> in the
                   Queensburgh / Malvern / Cavendish area of KZN, KwaZulu-Natal.
                 </p>
                 <p className="text-slate-600 text-base leading-relaxed">
@@ -1259,6 +1303,31 @@ export default function App() {
                   conducting a pre-sale electrical inspection, we focus on neat workmanship, clear
                   communication, and strict adherence to South African electrical safety standards.
                 </p>
+
+                <div className="grid sm:grid-cols-2 gap-4 pt-2">
+                  <div className="rounded-2xl border border-blue-200 bg-blue-50/70 p-5">
+                    <div className="flex items-center gap-3">
+                      <div className="w-11 h-11 rounded-xl bg-[#02083D] text-white flex items-center justify-center">
+                        <Award className="w-6 h-6" />
+                      </div>
+                      <div>
+                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#002EE6]">Professional Credential</p>
+                        <p className="font-extrabold text-[#02083D]">Master Electrical Licence</p>
+                      </div>
+                    </div>
+                    <p className="text-xs text-slate-600 mt-3">Stardell Electrical holds a Master Electrical Licence.</p>
+                  </div>
+                  <a href="https://elpasa.org.za/" target="_blank" rel="noreferrer" className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-blue-300 hover:shadow-md transition-all">
+                    <div className="flex items-center gap-3">
+                      <div className="w-11 h-11 rounded-xl bg-amber-100 text-[#02083D] flex items-center justify-center font-black text-sm">ELPA</div>
+                      <div>
+                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#002EE6]">Industry Association</p>
+                        <p className="font-extrabold text-[#02083D]">Earthing &amp; Lightning Protection Association</p>
+                      </div>
+                    </div>
+                    <p className="text-xs text-slate-600 mt-3">Learn about the South African association for the lightning protection industry.</p>
+                  </a>
+                </div>
 
                 {showScopeNotes && (
                   <div className="p-4 rounded-xl bg-blue-50/70 border border-blue-200 text-xs text-blue-900 space-y-1">
@@ -1303,7 +1372,7 @@ export default function App() {
                         KZN Service Hub
                       </span>
                       <p className="font-bold text-base mt-0.5">
-                        59 Carrick Road, Queensburgh / Malvern
+                        Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 / Malvern
                       </p>
                     </div>
                     <a
@@ -1374,7 +1443,7 @@ export default function App() {
 
             {/* Category Filter */}
             <div className="flex flex-wrap items-center gap-2">
-              {['All', 'Residential', 'Maintenance', 'Compliance', 'Commercial'].map((cat) => (
+              {['All', 'Residential', 'Maintenance', 'Compliance', 'Commercial', 'Solar', 'Backup Power', 'Lightning Protection'].map((cat) => (
                 <button
                   key={cat}
                   onClick={() => setServiceFilter(cat)}
@@ -1702,7 +1771,7 @@ export default function App() {
                         Location
                       </span>
                       <p className="text-sm font-bold text-[#02083D]">
-                        59 Carrick Road, Queensburgh / Malvern, KZN, KZN
+                        Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 — ABOVE TOMS HARDWARE
                       </p>
                     </div>
                   </div>
@@ -1727,7 +1796,7 @@ export default function App() {
                 <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
                   <iframe
                     title="Stardell Electrical Location - 59 Carrick Road Queensburgh KZN"
-                    src="https://www.google.com/maps?q=59%20Carrick%20Road%2C%20Queensburgh%2C%20KZN&output=embed"
+                    src="https://www.google.com/maps?q=Factory%202%2C%2059%20Carrick%20Road%2C%20Queensburgh%20Malvern%2C%204092&output=embed"
                     className="w-full h-60 border-0"
                     loading="lazy"
                   />
@@ -1981,7 +2050,7 @@ export default function App() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                  <span>59 Carrick Road, Queensburgh / Malvern, KZN</span>
+                  <span>Factory 2, Factory 2, 59 Carrick Road, Queensburgh Malvern, 4092 Malvern, 4092 — ABOVE TOMS HARDWARE</span>
                 </li>
               </ul>
             </div>
