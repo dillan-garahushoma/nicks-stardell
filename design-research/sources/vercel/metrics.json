@@ -1,0 +1,640 @@
+{
+  "slug": "vercel",
+  "url": "https://vercel.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://vercel.com/",
+      "title": "Agentic Infrastructure - Vercel",
+      "docHeight": 5333,
+      "overflowX": false,
+      "maxContainerWidth": 1392,
+      "h1": {
+        "tag": "H1",
+        "text": "Agentic Infrastructure",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "64px",
+        "fontWeight": "400",
+        "letterSpacing": "-3.84px",
+        "lineHeight": "64px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 444,
+        "height": 128
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Build agents on infrastructure that thinks like them",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "56px",
+        "fontWeight": "450",
+        "letterSpacing": "-3.36px",
+        "lineHeight": "56px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 673,
+        "height": 112
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nProducts\nResources\nEnterprise\nPricing\nGet a Demo\nLog In\nSign Up\n",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgb(250, 250, 250)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 5333
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Products\nResources\nEnterprise\nPricing\nGet a Demo\nLog In\nSign Up",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 64
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 37,
+        "height": 34
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Get a Demo",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "6px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0px 0px 1px",
+        "backdropFilter": null,
+        "width": 101,
+        "height": 32
+      },
+      "secondaryBtn": {
+        "tag": "BUTTON",
+        "text": "Products",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(77, 77, 77)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 94,
+        "height": 32
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          10
+        ],
+        [
+          "rgb(250, 250, 250)",
+          3
+        ],
+        [
+          "rgb(23, 23, 23)",
+          3
+        ],
+        [
+          "oklab(0.984799 0.0000446141 0.0000197291 / 0.5)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(23, 23, 23)",
+          154
+        ],
+        [
+          "rgb(77, 77, 77)",
+          19
+        ],
+        [
+          "rgb(0, 0, 0)",
+          3
+        ],
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(0, 114, 245)",
+          1
+        ]
+      ],
+      "imgCount": 23,
+      "imgsSample": [
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=%2Fvc-ap-vercel-marketing%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Ffallbac",
+          "w": 1920,
+          "h": 1280,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=%2Fvc-ap-vercel-marketing%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Ffallbac",
+          "w": 1920,
+          "h": 1280,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-mobile-dark.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-mobile-light.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-desktop-dark.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-desktop-light.webp",
+          "w": 950,
+          "h": 500,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/zapier-mobile-dark.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Ship apps that scale from zero to millions instant"
+        }
+      ],
+      "fontsLoaded": [
+        "Geist Mono:100 900",
+        "GeistSans:100 900"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/07a39a8a4660cc7c.p.1v5bejj26fx9h.woff2",
+          "type": "link",
+          "bytes": 23408
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Circle.p.33ptqjycga8_k.woff2",
+          "type": "link",
+          "bytes": 28344
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Grid.p.2u9udzfirdsy9.woff2",
+          "type": "link",
+          "bytes": 28668
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Line.p.2mkbez_3692ug.woff2",
+          "type": "link",
+          "bytes": 18420
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Square.p.3i-voztpvqxl2.woff2",
+          "type": "link",
+          "bytes": 28840
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Triangle.p.2yt1keahkoo6c.woff2",
+          "type": "link",
+          "bytes": 29060
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2",
+          "type": "link",
+          "bytes": 69876
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1s0v_1sq3cfwy.css",
+          "type": "link",
+          "bytes": 151259
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2",
+          "type": "link",
+          "bytes": 69876
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/2vc1npqubwvkg.js",
+          "type": "script",
+          "bytes": 67765
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/0gllih_mdcwf2.js",
+          "type": "script",
+          "bytes": 64816
+        },
+        {
+          "name": "https://vercel.com/enterprise?_rsc=amwXbNRrJ_5boUTJ",
+          "type": "fetch",
+          "bytes": 48875
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/329tqukq8bmrz.js",
+          "type": "script",
+          "bytes": 48761
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/14xq5yptuqatk.js",
+          "type": "script",
+          "bytes": 38193
+        },
+        {
+          "name": "https://vercel.com/pricing?_rsc=5M89LX9eELkOfjz-",
+          "type": "fetch",
+          "bytes": 36338
+        }
+      ],
+      "totalTransferredKB": 1444,
+      "navItems": [],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 9,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://vercel.com/",
+      "title": "Agentic Infrastructure - Vercel",
+      "docHeight": 4999,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Agentic Infrastructure",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "letterSpacing": "-2.88px",
+        "lineHeight": "56px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 327,
+        "height": 112
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Build agents on infrastructure that thinks like them",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "32px",
+        "fontWeight": "450",
+        "letterSpacing": "-1.6px",
+        "lineHeight": "40px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 327,
+        "height": 120
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nDrop to deploy\nLoading\nAgentic Infrastructure\n\nFor coding agents",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgb(250, 250, 250)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 4999
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 64
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 37,
+        "height": 34
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0px 0px 1px",
+        "backdropFilter": null,
+        "width": 327,
+        "height": 40
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "GeistSans, \"GeistSans Fallback\"",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "28px",
+        "color": "rgb(23, 23, 23)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 351,
+        "height": 40
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          10
+        ],
+        [
+          "rgb(250, 250, 250)",
+          3
+        ],
+        [
+          "rgb(23, 23, 23)",
+          3
+        ],
+        [
+          "oklab(0.984799 0.0000446141 0.0000197291 / 0.5)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(23, 23, 23)",
+          154
+        ],
+        [
+          "rgb(77, 77, 77)",
+          19
+        ],
+        [
+          "rgb(0, 0, 0)",
+          3
+        ],
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(0, 114, 245)",
+          1
+        ]
+      ],
+      "imgCount": 23,
+      "imgsSample": [
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=%2Fvc-ap-vercel-marketing%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Ffallbac",
+          "w": 1920,
+          "h": 1280,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=%2Fvc-ap-vercel-marketing%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Ffallbac",
+          "w": 1920,
+          "h": 1280,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-mobile-dark.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-mobile-light.webp",
+          "w": 375,
+          "h": 299,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-desktop-dark.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-desktop-light.webp",
+          "w": 247,
+          "h": 130,
+          "loading": "lazy",
+          "alt": "Build agents on infrastructure that thinks like th"
+        },
+        {
+          "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/zapier-mobile-dark.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Ship apps that scale from zero to millions instant"
+        }
+      ],
+      "fontsLoaded": [
+        "Geist Mono:100 900",
+        "GeistSans:100 900"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/07a39a8a4660cc7c.p.1v5bejj26fx9h.woff2",
+          "type": "link",
+          "bytes": 23408
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Circle.p.33ptqjycga8_k.woff2",
+          "type": "link",
+          "bytes": 28344
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Grid.p.2u9udzfirdsy9.woff2",
+          "type": "link",
+          "bytes": 28668
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Line.p.2mkbez_3692ug.woff2",
+          "type": "link",
+          "bytes": 18420
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Square.p.3i-voztpvqxl2.woff2",
+          "type": "link",
+          "bytes": 28840
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/GeistPixel_Triangle.p.2yt1keahkoo6c.woff2",
+          "type": "link",
+          "bytes": 29060
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2",
+          "type": "link",
+          "bytes": 69876
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1s0v_1sq3cfwy.css",
+          "type": "link",
+          "bytes": 151259
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2",
+          "type": "link",
+          "bytes": 69876
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/2vc1npqubwvkg.js",
+          "type": "script",
+          "bytes": 67765
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/0gllih_mdcwf2.js",
+          "type": "script",
+          "bytes": 64816
+        },
+        {
+          "name": "https://vercel.com/enterprise?_rsc=amwXbNRrJ_5boUTJ",
+          "type": "fetch",
+          "bytes": 48875
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/329tqukq8bmrz.js",
+          "type": "script",
+          "bytes": 48761
+        },
+        {
+          "name": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/14xq5yptuqatk.js",
+          "type": "script",
+          "bytes": 38193
+        },
+        {
+          "name": "https://vercel.com/pricing?_rsc=5M89LX9eELkOfjz-",
+          "type": "fetch",
+          "bytes": 36338
+        }
+      ],
+      "totalTransferredKB": 1445,
+      "navItems": [
+        "AI SDK",
+        "AI Gateway",
+        "Sandbox",
+        "Passport",
+        "Connect",
+        "eve",
+        "Build and deploy",
+        "Vercel CI",
+        "Fluid Compute",
+        "Content Delivery",
+        "Observability"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 9,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

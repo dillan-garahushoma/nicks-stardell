@@ -1,0 +1,524 @@
+{
+  "slug": "wago",
+  "url": "https://www.wago.com/global/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.wago.com/global/",
+      "title": "WAGO | Reliable Solutions for Many Sectors and Industries | WAGO",
+      "docHeight": 5412,
+      "overflowX": false,
+      "maxContainerWidth": 1220,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "Product Categories",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "36px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1220,
+        "height": 36
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Contact\nLogin\n\nProducts\n\nSolutions\n\nTrends\n\nCareers\n\nCompany\n\nCustomer Service\n\n",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgb(239, 240, 241)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 900
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Contact\nLogin\n\nProducts\n\nSolutions\n\nTrends\n\nCareers\n\nCompany\n\nCustomer Service\n\n",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 8px 0px",
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 144
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 147,
+        "height": 54
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Learn More",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgb(110, 200, 0)",
+        "borderRadius": "7px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 135,
+        "height": 48
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 147,
+        "height": 54
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          15
+        ],
+        [
+          "rgb(110, 200, 0)",
+          4
+        ],
+        [
+          "rgb(239, 240, 241)",
+          3
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(31, 40, 55)",
+          158
+        ],
+        [
+          "rgb(0, 0, 238)",
+          1
+        ],
+        [
+          "rgb(110, 200, 0)",
+          1
+        ]
+      ],
+      "imgCount": 21,
+      "imgsSample": [
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/f8d6fc00a7e64db0a8df1e8f52586e91?v=fc11f245&width=1220&height=406&transform=t",
+          "w": 1220,
+          "h": 406,
+          "loading": "eager",
+          "alt": "campaign de app point website_2000x666"
+        },
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/71d391e87ec44930841c196d019e8589?v=dddb9c37&width=1220&height=406&transform=t",
+          "w": 1220,
+          "h": 406,
+          "loading": "lazy",
+          "alt": "CH-2405019_MOS_Huetten-Company_Germany_Case-47_GWA"
+        },
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/dc6e05beb6de49fb9f2097347a74f2f4?v=53a26a99&width=2000&height=666&transform=t",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "CH_2105772_Cybersecurity Statista Whitepaper Campa"
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/5ee107cee5d34f0fb04d14891bc47650?v=63f09230&width=407&height=229&tr",
+          "w": 407,
+          "h": 228,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/a454f61d0f2c4333a0c882d2f5cec133?v=478b8241&width=407&height=229&tr",
+          "w": 407,
+          "h": 228,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/b9bce2d2f0bb44af84d4a9b540978823?v=a5a68e64&width=407&height=229&tr",
+          "w": 407,
+          "h": 228,
+          "loading": "lazy",
+          "alt": "Explore WAGO's product catalog for Automation Tech"
+        },
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/9c112df9d6064a2daf2ae0be8e1666d6?v=f32893b5&width=610&height=343&transform=tr",
+          "w": 610,
+          "h": 343,
+          "loading": "lazy",
+          "alt": "ch-1792361_75-years_gwa_4-clamp_2000x1125_de"
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/810c7df160454baea9cb0d80d7bf7c4d?v=3887574d&width=610&transform=tru",
+          "w": 610,
+          "h": 406,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "WAGO Connective Var:normal"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar.woff2",
+          "type": "link",
+          "bytes": 81016
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar-Italic.woff2",
+          "type": "link",
+          "bytes": 76608
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://t.contentsquare.net/releases/15.288.1/es2019/3f80004-4c9423b8.js",
+          "type": "script",
+          "bytes": 168430
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar.woff2",
+          "type": "link",
+          "bytes": 81016
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/B8cK6lxO.js",
+          "type": "other",
+          "bytes": 79021
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar-Italic.woff2",
+          "type": "link",
+          "bytes": 76608
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/dist-D-5bzk6C.js",
+          "type": "other",
+          "bytes": 37931
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/_...path_-XmeUo64y.js",
+          "type": "other",
+          "bytes": 37517
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/critical-icons-D3BvkoJO.js",
+          "type": "other",
+          "bytes": 35673
+        },
+        {
+          "name": "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js?Q_CLIENTVERSION=2.63.0&Q_CLIENTTYPE=web&",
+          "type": "script",
+          "bytes": 34789
+        }
+      ],
+      "totalTransferredKB": 890,
+      "navItems": [
+        "Contact"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 8,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.wago.com/global/",
+      "title": "WAGO | Reliable Solutions for Many Sectors and Industries | WAGO",
+      "docHeight": 7706,
+      "overflowX": false,
+      "maxContainerWidth": 333,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "Product Categories",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "30px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 333,
+        "height": 30
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "One Series. Countless Possibilities.\n\nWhether in component assembly, machine bui",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgb(239, 240, 241)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 812
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 8px 0px",
+        "backdropFilter": null,
+        "width": 375,
+        "height": 135
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 65,
+        "height": 54
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Learn More",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 40, 55)",
+        "backgroundColor": "rgb(110, 200, 0)",
+        "borderRadius": "7px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 291,
+        "height": 48
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"WAGO Connective Var\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 65,
+        "height": 54
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          14
+        ],
+        [
+          "rgb(110, 200, 0)",
+          4
+        ],
+        [
+          "rgb(239, 240, 241)",
+          3
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(31, 40, 55)",
+          158
+        ],
+        [
+          "rgb(0, 0, 238)",
+          1
+        ],
+        [
+          "rgb(110, 200, 0)",
+          1
+        ]
+      ],
+      "imgCount": 15,
+      "imgsSample": [
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/f8d6fc00a7e64db0a8df1e8f52586e91?v=fc11f245&width=1220&height=406&transform=t",
+          "w": 375,
+          "h": 124,
+          "loading": "eager",
+          "alt": "campaign de app point website_2000x666"
+        },
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/71d391e87ec44930841c196d019e8589?v=dddb9c37&width=1220&height=406&transform=t",
+          "w": 375,
+          "h": 124,
+          "loading": "lazy",
+          "alt": "CH-2405019_MOS_Huetten-Company_Germany_Case-47_GWA"
+        },
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/dc6e05beb6de49fb9f2097347a74f2f4?v=53a26a99&width=1220&height=406&transform=t",
+          "w": 375,
+          "h": 124,
+          "loading": "lazy",
+          "alt": "CH_2105772_Cybersecurity Statista Whitepaper Campa"
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/5ee107cee5d34f0fb04d14891bc47650?v=63f09230&width=768&height=432&tr",
+          "w": 374,
+          "h": 210,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/a454f61d0f2c4333a0c882d2f5cec133?v=478b8241&width=768&height=432&tr",
+          "w": 374,
+          "h": 210,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/b9bce2d2f0bb44af84d4a9b540978823?v=a5a68e64&width=768&height=432&tr",
+          "w": 374,
+          "h": 210,
+          "loading": "lazy",
+          "alt": "Explore WAGO's product catalog for Automation Tech"
+        },
+        {
+          "src": "https://asset.contenthub.wago.com/api/public/content/9c112df9d6064a2daf2ae0be8e1666d6?v=f32893b5&width=610&height=343&transform=tr",
+          "w": 333,
+          "h": 187,
+          "loading": "lazy",
+          "alt": "ch-1792361_75-years_gwa_4-clamp_2000x1125_de"
+        },
+        {
+          "src": "https://wago-p-001.sitecorecontenthub.cloud/api/public/content/810c7df160454baea9cb0d80d7bf7c4d?v=3887574d&width=610&transform=tru",
+          "w": 375,
+          "h": 249,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "WAGO Connective Var:normal"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar.woff2",
+          "type": "link",
+          "bytes": 81016
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar-Italic.woff2",
+          "type": "link",
+          "bytes": 76608
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://t.contentsquare.net/releases/15.288.1/es2019/3f80004-4c9423b8.js",
+          "type": "script",
+          "bytes": 168430
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/915692747726779?v=2.9.442&r=stable&domain=www.wago.com&hme=c97a47f1e76c62dde",
+          "type": "script",
+          "bytes": 121243
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar.woff2",
+          "type": "link",
+          "bytes": 81016
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/B8cK6lxO.js",
+          "type": "other",
+          "bytes": 79021
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/1490513284348943?v=2.9.442&r=stable&domain=www.wago.com&hme=c97a47f1e76c62dd",
+          "type": "script",
+          "bytes": 77102
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/WAGOConnectiveVar-Italic.woff2",
+          "type": "link",
+          "bytes": 76608
+        },
+        {
+          "name": "https://www.wago.com/_nuxt/dist-D-5bzk6C.js",
+          "type": "other",
+          "bytes": 37931
+        }
+      ],
+      "totalTransferredKB": 1259,
+      "navItems": [],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 8,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

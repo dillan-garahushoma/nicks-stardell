@@ -1,0 +1,614 @@
+{
+  "slug": "gkc-arch",
+  "url": "https://www.gkc.ca/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://gkc.ca/en",
+      "title": "Home — GKC Architecture & Design",
+      "docHeight": 10838,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "GKC Architecture & Design",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "35.2px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1,
+        "height": 1
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Aligning vision and action",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "75px",
+        "fontWeight": "400",
+        "letterSpacing": "-3px",
+        "lineHeight": "75px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 540,
+        "height": 150
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to main content\nSkip to main content\nReturn to the homepage of GKC Architec",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "19.68px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 10838
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Return to the homepage of GKC Architecture & Design\nOpen the main menu\nMENU",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "19.68px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 70
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "Return to the homepage of GKC Architecture & Design",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 107,
+        "height": 25
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 121,
+        "height": 70
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "35px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.7px",
+        "lineHeight": "43.05px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 146,
+        "height": 43
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgb(162, 162, 162)",
+          4
+        ],
+        [
+          "rgb(21, 31, 38)",
+          2
+        ],
+        [
+          "rgba(217, 217, 217, 0.3)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(21, 31, 38)",
+          113
+        ],
+        [
+          "rgb(255, 255, 255)",
+          17
+        ],
+        [
+          "rgb(217, 217, 217)",
+          16
+        ],
+        [
+          "rgb(0, 0, 0)",
+          7
+        ],
+        [
+          "rgb(162, 162, 162)",
+          7
+        ]
+      ],
+      "imgCount": 29,
+      "imgsSample": [
+        {
+          "src": "https://gkc.ca/uploads/pages/Accueil/Membres-equipe-GKC-Architecture-Design-revisent-un-plan-dans-un-entrepot-300x300.png",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Dessin de bâtiment"
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Metro_Terrebonne/07-GKC-Architecture-Design-Metro-Distribution-Centre-Terrebonne-Warehouse-Buildin",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Photo showing the junction between two warehouse v"
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Lumen_Expansion/20250829_Lumen_34_LR-1340x1460.jpg",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Giant_TIgre/1-GKC-Architecture-Design-Giant-Tiger_Head-Office-Bird-friendly-facade-cRaphael-Thibod",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Congebec/GKC-Architecture-Design-Congebec_Refrigerated-Warehouse-Mascouche-Office-Main-Entrance-at",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Night view of building "
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Simons/GKC-Architecture-Design-Maison-Simons-Distribution-Centre-Office-1-Facade-atStephan_Poulin_",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Édifice Simons vue de la facade, réalisée par GKC "
+        },
+        {
+          "src": "https://gkc.ca/uploads/logos/ABB_logo-600x600.png",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Logo de ABB"
+        },
+        {
+          "src": "https://gkc.ca/uploads/logos/Broccolini_2020-600x600.jpg",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Broccolini logo"
+        }
+      ],
+      "fontsLoaded": [
+        "ABCDiatype:400",
+        "ABCDiatype:700",
+        "SuisseIntlCond:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Bold.woff2",
+          "type": "link",
+          "bytes": 37284
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-BoldItalic.woff2",
+          "type": "link",
+          "bytes": 38592
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Regular.woff2",
+          "type": "link",
+          "bytes": 34988
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-RegularItalic.woff2",
+          "type": "link",
+          "bytes": 36664
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/SuisseIntlCond-Regular.woff2",
+          "type": "link",
+          "bytes": 30688
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://gkc.ca/assets/scripts/app.js?v=1773688474990",
+          "type": "script",
+          "bytes": 187539
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-BoldItalic.woff2",
+          "type": "link",
+          "bytes": 38592
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Bold.woff2",
+          "type": "link",
+          "bytes": 37284
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-RegularItalic.woff2",
+          "type": "link",
+          "bytes": 36664
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Regular.woff2",
+          "type": "link",
+          "bytes": 34988
+        },
+        {
+          "name": "https://gkc.ca/assets/styles/main.css?v=1773688474990",
+          "type": "link",
+          "bytes": 33984
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/SuisseIntlCond-Regular.woff2",
+          "type": "link",
+          "bytes": 30688
+        },
+        {
+          "name": "https://gkc.ca/assets/images/sprite.svg?=5#logo-part-1",
+          "type": "other",
+          "bytes": 17648
+        }
+      ],
+      "totalTransferredKB": 408,
+      "navItems": [
+        "Return to the homepage of GKC Architecture & Design"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 6,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://gkc.ca/en",
+      "title": "Home — GKC Architecture & Design",
+      "docHeight": 13288,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "GKC Architecture & Design",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "35.2px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1,
+        "height": 1
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Aligning vision and action",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "50px",
+        "fontWeight": "400",
+        "letterSpacing": "-2px",
+        "lineHeight": "50px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 335,
+        "height": 100
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to main content\nSkip to main content\nReturn to the homepage of GKC Architec",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "19.68px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 13288
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Return to the homepage of GKC Architecture & Design\nOpen the main menu\nMENU",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "19.68px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 70
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "Return to the homepage of GKC Architecture & Design",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 98,
+        "height": 22
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 121,
+        "height": 70
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "ABCDiatype, -apple-system, BlinkMacSystemFont, \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+        "fontSize": "35px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.7px",
+        "lineHeight": "43.05px",
+        "color": "rgb(21, 31, 38)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 146,
+        "height": 43
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          8
+        ],
+        [
+          "rgb(162, 162, 162)",
+          4
+        ],
+        [
+          "rgb(21, 31, 38)",
+          2
+        ],
+        [
+          "rgba(217, 217, 217, 0.3)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(21, 31, 38)",
+          113
+        ],
+        [
+          "rgb(255, 255, 255)",
+          17
+        ],
+        [
+          "rgb(217, 217, 217)",
+          16
+        ],
+        [
+          "rgb(0, 0, 0)",
+          7
+        ],
+        [
+          "rgb(162, 162, 162)",
+          7
+        ]
+      ],
+      "imgCount": 29,
+      "imgsSample": [
+        {
+          "src": "https://gkc.ca/uploads/pages/Accueil/Membres-equipe-GKC-Architecture-Design-revisent-un-plan-dans-un-entrepot-300x300.png",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Dessin de bâtiment"
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Metro_Terrebonne/07-GKC-Architecture-Design-Metro-Distribution-Centre-Terrebonne-Warehouse-Buildin",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Photo showing the junction between two warehouse v"
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Lumen_Expansion/20250829_Lumen_34_LR-1340x1460.jpg",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Giant_TIgre/1-GKC-Architecture-Design-Giant-Tiger_Head-Office-Bird-friendly-facade-cRaphael-Thibod",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Congebec/GKC-Architecture-Design-Congebec_Refrigerated-Warehouse-Mascouche-Office-Main-Entrance-at",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Night view of building "
+        },
+        {
+          "src": "https://gkc.ca/uploads/projects/Simons/GKC-Architecture-Design-Maison-Simons-Distribution-Centre-Office-1-Facade-atStephan_Poulin_",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Édifice Simons vue de la facade, réalisée par GKC "
+        },
+        {
+          "src": "https://gkc.ca/uploads/logos/ABB_logo-600x600.png",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Logo de ABB"
+        },
+        {
+          "src": "https://gkc.ca/uploads/logos/Broccolini_2020-600x600.jpg",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Broccolini logo"
+        }
+      ],
+      "fontsLoaded": [
+        "ABCDiatype:400",
+        "ABCDiatype:700",
+        "SuisseIntlCond:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Bold.woff2",
+          "type": "link",
+          "bytes": 37284
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-BoldItalic.woff2",
+          "type": "link",
+          "bytes": 38592
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Regular.woff2",
+          "type": "link",
+          "bytes": 34988
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-RegularItalic.woff2",
+          "type": "link",
+          "bytes": 36664
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/SuisseIntlCond-Regular.woff2",
+          "type": "link",
+          "bytes": 30688
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://gkc.ca/assets/scripts/app.js?v=1773688474990",
+          "type": "script",
+          "bytes": 187539
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-BoldItalic.woff2",
+          "type": "link",
+          "bytes": 38592
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Bold.woff2",
+          "type": "link",
+          "bytes": 37284
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-RegularItalic.woff2",
+          "type": "link",
+          "bytes": 36664
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/ABCDiatype-Regular.woff2",
+          "type": "link",
+          "bytes": 34988
+        },
+        {
+          "name": "https://gkc.ca/assets/styles/main.css?v=1773688474990",
+          "type": "link",
+          "bytes": 33984
+        },
+        {
+          "name": "https://gkc.ca/assets/fonts/SuisseIntlCond-Regular.woff2",
+          "type": "link",
+          "bytes": 30688
+        },
+        {
+          "name": "https://gkc.ca/assets/images/sprite.svg?=5#logo-part-1",
+          "type": "other",
+          "bytes": 17648
+        }
+      ],
+      "totalTransferredKB": 408,
+      "navItems": [
+        "Return to the homepage of GKC Architecture & Design"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 6,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

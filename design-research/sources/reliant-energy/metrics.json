@@ -1,0 +1,708 @@
+{
+  "slug": "reliant-energy",
+  "url": "https://reliantenergy.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.reliantenergy.co.za/",
+      "title": "Solar Energy Solutions Kwa-Zulu Natal | Reliant Energy",
+      "docHeight": 6488,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "Eco-friendly energy solutions for a sustainable future:",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "36px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 575,
+        "height": 110
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "ABOUT US",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 166,
+        "height": 46
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "HOME\nABOUT\nSERVICES\nPRODUCTS\nCONTACT\nEco-friendly energy solutions for a sustain",
+        "fontFamily": "\"Source Sans Pro\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(238, 238, 238)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 6488
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "HOME\nABOUT\nSERVICES\nPRODUCTS\nCONTACT",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(45, 46, 50)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 545,
+        "height": 44
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "HOME",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "letterSpacing": "0.42px",
+        "lineHeight": "normal",
+        "color": "rgb(212, 74, 74)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 73,
+        "height": 31
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Get A Quote",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "22px",
+        "color": "rgb(70, 57, 57)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "50px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 140,
+        "height": 43
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "HOME",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "letterSpacing": "0.42px",
+        "lineHeight": "normal",
+        "color": "rgb(212, 74, 74)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 73,
+        "height": 31
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          12
+        ],
+        [
+          "rgba(0, 0, 0, 0.4)",
+          6
+        ],
+        [
+          "rgb(102, 102, 102)",
+          5
+        ],
+        [
+          "rgb(240, 243, 250)",
+          3
+        ],
+        [
+          "rgb(200, 13, 54)",
+          2
+        ],
+        [
+          "rgb(238, 238, 238)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(45, 46, 50)",
+          100
+        ],
+        [
+          "rgb(255, 255, 255)",
+          22
+        ],
+        [
+          "rgb(70, 57, 57)",
+          15
+        ],
+        [
+          "rgb(212, 74, 74)",
+          10
+        ],
+        [
+          "rgb(0, 0, 0)",
+          8
+        ],
+        [
+          "rgb(102, 102, 102)",
+          4
+        ],
+        [
+          "rgb(255, 0, 0)",
+          1
+        ]
+      ],
+      "imgCount": 31,
+      "imgsSample": [
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-01-1920w.png",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-01-212w.png",
+          "w": 210,
+          "h": 117,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/md/dmtmpl/6b14049b-2d45-4ecf-8103-5ae6afc638dd/dms3rep/multi/Vector+1.svg",
+          "w": 8872,
+          "h": 1035,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-b07ffb09-562h.jpg",
+          "w": 370,
+          "h": 560,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-08-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "Batteries"
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-07-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "DB Boards & Electrical Panels"
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-12-12-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "Solar Panels"
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-05-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "Surge Protector"
+        }
+      ],
+      "fontsLoaded": [
+        "Poppins:300",
+        "FontAwesome:400",
+        "Poppins:400",
+        "Poppins:600",
+        "Barlow:700",
+        "Poppins:700",
+        "Poppins Fallback:normal",
+        "dm-common-icons:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiEyp8kv8JHgFVrJJfecg.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLDz8Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/barlow/v12/7cHqv4kjgoGqM7E3t-4s51os.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/css2?family=Roboto:wght@100;300;400;500;700;900&family=Montserrat:wght@100..900&family",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp-cdn.multiscreensite.com/7c044735/files/uploaded/fontawesome-webfont.woff2?v=4.7.0",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp-cdn.multiscreensite.com/7c044735/files/uploaded/fontawesome-webfont.woff?v=4.7.0",
+          "type": "css",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+          "type": "other",
+          "bytes": 0
+        },
+        {
+          "name": "https://lirp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/manny-becerra-NgdhrwAx0J8-unsplash-1920w.jpg",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://www.googletagmanager.com/gtag/js?id=G-8WGBRGC82R",
+          "type": "script",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-01-212w.png",
+          "type": "img",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/md/dmtmpl/6b14049b-2d45-4ecf-8103-5ae6afc638dd/dms3rep/multi/Vector+1.svg",
+          "type": "img",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiEyp8kv8JHgFVrJJfecg.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLDz8Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        }
+      ],
+      "totalTransferredKB": 0,
+      "navItems": [
+        "HOME",
+        "TERMS AND CONDITIONS",
+        "CONTACT",
+        "SERVICES",
+        "ABOUT",
+        "PRODUCTS",
+        "Blog",
+        "HOME",
+        "ABOUT",
+        "SERVICES",
+        "PRODUCTS",
+        "CONTACT"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 2,
+        "imgsMissingAlt": 4,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.reliantenergy.co.za/",
+      "title": "Solar Energy Solutions Kwa-Zulu Natal | Reliant Energy",
+      "docHeight": 6548,
+      "overflowX": true,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "Eco-friendly energy solutions for a sustainable future:",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "36px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 450,
+        "height": 165
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "ABOUT US",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 166,
+        "height": 46
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "HOME\nTERMS AND CONDITIONS\nCONTACT\nSERVICES\nABOUT\nPRODUCTS\nBlog\nGet in touch\n\n555",
+        "fontFamily": "\"Source Sans Pro\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(238, 238, 238)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 6548
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "HOME\nTERMS AND CONDITIONS\nCONTACT\nSERVICES\nABOUT\nPRODUCTS\nBlog",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 144,
+        "height": 543
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "HOME",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "letterSpacing": "0.72px",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 153,
+        "height": 73
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Get A Quote",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "22px",
+        "color": "rgb(70, 57, 57)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "50px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 140,
+        "height": 43
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "HOME",
+        "fontFamily": "Poppins, \"Poppins Fallback\"",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "letterSpacing": "0.72px",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 153,
+        "height": 73
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          12
+        ],
+        [
+          "rgba(0, 0, 0, 0.4)",
+          6
+        ],
+        [
+          "rgb(102, 102, 102)",
+          5
+        ],
+        [
+          "rgb(240, 243, 250)",
+          3
+        ],
+        [
+          "rgb(200, 13, 54)",
+          2
+        ],
+        [
+          "rgb(238, 238, 238)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(45, 46, 50)",
+          100
+        ],
+        [
+          "rgb(255, 255, 255)",
+          22
+        ],
+        [
+          "rgb(70, 57, 57)",
+          15
+        ],
+        [
+          "rgb(212, 74, 74)",
+          10
+        ],
+        [
+          "rgb(0, 0, 0)",
+          8
+        ],
+        [
+          "rgb(102, 102, 102)",
+          4
+        ],
+        [
+          "rgb(255, 0, 0)",
+          1
+        ]
+      ],
+      "imgCount": 31,
+      "imgsSample": [
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-01-1920w.png",
+          "w": 1063,
+          "h": 591,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-01-212w.png",
+          "w": 210,
+          "h": 117,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/md/dmtmpl/6b14049b-2d45-4ecf-8103-5ae6afc638dd/dms3rep/multi/Vector+1.svg",
+          "w": 8872,
+          "h": 1035,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-b07ffb09-562h.jpg",
+          "w": 370,
+          "h": 560,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-08-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "Batteries"
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-07-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "DB Boards & Electrical Panels"
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-12-12-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "Solar Panels"
+        },
+        {
+          "src": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-8-05-1920w.png",
+          "w": 1920,
+          "h": 1920,
+          "loading": "lazy",
+          "alt": "Surge Protector"
+        }
+      ],
+      "fontsLoaded": [
+        "Poppins:300",
+        "FontAwesome:400",
+        "Poppins:400",
+        "Poppins:600",
+        "Barlow:700",
+        "Poppins:700",
+        "Poppins Fallback:normal",
+        "dm-common-icons:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiEyp8kv8JHgFVrJJfecg.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLDz8Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/barlow/v12/7cHqv4kjgoGqM7E3t-4s51os.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/css2?family=Roboto:wght@100;300;400;500;700;900&family=Montserrat:wght@100..900&family",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp-cdn.multiscreensite.com/7c044735/files/uploaded/fontawesome-webfont.woff2?v=4.7.0",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp-cdn.multiscreensite.com/7c044735/files/uploaded/fontawesome-webfont.woff?v=4.7.0",
+          "type": "css",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+          "type": "other",
+          "bytes": 0
+        },
+        {
+          "name": "https://lirp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/manny-becerra-NgdhrwAx0J8-unsplash-1920w.jpg",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://www.googletagmanager.com/gtag/js?id=G-8WGBRGC82R",
+          "type": "script",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fcf5ceba/dms3rep/multi/opt/Untitled-1-01-212w.png",
+          "type": "img",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/md/dmtmpl/6b14049b-2d45-4ecf-8103-5ae6afc638dd/dms3rep/multi/Vector+1.svg",
+          "type": "img",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiEyp8kv8JHgFVrJJfecg.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://irp.cdn-website.com/fonts/s/poppins/v22/pxiByp8kv8JHgFVrLDz8Z1xlFQ.woff2",
+          "type": "css",
+          "bytes": 0
+        }
+      ],
+      "totalTransferredKB": 0,
+      "navItems": [
+        "HOME",
+        "TERMS AND CONDITIONS",
+        "CONTACT",
+        "SERVICES",
+        "ABOUT",
+        "PRODUCTS",
+        "Blog",
+        "HOME",
+        "ABOUT",
+        "SERVICES",
+        "PRODUCTS",
+        "CONTACT"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 2,
+        "imgsMissingAlt": 4,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

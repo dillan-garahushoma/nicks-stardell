@@ -1,0 +1,414 @@
+{
+  "slug": "ckr-engineers",
+  "url": "https://ckr.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://ckr.co.za/",
+      "title": "CKR Consulting, Multi-disciplinary, Engineers",
+      "docHeight": 1277,
+      "overflowX": false,
+      "maxContainerWidth": 1170,
+      "h1": null,
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "About CKR\nTEAM\nACCREDITATIONS AND AWARDS\nBBBEE\nCSR\nCOMPANY PROFILE\nCLIENT LIST\n ",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 900
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "About CKR\nTEAM\nACCREDITATIONS AND AWARDS\nBBBEE\nCSR\nCOMPANY PROFILE\nCLIENT LIST\n ",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "0px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 90
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "About CKR",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "21.4286px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 100,
+        "height": 56
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "About CKR",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "21.4286px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 100,
+        "height": 56
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Our Services",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "21.4286px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 118,
+        "height": 56
+      },
+      "topBackgrounds": [
+        [
+          "rgba(0, 0, 0, 0.7)",
+          11
+        ],
+        [
+          "rgb(255, 255, 255)",
+          2
+        ],
+        [
+          "rgb(77, 77, 77)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          88
+        ],
+        [
+          "rgb(65, 82, 102)",
+          71
+        ],
+        [
+          "rgb(255, 168, 34)",
+          1
+        ]
+      ],
+      "imgCount": 1,
+      "imgsSample": [
+        {
+          "src": "https://ckr.co.za/elements/logo-ckr.png",
+          "w": 140,
+          "h": 60,
+          "loading": "auto",
+          "alt": "logo-ckr"
+        }
+      ],
+      "fontsLoaded": [
+        "Lato:300",
+        "Lato:400",
+        "Lato:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css?family=Lato:300,400,700",
+          "type": "link",
+          "bytes": 724
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-1.jpg?v=1.0",
+          "type": "css",
+          "bytes": 566906
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-2.jpg?v=1.0",
+          "type": "css",
+          "bytes": 405711
+        },
+        {
+          "name": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "type": "script",
+          "bytes": 361028
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-5.jpg?v=1.0",
+          "type": "css",
+          "bytes": 276328
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-4.jpg?v=1.0",
+          "type": "css",
+          "bytes": 219032
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-3.jpg?v=1.0",
+          "type": "css",
+          "bytes": 207568
+        },
+        {
+          "name": "https://ckr.co.za/pieces/blocks/team.jpg?v=1.0",
+          "type": "css",
+          "bytes": 84068
+        },
+        {
+          "name": "https://ckr.co.za/pieces/blocks/connect.jpg?v=1.0",
+          "type": "css",
+          "bytes": 78728
+        }
+      ],
+      "totalTransferredKB": 2330,
+      "navItems": [
+        "About CKR",
+        "TEAM",
+        "ACCREDITATIONS AND AWARDS",
+        "BBBEE",
+        "CSR",
+        "COMPANY PROFILE",
+        "CLIENT LIST",
+        "Our Services",
+        "ELECTRICAL ENGINEERING",
+        "ELECTRONIC ENGINEERING",
+        "MECHANICAL ENGINEERING",
+        "FIRE PROTECTION AND WET SERVICES"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://ckr.co.za/",
+      "title": "CKR Consulting, Multi-disciplinary, Engineers",
+      "docHeight": 1567,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": null,
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "THE PURSUIT OF ENGINEERING EXCELLENCE.\nFOSTERING AN ENVIRONMENT OF INNOVATION WH",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 812
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "0px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 90
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.7143px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 70,
+        "height": 27
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "PROJECTS",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 143,
+        "height": 143
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "CONNECT",
+        "fontFamily": "Lato, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(65, 82, 102)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 143,
+        "height": 143
+      },
+      "topBackgrounds": [
+        [
+          "rgba(0, 0, 0, 0.7)",
+          11
+        ],
+        [
+          "rgb(255, 255, 255)",
+          2
+        ],
+        [
+          "rgb(77, 77, 77)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          93
+        ],
+        [
+          "rgb(65, 82, 102)",
+          66
+        ],
+        [
+          "rgb(255, 168, 34)",
+          1
+        ]
+      ],
+      "imgCount": 1,
+      "imgsSample": [
+        {
+          "src": "https://ckr.co.za/elements/logo-ckr.png",
+          "w": 140,
+          "h": 60,
+          "loading": "auto",
+          "alt": "logo-ckr"
+        }
+      ],
+      "fontsLoaded": [
+        "Lato:300",
+        "Lato:400",
+        "Lato:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css?family=Lato:300,400,700",
+          "type": "link",
+          "bytes": 724
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-1.jpg?v=1.0",
+          "type": "css",
+          "bytes": 566906
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-2.jpg?v=1.0",
+          "type": "css",
+          "bytes": 405711
+        },
+        {
+          "name": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "type": "script",
+          "bytes": 361028
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-5.jpg?v=1.0",
+          "type": "css",
+          "bytes": 276328
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-4.jpg?v=1.0",
+          "type": "css",
+          "bytes": 219032
+        },
+        {
+          "name": "https://ckr.co.za/pieces/banners/home/05-24/banner-3.jpg?v=1.0",
+          "type": "css",
+          "bytes": 207568
+        },
+        {
+          "name": "https://ckr.co.za/pieces/blocks/team.jpg?v=1.0",
+          "type": "css",
+          "bytes": 84068
+        },
+        {
+          "name": "https://ckr.co.za/pieces/blocks/connect.jpg?v=1.0",
+          "type": "css",
+          "bytes": 78728
+        }
+      ],
+      "totalTransferredKB": 2330,
+      "navItems": [
+        "About CKR",
+        "Team",
+        "Accreditations and Awards",
+        "BBBEE",
+        "CSR",
+        "Company profile",
+        "Client List",
+        "Our Services",
+        "Electrical Engineering",
+        "Electronic Engineering",
+        "Mechanical Engineering",
+        "Fire Protection and Wet Services"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

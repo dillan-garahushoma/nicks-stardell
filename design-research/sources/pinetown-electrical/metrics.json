@@ -1,0 +1,548 @@
+{
+  "slug": "pinetown-electrical",
+  "url": "https://www.pinetownelectricalcontractors.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.pinetownelectricalcontractors.co.za/",
+      "title": "Pinetown Electrical Contractors | Durban Electrical Contractors | My WordPress Blog",
+      "docHeight": 2188,
+      "overflowX": false,
+      "maxContainerWidth": 1080,
+      "h1": {
+        "tag": "H1",
+        "text": "WELCOME TO PINETOWN ELECTRICAL CONTRACTORS",
+        "fontFamily": "Oswald, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "500",
+        "letterSpacing": "1px",
+        "lineHeight": "34px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1080,
+        "height": 44
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Electrical Design Work",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "46px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "46px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1004,
+        "height": 56
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "HOME\n \nGALLERY\n \nCONTACT US\nElectrical Design Work\n\t\n12\nOFFICE HOURS\n\nMonday – T",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 2188
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "HOME\n \nGALLERY\n \nCONTACT US",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(132, 132, 132)",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.1) 0px 1px 0px 0px",
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 192
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23px",
+        "color": "rgb(46, 163, 242)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 170,
+        "height": 19
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "GALLERY",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "letterSpacing": "1px",
+        "lineHeight": "14px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 86,
+        "height": 103
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "CONTACT US",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "letterSpacing": "1px",
+        "lineHeight": "14px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 123,
+        "height": 103
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgba(0, 0, 0, 0.65)",
+          2
+        ],
+        [
+          "rgb(244, 122, 20)",
+          2
+        ],
+        [
+          "rgb(132, 132, 132)",
+          1
+        ],
+        [
+          "rgba(255, 255, 255, 0.5)",
+          1
+        ],
+        [
+          "rgb(34, 34, 34)",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0.32)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(102, 102, 102)",
+          100
+        ],
+        [
+          "rgb(255, 255, 255)",
+          44
+        ],
+        [
+          "rgb(46, 163, 242)",
+          3
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ],
+        [
+          "rgb(51, 51, 51)",
+          1
+        ]
+      ],
+      "imgCount": 2,
+      "imgsSample": [
+        {
+          "src": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/logo.png",
+          "w": 170,
+          "h": 149,
+          "loading": "auto",
+          "alt": "Pinetown Electrical Contractors | Durban Electrica"
+        },
+        {
+          "src": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/eca-logi-300x108.png",
+          "w": 300,
+          "h": 108,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Open Sans:400",
+        "Open Sans:600",
+        "Open Sans:700",
+        "Oswald:500",
+        "ETmodules:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4i.woff2",
+          "type": "css",
+          "bytes": 54640
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+          "type": "css",
+          "bytes": 92700
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4i.woff2",
+          "type": "css",
+          "bytes": 56280
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4i.woff2",
+          "type": "css",
+          "bytes": 56500
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4i.woff2",
+          "type": "css",
+          "bytes": 56564
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/oswald/v57/TK3_WkUHHAIjg75cFRf3bXL8LICs18NvgUQ.woff2",
+          "type": "css",
+          "bytes": 33100
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/themes/Divi/js/scripts.min.js?ver=4.19.1",
+          "type": "script",
+          "bytes": 274581
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/b1.jpg",
+          "type": "css",
+          "bytes": 111353
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/logo.png",
+          "type": "img",
+          "bytes": 94966
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+          "type": "css",
+          "bytes": 92700
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.6.1",
+          "type": "script",
+          "bytes": 89984
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/b1.1.jpg",
+          "type": "css",
+          "bytes": 83842
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4i.woff2",
+          "type": "css",
+          "bytes": 56564
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4i.woff2",
+          "type": "css",
+          "bytes": 56500
+        }
+      ],
+      "totalTransferredKB": 1069,
+      "navItems": [
+        "HOME",
+        "GALLERY",
+        "CONTACT US",
+        "Home",
+        "Gallery",
+        "Contact Us"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 1,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.pinetownelectricalcontractors.co.za/",
+      "title": "Pinetown Electrical Contractors | Durban Electrical Contractors | My WordPress Blog",
+      "docHeight": 3150,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "WELCOME TO PINETOWN ELECTRICAL CONTRACTORS",
+        "fontFamily": "Oswald, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "500",
+        "letterSpacing": "1px",
+        "lineHeight": "34px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 300,
+        "height": 146
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Electrical Design Work",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 217,
+        "height": 50
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Electrical Design Work\n\t\n12\nOFFICE HOURS\n\nMonday – Thursday: 7.00am – 4.30pm\nFri",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 3150
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(132, 132, 132)",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.1) 0px 1px 0px 0px",
+        "backdropFilter": null,
+        "width": 375,
+        "height": 80
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23px",
+        "color": "rgb(46, 163, 242)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 49,
+        "height": 19
+      },
+      "primaryBtn": null,
+      "secondaryBtn": null,
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgba(0, 0, 0, 0.65)",
+          2
+        ],
+        [
+          "rgb(244, 122, 20)",
+          2
+        ],
+        [
+          "rgb(132, 132, 132)",
+          1
+        ],
+        [
+          "rgba(255, 255, 255, 0.5)",
+          1
+        ],
+        [
+          "rgb(34, 34, 34)",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0.32)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(102, 102, 102)",
+          100
+        ],
+        [
+          "rgb(255, 255, 255)",
+          44
+        ],
+        [
+          "rgb(46, 163, 242)",
+          3
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ],
+        [
+          "rgb(51, 51, 51)",
+          1
+        ]
+      ],
+      "imgCount": 2,
+      "imgsSample": [
+        {
+          "src": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/logo.png",
+          "w": 170,
+          "h": 149,
+          "loading": "auto",
+          "alt": "Pinetown Electrical Contractors | Durban Electrica"
+        },
+        {
+          "src": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/eca-logi-300x108.png",
+          "w": 300,
+          "h": 108,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Open Sans:400",
+        "Open Sans:600",
+        "Open Sans:700",
+        "Oswald:500",
+        "ETmodules:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4i.woff2",
+          "type": "css",
+          "bytes": 54640
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+          "type": "css",
+          "bytes": 92700
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4i.woff2",
+          "type": "css",
+          "bytes": 56280
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4i.woff2",
+          "type": "css",
+          "bytes": 56500
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4i.woff2",
+          "type": "css",
+          "bytes": 56564
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/oswald/v57/TK3_WkUHHAIjg75cFRf3bXL8LICs18NvgUQ.woff2",
+          "type": "css",
+          "bytes": 33100
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/themes/Divi/js/scripts.min.js?ver=4.19.1",
+          "type": "script",
+          "bytes": 274581
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/b1.jpg",
+          "type": "css",
+          "bytes": 111353
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/logo.png",
+          "type": "img",
+          "bytes": 94966
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+          "type": "css",
+          "bytes": 92700
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.6.1",
+          "type": "script",
+          "bytes": 89984
+        },
+        {
+          "name": "https://www.pinetownelectricalcontractors.co.za/wp-content/uploads/2017/10/b1.1.jpg",
+          "type": "css",
+          "bytes": 83842
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4i.woff2",
+          "type": "css",
+          "bytes": 56564
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4i.woff2",
+          "type": "css",
+          "bytes": 56500
+        }
+      ],
+      "totalTransferredKB": 1069,
+      "navItems": [
+        "Home",
+        "Gallery",
+        "Contact Us",
+        "Home",
+        "Gallery",
+        "Contact Us"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 1,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

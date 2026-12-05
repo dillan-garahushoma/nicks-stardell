@@ -1,0 +1,633 @@
+{
+  "slug": "wsp",
+  "url": "https://www.wsp.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.wsp.com/en-za",
+      "title": "WSP | Global engineering and professional services firm | WSP",
+      "docHeight": 8541,
+      "overflowX": false,
+      "maxContainerWidth": 1325,
+      "h1": {
+        "tag": "H1",
+        "text": "SEE THE WORLD DIFFERENTLY",
+        "fontFamily": "PPNeueMontreal-Bold, sans-serif",
+        "fontSize": "96px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "105.6px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1157,
+        "height": 211
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Shaping the future",
+        "fontFamily": "PPNeueMontreal-Bold, sans-serif",
+        "fontSize": "45.899px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "50.4889px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1325,
+        "height": 50
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nWho we are\nWe are the home of ambitious, passionate, and innovat",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgb(20, 18, 18)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 8541
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Who we are\nWe are the home of ambitious, passionate, and innovative engineering ",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgb(20, 18, 18)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 85
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "0px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 80,
+        "height": 84
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(20, 18, 18)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1325,
+        "height": 745
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "0px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 80,
+        "height": 84
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          10
+        ],
+        [
+          "rgb(20, 18, 18)",
+          3
+        ],
+        [
+          "rgb(244, 244, 245)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(20, 18, 18)",
+          141
+        ],
+        [
+          "rgb(224, 47, 40)",
+          10
+        ],
+        [
+          "rgb(255, 255, 255)",
+          5
+        ],
+        [
+          "rgb(91, 89, 89)",
+          4
+        ]
+      ],
+      "imgCount": 27,
+      "imgsSample": [
+        {
+          "src": "https://www.wsp.com/-/media/campaign/global/images/2025/our-impact/thn-web-our-impact.jpg",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "Thn-Web-Our-Impact"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/campaign/global/supercharge-tomorrow/thn-ea-supercharge-tomorrow.png",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "thn-EA-Supercharge-Tomorrow"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/insights/global/image/2026/visioneer-voices-landing-page/thn-web-vv-landing.jpg",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "Thn-web-VV-landing"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/career/global/image/2024/thn-web-careers-why-join-wsp.jpg",
+          "w": 564,
+          "h": 221,
+          "loading": "auto",
+          "alt": "Thn-Web-Careers-Why-Join-WSP"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/events/global/2025-webinars/thn-climate-change-2025.jpg",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "thn-climate-change-2025"
+        },
+        {
+          "src": "https://www.wsp.com/images/icn-pause.png",
+          "w": 11,
+          "h": 15,
+          "loading": "auto",
+          "alt": "Pause"
+        },
+        {
+          "src": "https://www.wsp.com/images/icn-play.png",
+          "w": 15,
+          "h": 17,
+          "loading": "auto",
+          "alt": "Play"
+        },
+        {
+          "src": "https://www.wsp.com/images/icn-pause.png",
+          "w": 11,
+          "h": 15,
+          "loading": "auto",
+          "alt": "Pause"
+        }
+      ],
+      "fontsLoaded": [
+        "icomoon:400",
+        "PPNeueMontreal-Bold:700",
+        "PPNeueMontreal-Medium:500",
+        "PPNeueMontreal-Regular:400",
+        "FontAwesome:400",
+        "Font Awesome 6 Brands:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.wsp.com/fonts/PPNeueMontreal-Medium.woff2",
+          "type": "css",
+          "bytes": 52280
+        },
+        {
+          "name": "https://www.wsp.com/fonts/PPNeueMontreal-Bold.woff2",
+          "type": "css",
+          "bytes": 53156
+        },
+        {
+          "name": "https://www.wsp.com/fonts/PPNeueMontreal-Regular.woff2",
+          "type": "css",
+          "bytes": 47864
+        },
+        {
+          "name": "https://www.wsp.com/fonts/fontawesome-webfont.woff2?v=4.4.0",
+          "type": "css",
+          "bytes": 77460
+        },
+        {
+          "name": "https://www.wsp.com/fonts/icomoon.ttf?w1nynm",
+          "type": "css",
+          "bytes": 2752
+        },
+        {
+          "name": "https://www.wsp.com/fonts/fa-brands-400.woff2",
+          "type": "css",
+          "bytes": 110108
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/franklin-98-living-shorelines/bnr-franklin-98-living-shorelines.pn",
+          "type": "css",
+          "bytes": 566108
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/he-ara-kotahi/bnr-he-ara-kotahi.png",
+          "type": "css",
+          "bytes": 439976
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/smartwhales/bnr-1920x750.png",
+          "type": "css",
+          "bytes": 285506
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/one-zaabeel/bnr-1920x750.png",
+          "type": "css",
+          "bytes": 284018
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/giant-magellan-telescope/bnr-giant-magellan-telescope.png",
+          "type": "css",
+          "bytes": 280602
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/sydney-metro/bnr-sydney-metro.png",
+          "type": "css",
+          "bytes": 231804
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/lindemann-performing-arts-center/bnr-lindemann-performing-arts-cen",
+          "type": "css",
+          "bytes": 186664
+        },
+        {
+          "name": "https://www.wsp.com/-/media/insights/global/image/bnr-data-center-site-selection-for-long-term-resilience.jpg",
+          "type": "css",
+          "bytes": 168676
+        }
+      ],
+      "totalTransferredKB": 4033,
+      "navItems": [
+        "WSP",
+        "Who we are",
+        "Overview",
+        "Our history",
+        "Future Ready",
+        "Corporate responsibility",
+        "Local Leadership",
+        "Our impact",
+        "Overview",
+        "Communities",
+        "Diversity and Inclusion"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 2,
+        "imgsMissingAlt": 13,
+        "hasSkipLink": true
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.wsp.com/en-za",
+      "title": "WSP | Global engineering and professional services firm | WSP",
+      "docHeight": 6187,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "SEE THE WORLD DIFFERENTLY",
+        "fontFamily": "PPNeueMontreal-Bold, sans-serif",
+        "fontSize": "42.75px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "47.025px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 345,
+        "height": 94
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Shaping the future",
+        "fontFamily": "PPNeueMontreal-Bold, sans-serif",
+        "fontSize": "39.3958px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "43.3354px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 345,
+        "height": 43
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nToggle navigation\nClick to open search\nWho we are\nWhat we do\nIns",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgb(20, 18, 18)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 6187
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Toggle navigation\nClick to open search\nWho we are\nWhat we do\nInsights\nCareers\nSo",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgb(20, 18, 18)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 1
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "0px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 64,
+        "height": 28
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(20, 18, 18)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 625
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "PPNeueMontreal-Medium, sans-serif",
+        "fontSize": "0px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "0px",
+        "color": "rgb(20, 18, 18)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 64,
+        "height": 28
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          11
+        ],
+        [
+          "rgb(20, 18, 18)",
+          3
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(20, 18, 18)",
+          152
+        ],
+        [
+          "rgb(255, 255, 255)",
+          4
+        ],
+        [
+          "rgb(91, 89, 89)",
+          4
+        ]
+      ],
+      "imgCount": 39,
+      "imgsSample": [
+        {
+          "src": "https://www.wsp.com/-/media/campaign/global/images/2025/our-impact/thn-web-our-impact.jpg",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "Thn-Web-Our-Impact"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/campaign/global/supercharge-tomorrow/thn-ea-supercharge-tomorrow.png",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "thn-EA-Supercharge-Tomorrow"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/insights/global/image/2026/visioneer-voices-landing-page/thn-web-vv-landing.jpg",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "Thn-web-VV-landing"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/career/global/image/2024/thn-web-careers-why-join-wsp.jpg",
+          "w": 564,
+          "h": 221,
+          "loading": "auto",
+          "alt": "Thn-Web-Careers-Why-Join-WSP"
+        },
+        {
+          "src": "https://www.wsp.com/-/media/events/global/2025-webinars/thn-climate-change-2025.jpg",
+          "w": 563,
+          "h": 220,
+          "loading": "auto",
+          "alt": "thn-climate-change-2025"
+        },
+        {
+          "src": "https://www.wsp.com/images/icn-pause.png",
+          "w": 11,
+          "h": 15,
+          "loading": "auto",
+          "alt": "Pause"
+        },
+        {
+          "src": "https://www.wsp.com/images/icn-play.png",
+          "w": 15,
+          "h": 17,
+          "loading": "auto",
+          "alt": "Play"
+        },
+        {
+          "src": "https://www.wsp.com/images/icn-pause.png",
+          "w": 11,
+          "h": 15,
+          "loading": "auto",
+          "alt": "Pause"
+        }
+      ],
+      "fontsLoaded": [
+        "Lato:400",
+        "FontAwesome:400",
+        "icomoon:400",
+        "PPNeueMontreal-Bold:700",
+        "PPNeueMontreal-Medium:500",
+        "PPNeueMontreal-Regular:400",
+        "font-awesome:400",
+        "Font Awesome 6 Brands:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.wsp.com/fonts/PPNeueMontreal-Medium.woff2",
+          "type": "css",
+          "bytes": 52280
+        },
+        {
+          "name": "https://www.wsp.com/fonts/PPNeueMontreal-Bold.woff2",
+          "type": "css",
+          "bytes": 53156
+        },
+        {
+          "name": "https://www.wsp.com/fonts/PPNeueMontreal-Regular.woff2",
+          "type": "css",
+          "bytes": 47864
+        },
+        {
+          "name": "https://www.wsp.com/fonts/fontawesome-webfont.woff2?v=4.4.0",
+          "type": "css",
+          "bytes": 77460
+        },
+        {
+          "name": "https://www.wsp.com/fonts/icomoon.ttf?w1nynm",
+          "type": "css",
+          "bytes": 2752
+        },
+        {
+          "name": "https://www.wsp.com/fonts/fa-brands-400.woff2",
+          "type": "css",
+          "bytes": 110108
+        },
+        {
+          "name": "https://www.wsp.com/fonts/font-awesome.woff2",
+          "type": "css",
+          "bytes": 77460
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/franklin-98-living-shorelines/bnr-franklin-98-living-shorelines.pn",
+          "type": "css",
+          "bytes": 566108
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/he-ara-kotahi/bnr-he-ara-kotahi.png",
+          "type": "css",
+          "bytes": 439976
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/smartwhales/bnr-1920x750.png",
+          "type": "css",
+          "bytes": 285506
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/one-zaabeel/bnr-1920x750.png",
+          "type": "css",
+          "bytes": 284018
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/giant-magellan-telescope/bnr-giant-magellan-telescope.png",
+          "type": "css",
+          "bytes": 280602
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/sydney-metro/bnr-sydney-metro.png",
+          "type": "css",
+          "bytes": 231804
+        },
+        {
+          "name": "https://www.wsp.com/-/media/project/global/image/2025/lindemann-performing-arts-center/bnr-lindemann-performing-arts-cen",
+          "type": "css",
+          "bytes": 186664
+        },
+        {
+          "name": "https://www.wsp.com/consent/4b9706bf-7965-4428-994b-85ab0ffae795/loader.js?target_type=notice&target=nWKyKNxc&country=ZA",
+          "type": "script",
+          "bytes": 178884
+        }
+      ],
+      "totalTransferredKB": 4475,
+      "navItems": [
+        "WSP",
+        "Who we are",
+        "Overview",
+        "Our history",
+        "Future Ready",
+        "Corporate responsibility",
+        "Local Leadership",
+        "Our impact",
+        "Overview",
+        "Communities",
+        "Diversity and Inclusion"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 25,
+        "hasSkipLink": true
+      }
+    }
+  }
+}

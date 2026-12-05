@@ -1,0 +1,663 @@
+{
+  "slug": "apple",
+  "url": "https://www.apple.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.apple.com/",
+      "title": "Apple",
+      "docHeight": 5955,
+      "overflowX": false,
+      "maxContainerWidth": 980,
+      "h1": {
+        "tag": "H1",
+        "text": "Apple",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "600",
+        "letterSpacing": "-0.374px",
+        "lineHeight": "50px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1,
+        "height": 1
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "iPhone",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "56px",
+        "fontWeight": "600",
+        "letterSpacing": "-0.28px",
+        "lineHeight": "60px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 508,
+        "height": 60
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Choose another country or region to see content specific to your location.\nSouth",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.374px",
+        "lineHeight": "25px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 5956
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "Apple\nStore\nMac\niPad\niPhone\nWatch\nVision\nAirPods\nHome\nEntertainment\nAccessories\n",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.374px",
+        "lineHeight": "25px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(255, 255, 255, 0.8)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": "saturate(1.8) blur(20px)",
+        "width": 1440,
+        "height": 44
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "Apple",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "600",
+        "letterSpacing": "-0.374px",
+        "lineHeight": "21.0012px",
+        "color": "rgba(0, 0, 0, 0.8)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 30,
+        "height": 44
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Continue",
+        "fontFamily": "\"SF Pro Text\", \"Myriad Set Pro\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"SF Pro Icons\", \"Apple Legacy Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.224px",
+        "lineHeight": "18.0008px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(29, 29, 31)",
+        "borderRadius": "8px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 90,
+        "height": 36
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "letterSpacing": "0.216px",
+        "lineHeight": "28px",
+        "color": "rgb(51, 51, 54)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 135,
+        "height": 44
+      },
+      "topBackgrounds": [
+        [
+          "rgba(255, 255, 255, 0.8)",
+          5
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ],
+        [
+          "rgb(250, 250, 252)",
+          1
+        ],
+        [
+          "rgb(29, 29, 31)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(51, 51, 54)",
+          105
+        ],
+        [
+          "rgb(29, 29, 31)",
+          42
+        ],
+        [
+          "rgba(0, 0, 0, 0.8)",
+          19
+        ],
+        [
+          "rgb(110, 110, 115)",
+          13
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ]
+      ],
+      "imgCount": 50,
+      "imgsSample": [
+        {
+          "src": "https://www.apple.com/v/homepage/images/iphone-family/a/hero_iphone_family__be5jkzxszb1e_largetall.jpg",
+          "w": 3008,
+          "h": 692,
+          "loading": "auto",
+          "alt": "iPhone 18 Pro Max, burgundy color (dark red). iPho"
+        },
+        {
+          "src": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink__bc2rstir59lu_largetall.jpg",
+          "w": 2560,
+          "h": 692,
+          "loading": "auto",
+          "alt": "Montage of Apple products, centered Apple logo gif"
+        },
+        {
+          "src": "https://www.apple.com/v/homepage/images/ipad/a/hero_ipad__dvq9l4hws2y6_largetall.jpg",
+          "w": 3008,
+          "h": 692,
+          "loading": "auto",
+          "alt": "iPad with Apple Pencil and Magic Keyboard, display"
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": "AirPods Pro 3, wireless headphones, white color, s"
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": "Two Apple Watch Series 12 devices, aluminum case, "
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": "MacBook Neo in bright citrus color, balanced on fi"
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "SF Pro Display:400",
+        "SF Pro Display:600",
+        "SF Pro Display:700",
+        "SF Pro Text:300",
+        "SF Pro Text:400",
+        "SF Pro Text:600",
+        "SF Pro Icons:300"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.apple.com/wss/fonts?families=SF+Pro,v3|SF+Pro+Icons,v3",
+          "type": "link",
+          "bytes": 1221
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_semibold.woff2",
+          "type": "css",
+          "bytes": 234560
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_regular.woff2",
+          "type": "css",
+          "bytes": 220836
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_semibold.woff2",
+          "type": "css",
+          "bytes": 129784
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_regular.woff2",
+          "type": "css",
+          "bytes": 117356
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_bold.woff2",
+          "type": "css",
+          "bytes": 128244
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Icons/v3/sf-pro-icons_light.woff2",
+          "type": "css",
+          "bytes": 14488
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_light.woff2",
+          "type": "css",
+          "bytes": 225432
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink__bc2rstir59lu_largetall.jpg",
+          "type": "img",
+          "bytes": 355775
+        },
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink_startframe__ca2xflouavci_largetall.jpg",
+          "type": "img",
+          "bytes": 322888
+        },
+        {
+          "name": "https://www.apple.com/105/media/us/homepage/2026/5c860636-9312-49bb-9597-d145f535822c/anim/hero-pink/large.mp4",
+          "type": "video",
+          "bytes": 322572
+        },
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink__bc2rstir59lu_large.jpg",
+          "type": "img",
+          "bytes": 289940
+        },
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink_startframe__ca2xflouavci_large.jpg",
+          "type": "img",
+          "bytes": 265667
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_semibold.woff2",
+          "type": "css",
+          "bytes": 234560
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_light.woff2",
+          "type": "css",
+          "bytes": 225432
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_regular.woff2",
+          "type": "css",
+          "bytes": 220836
+        }
+      ],
+      "totalTransferredKB": 3428,
+      "navItems": [
+        "Apple",
+        "Store"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 41,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.apple.com/",
+      "title": "Apple",
+      "docHeight": 7216,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Apple",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "600",
+        "letterSpacing": "-0.374px",
+        "lineHeight": "50px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1,
+        "height": 1
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "iPhone",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "600",
+        "letterSpacing": "0.064px",
+        "lineHeight": "36px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 250,
+        "height": 36
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Choose another country or region to see content specific to your location.\nSouth",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.374px",
+        "lineHeight": "25px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 7217
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "Apple\n0\n+",
+        "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.374px",
+        "lineHeight": "25px",
+        "color": "rgb(29, 29, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": "saturate(1.8) blur(20px)",
+        "width": 375,
+        "height": 48
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "Apple",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "600",
+        "letterSpacing": "0.228px",
+        "lineHeight": "23px",
+        "color": "rgba(0, 0, 0, 0.8)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 49,
+        "height": 48
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Continue",
+        "fontFamily": "\"SF Pro Text\", \"Myriad Set Pro\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"SF Pro Icons\", \"Apple Legacy Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.224px",
+        "lineHeight": "18.0008px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(29, 29, 31)",
+        "borderRadius": "8px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 90,
+        "height": 36
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "28px",
+        "fontWeight": "600",
+        "letterSpacing": "0.196px",
+        "lineHeight": "28px",
+        "color": "rgb(51, 51, 54)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 53
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          1
+        ],
+        [
+          "rgb(250, 250, 252)",
+          1
+        ],
+        [
+          "rgb(29, 29, 31)",
+          1
+        ],
+        [
+          "rgba(255, 255, 255, 0.8)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(51, 51, 54)",
+          111
+        ],
+        [
+          "rgb(29, 29, 31)",
+          41
+        ],
+        [
+          "rgba(0, 0, 0, 0.8)",
+          14
+        ],
+        [
+          "rgb(110, 110, 115)",
+          13
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ]
+      ],
+      "imgCount": 49,
+      "imgsSample": [
+        {
+          "src": "https://www.apple.com/v/homepage/images/iphone-family/a/hero_iphone_family__be5jkzxszb1e_small.jpg",
+          "w": 734,
+          "h": 500,
+          "loading": "auto",
+          "alt": "iPhone 18 Pro Max, burgundy color (dark red). iPho"
+        },
+        {
+          "src": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink__bc2rstir59lu_small.jpg",
+          "w": 734,
+          "h": 500,
+          "loading": "auto",
+          "alt": "Montage of Apple products, centered Apple logo gif"
+        },
+        {
+          "src": "https://www.apple.com/v/homepage/images/ipad/a/hero_ipad__dvq9l4hws2y6_small.jpg",
+          "w": 734,
+          "h": 500,
+          "loading": "auto",
+          "alt": "iPad with Apple Pencil and Magic Keyboard, display"
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": "AirPods Pro 3, wireless headphones, white color, s"
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": "Two Apple Watch Series 12 devices, aluminum case, "
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": "MacBook Neo in bright citrus color, balanced on fi"
+        },
+        {
+          "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+          "w": 1,
+          "h": 1,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "SF Pro Display:400",
+        "SF Pro Display:600",
+        "SF Pro Text:300",
+        "SF Pro Text:400",
+        "SF Pro Text:600",
+        "SF Pro Text:700",
+        "SF Pro Icons:300"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.apple.com/wss/fonts?families=SF+Pro,v3|SF+Pro+Icons,v3",
+          "type": "link",
+          "bytes": 1221
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_semibold.woff2",
+          "type": "css",
+          "bytes": 234560
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_regular.woff2",
+          "type": "css",
+          "bytes": 220836
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_semibold.woff2",
+          "type": "css",
+          "bytes": 129784
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_regular.woff2",
+          "type": "css",
+          "bytes": 117356
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Display/v3/sf-pro-display_bold.woff2",
+          "type": "css",
+          "bytes": 128244
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Icons/v3/sf-pro-icons_light.woff2",
+          "type": "css",
+          "bytes": 14488
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_light.woff2",
+          "type": "css",
+          "bytes": 225432
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink__bc2rstir59lu_largetall.jpg",
+          "type": "img",
+          "bytes": 355775
+        },
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink_startframe__ca2xflouavci_largetall.jpg",
+          "type": "img",
+          "bytes": 322888
+        },
+        {
+          "name": "https://www.apple.com/105/media/us/homepage/2026/5c860636-9312-49bb-9597-d145f535822c/anim/hero-pink/large.mp4",
+          "type": "video",
+          "bytes": 322572
+        },
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink__bc2rstir59lu_large.jpg",
+          "type": "img",
+          "bytes": 289940
+        },
+        {
+          "name": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_pink_startframe__ca2xflouavci_large.jpg",
+          "type": "img",
+          "bytes": 265667
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_semibold.woff2",
+          "type": "css",
+          "bytes": 234560
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_bold.woff2",
+          "type": "css",
+          "bytes": 232892
+        },
+        {
+          "name": "https://www.apple.com/wss/fonts/SF-Pro-Text/v3/sf-pro-text_light.woff2",
+          "type": "css",
+          "bytes": 225432
+        }
+      ],
+      "totalTransferredKB": 3972,
+      "navItems": [
+        "Apple",
+        "Shop Gifts",
+        "Mac",
+        "iPad",
+        "iPhone",
+        "Apple Watch",
+        "Apple Vision Pro",
+        "AirPods",
+        "Home",
+        "Accessories",
+        "Find a Store"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 40,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

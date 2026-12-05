@@ -1,0 +1,598 @@
+{
+  "slug": "victron-energy",
+  "url": "https://www.victronenergy.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.victronenergy.com/",
+      "title": "Victron Energy | Independent energy systems engineered to outlast",
+      "docHeight": 8244,
+      "overflowX": false,
+      "maxContainerWidth": 1280,
+      "h1": {
+        "tag": "H1",
+        "text": "Victron\nMicrogrid",
+        "fontFamily": "museo-sans, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "700",
+        "letterSpacing": "-1.248px",
+        "lineHeight": "50.4px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 408,
+        "height": 101
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Scale off-grid power.\nThe connect-and-go way.",
+        "fontFamily": "museo-sans, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "17.6px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 408,
+        "height": 35
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Products\nDiscover\nDownloads\nInformation\nSupport\nWhere to buy\n\nSearch\n\nLogin\n\nEN\n",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(240, 239, 235)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 8234
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "Products\nDiscover\nDownloads\nInformation\nSupport\nWhere to buy\n\nSearch\n\nLogin\n\nEN\n",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 80
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 95, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 240,
+        "height": 48
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Charge & convert",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 95, 190)",
+        "backgroundColor": "rgb(240, 239, 235)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 222,
+        "height": 80
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 95, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 240,
+        "height": 48
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          11
+        ],
+        [
+          "rgb(240, 239, 235)",
+          6
+        ],
+        [
+          "rgba(255, 255, 255, 0.24)",
+          6
+        ],
+        [
+          "rgba(0, 0, 0, 0.8)",
+          3
+        ],
+        [
+          "rgb(0, 72, 153)",
+          2
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ],
+        [
+          "rgb(0, 39, 120)",
+          1
+        ],
+        [
+          "rgb(0, 95, 190)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          113
+        ],
+        [
+          "rgb(0, 95, 190)",
+          33
+        ],
+        [
+          "rgb(255, 255, 255)",
+          14
+        ]
+      ],
+      "imgCount": 43,
+      "imgsSample": [
+        {
+          "src": "https://www.victronenergy.com/_next/static/media/header-microgrid-wide.9b06731c.jpg",
+          "w": 2880,
+          "h": 450,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/static/media/header-globallink-wide.67ef640f.jpg",
+          "w": 5760,
+          "h": 900,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/static/media/header-discover-wide.f6e2d8b0.jpg",
+          "w": 5760,
+          "h": 900,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcharge-convert.514ce4c3.png&w=640&q=70",
+          "w": 467,
+          "h": 280,
+          "loading": "lazy",
+          "alt": "Charge & convert"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbattery.0255b181.png&w=640&q=70",
+          "w": 312,
+          "h": 187,
+          "loading": "lazy",
+          "alt": "Battery monitors & batteries"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcharger.392d7f1c.png&w=640&q=70",
+          "w": 467,
+          "h": 280,
+          "loading": "lazy",
+          "alt": "Solar chargers & panels"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmonitoring.e79fb8e9.png&w=640&q=70",
+          "w": 467,
+          "h": 280,
+          "loading": "lazy",
+          "alt": "Local & remote monitoring"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Faccessories.e904c858.png&w=640&q=70",
+          "w": 467,
+          "h": 280,
+          "loading": "lazy",
+          "alt": "Accessories"
+        }
+      ],
+      "fontsLoaded": [
+        "Inter:100 900",
+        "museo-sans:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+          "type": "link",
+          "bytes": 48732
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/header-discover-wide.f6e2d8b0.jpg",
+          "type": "img",
+          "bytes": 2523686
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/header-globallink-wide.67ef640f.jpg",
+          "type": "img",
+          "bytes": 1260782
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/header-microgrid-wide.9b06731c.jpg",
+          "type": "img",
+          "bytes": 203230
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/chunks/7399-694a68346160053f.js",
+          "type": "script",
+          "bytes": 130538
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/venus-os-background.86b6f0e6.jpg",
+          "type": "css",
+          "bytes": 102702
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/chunks/4bd1b696-c8e54bc3ba806527.js",
+          "type": "script",
+          "bytes": 54808
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+          "type": "link",
+          "bytes": 48732
+        }
+      ],
+      "totalTransferredKB": 4861,
+      "navItems": [
+        "Support",
+        "Where to buy",
+        "SmartSolar",
+        "Multiplus-II",
+        "Orion XS",
+        "SmartShunt"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 3,
+        "imgsMissingAlt": 4,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.victronenergy.com/",
+      "title": "Victron Energy | Independent energy systems engineered to outlast",
+      "docHeight": 12592,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Victron\nMicrogrid",
+        "fontFamily": "museo-sans, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.832px",
+        "lineHeight": "35.2px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 338,
+        "height": 70
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Scale off-grid power.\nThe connect-and-go way.",
+        "fontFamily": "museo-sans, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "17.6px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 338,
+        "height": 35
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "For example\n\nSmartSolar\nMultiplus-II\nOrion XS\nSmartShunt\nVictron\nMicrogrid\nScale",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(240, 239, 235)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 12582
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "For example\n\nSmartSolar\nMultiplus-II\nOrion XS\nSmartShunt",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 80
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 95, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 170,
+        "height": 34
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Charge & convert",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 95, 190)",
+        "backgroundColor": "rgb(240, 239, 235)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 172,
+        "height": 80
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.504px",
+        "color": "rgb(0, 95, 190)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 170,
+        "height": 34
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          11
+        ],
+        [
+          "rgb(240, 239, 235)",
+          6
+        ],
+        [
+          "rgba(255, 255, 255, 0.24)",
+          6
+        ],
+        [
+          "rgb(0, 72, 153)",
+          2
+        ],
+        [
+          "rgba(0, 0, 0, 0.8)",
+          2
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ],
+        [
+          "rgb(0, 39, 120)",
+          1
+        ],
+        [
+          "rgb(4, 47, 96)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          113
+        ],
+        [
+          "rgb(0, 95, 190)",
+          33
+        ],
+        [
+          "rgb(255, 255, 255)",
+          14
+        ]
+      ],
+      "imgCount": 43,
+      "imgsSample": [
+        {
+          "src": "https://www.victronenergy.com/_next/static/media/header-microgrid-narrow.4a3ee813.jpg",
+          "w": 750,
+          "h": 900,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/static/media/header-globallink-narrow.9b825586.jpg",
+          "w": 750,
+          "h": 900,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/static/media/header-discover-narrow.8791f4e4.jpg",
+          "w": 750,
+          "h": 900,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcharge-convert.514ce4c3.png&w=828&q=70",
+          "w": 285,
+          "h": 171,
+          "loading": "lazy",
+          "alt": "Charge & convert"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbattery.0255b181.png&w=828&q=70",
+          "w": 190,
+          "h": 114,
+          "loading": "lazy",
+          "alt": "Battery monitors & batteries"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcharger.392d7f1c.png&w=828&q=70",
+          "w": 285,
+          "h": 171,
+          "loading": "lazy",
+          "alt": "Solar chargers & panels"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmonitoring.e79fb8e9.png&w=828&q=70",
+          "w": 285,
+          "h": 171,
+          "loading": "lazy",
+          "alt": "Local & remote monitoring"
+        },
+        {
+          "src": "https://www.victronenergy.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Faccessories.e904c858.png&w=828&q=70",
+          "w": 285,
+          "h": 171,
+          "loading": "lazy",
+          "alt": "Accessories"
+        }
+      ],
+      "fontsLoaded": [
+        "Inter:100 900",
+        "museo-sans:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+          "type": "link",
+          "bytes": 48732
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/header-discover-wide.f6e2d8b0.jpg",
+          "type": "img",
+          "bytes": 2523686
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/header-globallink-wide.67ef640f.jpg",
+          "type": "img",
+          "bytes": 1260782
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/header-globallink-narrow.9b825586.jpg",
+          "type": "img",
+          "bytes": 270143
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/header-microgrid-wide.9b06731c.jpg",
+          "type": "img",
+          "bytes": 203230
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/chunks/7399-694a68346160053f.js",
+          "type": "script",
+          "bytes": 130538
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/1654099185479765?v=2.9.442&r=stable&domain=www.victronenergy.com&hme=c97a47f",
+          "type": "script",
+          "bytes": 109015
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/venus-os-background.86b6f0e6.jpg",
+          "type": "css",
+          "bytes": 102702
+        },
+        {
+          "name": "https://www.victronenergy.com/_next/static/media/venus-os-background-mobile.efe21609.jpg",
+          "type": "css",
+          "bytes": 102205
+        }
+      ],
+      "totalTransferredKB": 5633,
+      "navItems": [
+        "Support",
+        "Where to buy",
+        "SmartSolar",
+        "Multiplus-II",
+        "Orion XS",
+        "SmartShunt"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 3,
+        "imgsMissingAlt": 4,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

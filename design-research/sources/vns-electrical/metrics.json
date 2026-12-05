@@ -1,0 +1,633 @@
+{
+  "slug": "vns-electrical",
+  "url": "https://www.vnselectrical.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.vnselectrical.co.za/",
+      "title": "VNS Electrical | Online",
+      "docHeight": 3604,
+      "overflowX": false,
+      "maxContainerWidth": 1080,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "SPECIALIZING IN ROUTINE MAINTENANCE AND EMERGENCY REPAIRS.",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "46px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "46px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1064,
+        "height": 102
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Home\n \nAbout\n \nServices\n \nWork\n \nSolar\n \nContact\n \nSPECIALIZING IN ROUTINE MAINT",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 3604
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Home\n \nAbout\n \nServices\n \nWork\n \nSolar\n \nContact",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.1) 0px 1px 0px 0px",
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 122
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "Home",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "14px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 41,
+        "height": 64
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "CONTACT US",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "34px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(247, 148, 30)",
+        "borderRadius": "1px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 163,
+        "height": 48
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "14px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 100,
+        "height": 114
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgb(247, 148, 30)",
+          6
+        ],
+        [
+          "rgba(255, 255, 255, 0.5)",
+          2
+        ],
+        [
+          "rgb(0, 0, 0)",
+          2
+        ],
+        [
+          "rgb(34, 34, 34)",
+          2
+        ],
+        [
+          "rgba(255, 255, 255, 0.9)",
+          2
+        ],
+        [
+          "rgba(50, 50, 50, 0.7)",
+          1
+        ],
+        [
+          "rgb(88, 89, 91)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(102, 102, 102)",
+          102
+        ],
+        [
+          "rgb(255, 255, 255)",
+          24
+        ],
+        [
+          "rgb(0, 0, 0)",
+          20
+        ],
+        [
+          "rgb(247, 148, 30)",
+          14
+        ]
+      ],
+      "imgCount": 10,
+      "imgsSample": [
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/VNS-Electrical.png",
+          "w": 1499,
+          "h": 1500,
+          "loading": "auto",
+          "alt": "VNS Electrical"
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/53D98CDF-4F13-4C19-9D2F-17F1FF13BE00-400x284.jpeg",
+          "w": 1200,
+          "h": 852,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/6006594F-66A3-436B-AF3C-64C11F5EBA4D.jpeg",
+          "w": 751,
+          "h": 563,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/AC451239-C5EB-4261-A890-CE59C8FBB271.jpeg",
+          "w": 563,
+          "h": 751,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/6466D0AB-F70E-4AE2-9A7A-7A3482821599.jpeg",
+          "w": 601,
+          "h": 450,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/7AF3EC4A-6F2F-49E8-9240-C2B67993409B.jpeg",
+          "w": 601,
+          "h": 450,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/5865EC5B-E9C6-4D0E-9492-358D573AB49C.jpeg",
+          "w": 601,
+          "h": 450,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/3B65C4FB-EDBA-4167-B74D-413C213404B7.jpeg",
+          "w": 366,
+          "h": 488,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Open Sans:400",
+        "ETmodules:400",
+        "FontAwesome:900",
+        "Chakra Petch:500",
+        "Chakra Petch:700",
+        "Exo:500",
+        "Exo:600",
+        "Jost:400",
+        "Jost:500",
+        "Jost:600",
+        "Jost:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&",
+          "type": "link",
+          "bytes": 2670
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Jost:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,itali",
+          "type": "link",
+          "bytes": 1913
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+          "type": "css",
+          "bytes": 92700
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-solid-900.woff2",
+          "type": "css",
+          "bytes": 80600
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/6AF5C7B4-50B8-4B85-9FCE-1FD925700EBD.png",
+          "type": "css",
+          "bytes": 1770004
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/pexels-rostislav-uzunov-9150545-1.mp4",
+          "type": "video",
+          "bytes": 1022561
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/pattern-85590.mp4",
+          "type": "video",
+          "bytes": 429015
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/AC884964-C025-47C6-B888-B68226A6E250.jpeg",
+          "type": "img",
+          "bytes": 420425
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/unnamed-2-1.jpg",
+          "type": "css",
+          "bytes": 290925
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/5865EC5B-E9C6-4D0E-9492-358D573AB49C.jpeg",
+          "type": "img",
+          "bytes": 218767
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/IMG-20230222-WA0075-2.jpg",
+          "type": "css",
+          "bytes": 210438
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/7AF3EC4A-6F2F-49E8-9240-C2B67993409B.jpeg",
+          "type": "img",
+          "bytes": 178668
+        }
+      ],
+      "totalTransferredKB": 5447,
+      "navItems": [
+        "Home",
+        "About",
+        "Services",
+        "Work",
+        "Solar",
+        "Contact",
+        "Home",
+        "About",
+        "Services",
+        "Work",
+        "Solar"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 9,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.vnselectrical.co.za/",
+      "title": "VNS Electrical | Online",
+      "docHeight": 5467,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "SPECIALIZING IN ROUTINE MAINTENANCE AND EMERGENCY REPAIRS.",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 277,
+        "height": 70
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Select Page\nSPECIALIZING IN ROUTINE MAINTENANCE AND EMERGENCY REPAIRS.\nCONTACT U",
+        "fontFamily": "\"Open Sans\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 5467
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Select Page",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23px",
+        "color": "rgb(102, 102, 102)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.1) 0px 1px 0px 0px",
+        "backdropFilter": null,
+        "width": 375,
+        "height": 152
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "23px",
+        "color": "rgb(247, 148, 30)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 60,
+        "height": 20
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "CONTACT US",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "34px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(247, 148, 30)",
+        "borderRadius": "1px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 163,
+        "height": 48
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "SPECIALIZING IN ROUTINE MAINTENANCE AND EMERGENCY REPAIRS.",
+        "fontFamily": "Jost, Helvetica, Arial, Lucida, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 248,
+        "height": 69
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgb(247, 148, 30)",
+          6
+        ],
+        [
+          "rgba(255, 255, 255, 0.5)",
+          2
+        ],
+        [
+          "rgb(0, 0, 0)",
+          2
+        ],
+        [
+          "rgb(34, 34, 34)",
+          2
+        ],
+        [
+          "rgba(255, 255, 255, 0.9)",
+          2
+        ],
+        [
+          "rgba(0, 0, 0, 0.05)",
+          1
+        ],
+        [
+          "rgba(50, 50, 50, 0.7)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(102, 102, 102)",
+          102
+        ],
+        [
+          "rgb(255, 255, 255)",
+          24
+        ],
+        [
+          "rgb(0, 0, 0)",
+          19
+        ],
+        [
+          "rgb(247, 148, 30)",
+          15
+        ]
+      ],
+      "imgCount": 10,
+      "imgsSample": [
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/VNS-Electrical.png",
+          "w": 1499,
+          "h": 1500,
+          "loading": "auto",
+          "alt": "VNS Electrical"
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/53D98CDF-4F13-4C19-9D2F-17F1FF13BE00-400x284.jpeg",
+          "w": 399,
+          "h": 283,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/6006594F-66A3-436B-AF3C-64C11F5EBA4D.jpeg",
+          "w": 1002,
+          "h": 751,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/AC451239-C5EB-4261-A890-CE59C8FBB271.jpeg",
+          "w": 751,
+          "h": 1002,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/6466D0AB-F70E-4AE2-9A7A-7A3482821599.jpeg",
+          "w": 801,
+          "h": 601,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/7AF3EC4A-6F2F-49E8-9240-C2B67993409B.jpeg",
+          "w": 801,
+          "h": 601,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/5865EC5B-E9C6-4D0E-9492-358D573AB49C.jpeg",
+          "w": 801,
+          "h": 601,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/3B65C4FB-EDBA-4167-B74D-413C213404B7.jpeg",
+          "w": 488,
+          "h": 651,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Open Sans:400",
+        "ETmodules:400",
+        "FontAwesome:900",
+        "Chakra Petch:500",
+        "Chakra Petch:700",
+        "Exo:500",
+        "Exo:600",
+        "Jost:500",
+        "Jost:600",
+        "Jost:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&",
+          "type": "link",
+          "bytes": 2670
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Jost:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,itali",
+          "type": "link",
+          "bytes": 1913
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+          "type": "css",
+          "bytes": 92700
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-solid-900.woff2",
+          "type": "css",
+          "bytes": 80600
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/6AF5C7B4-50B8-4B85-9FCE-1FD925700EBD.png",
+          "type": "css",
+          "bytes": 1770004
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/pexels-rostislav-uzunov-9150545-1.mp4",
+          "type": "video",
+          "bytes": 1022561
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/pattern-85590.mp4",
+          "type": "video",
+          "bytes": 429015
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/AC884964-C025-47C6-B888-B68226A6E250.jpeg",
+          "type": "img",
+          "bytes": 420425
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/unnamed-2-1.jpg",
+          "type": "css",
+          "bytes": 290925
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/5865EC5B-E9C6-4D0E-9492-358D573AB49C.jpeg",
+          "type": "img",
+          "bytes": 218767
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/IMG-20230222-WA0075-2.jpg",
+          "type": "css",
+          "bytes": 210438
+        },
+        {
+          "name": "https://www.vnselectrical.co.za/wp-content/uploads/2023/03/7AF3EC4A-6F2F-49E8-9240-C2B67993409B.jpeg",
+          "type": "img",
+          "bytes": 178668
+        }
+      ],
+      "totalTransferredKB": 5447,
+      "navItems": [
+        "Home",
+        "About",
+        "Services",
+        "Work",
+        "Solar",
+        "Contact",
+        "Home",
+        "About",
+        "Services",
+        "Work",
+        "Solar"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 9,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

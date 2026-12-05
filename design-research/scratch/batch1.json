@@ -1,0 +1,10 @@
+[
+  { "track": "C", "slug": "apple", "url": "https://www.apple.com/" },
+  { "track": "C", "slug": "teenage-engineering", "url": "https://teenage.engineering/" },
+  { "track": "C", "slug": "nothing-tech", "url": "https://nothing.tech/" },
+  { "track": "C", "slug": "framework", "url": "https://frame.work/" },
+  { "track": "C", "slug": "linear", "url": "https://linear.app/" },
+  { "track": "C", "slug": "stripe", "url": "https://stripe.com/" },
+  { "track": "C", "slug": "vercel", "url": "https://vercel.com/" },
+  { "track": "C", "slug": "ubiquiti", "url": "https://ui.com/" }
+]

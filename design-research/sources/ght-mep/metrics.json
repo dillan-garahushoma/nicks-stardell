@@ -1,0 +1,632 @@
+{
+  "slug": "ght-mep",
+  "url": "https://www.ghtltd.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://ghtltd.com/",
+      "title": "Home - GHT",
+      "docHeight": 5074,
+      "overflowX": false,
+      "maxContainerWidth": 1280,
+      "h1": {
+        "tag": "H1",
+        "text": "Combining",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "82px",
+        "fontWeight": "400",
+        "letterSpacing": "-1.5px",
+        "lineHeight": "82px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 590,
+        "height": 82
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Passion and Purpose",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "82px",
+        "fontWeight": "400",
+        "letterSpacing": "-1.5px",
+        "lineHeight": "82px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 590,
+        "height": 164
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Combining Passion and Purpose\nOur 60-Year Legacy\nHome\nExperts\nPractice\nProjects\n",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(50, 52, 48)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 5074
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Combining Passion and Purpose\nOur 60-Year Legacy\nHome\nExperts\nPractice\nProjects\n",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(50, 52, 48)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 107
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 220,
+        "height": 48
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 220,
+        "height": 48
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Our 60-Year Legacy",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.2px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 306,
+        "height": 34
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(244, 244, 237)",
+          1
+        ],
+        [
+          "rgb(50, 52, 48)",
+          1
+        ],
+        [
+          "rgb(23, 61, 89)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(50, 52, 48)",
+          118
+        ],
+        [
+          "rgb(255, 255, 255)",
+          29
+        ],
+        [
+          "rgb(255, 78, 38)",
+          6
+        ],
+        [
+          "rgb(216, 209, 199)",
+          6
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ]
+      ],
+      "imgCount": 18,
+      "imgsSample": [
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2024/03/ght-logo.svg",
+          "w": 252,
+          "h": 52,
+          "loading": "lazy",
+          "alt": "GHT"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2024/03/ght-logo.svg",
+          "w": 252,
+          "h": 52,
+          "loading": "lazy",
+          "alt": "GHT"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2026/05/Hero_Large_Descriptor_Black_Transparent-1536x853.png",
+          "w": 1439,
+          "h": 799,
+          "loading": "auto",
+          "alt": "GHT is a mechanical, electrical, and plumbing (MEP"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/07/Friendship-Hospital_Thumbnail.png",
+          "w": 1176,
+          "h": 660,
+          "loading": "auto",
+          "alt": "Friendship Hospital for Animals"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/12/AC-Hotel_Thumbnail.png",
+          "w": 1176,
+          "h": 660,
+          "loading": "auto",
+          "alt": "AC Hotel Indoor and Outdoor Patio and Bar Hospital"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/09/WIS_Thumbnail_1-600x337.png",
+          "w": 485,
+          "h": 272,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2024/06/McCourt_Feature-1200x675.jpg",
+          "w": 1200,
+          "h": 675,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/04/Nemacolin_Feature-1200x675.png",
+          "w": 1200,
+          "h": 675,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Editor Font:400",
+        "Matter:300",
+        "Matter:400",
+        "Matter:500",
+        "Matter:600"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-Light.woff",
+          "type": "css",
+          "bytes": 32968
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-Regular.woff",
+          "type": "css",
+          "bytes": 34152
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-Medium.woff",
+          "type": "css",
+          "bytes": 34612
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-SemiBold.woff",
+          "type": "css",
+          "bytes": 34620
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/Editor-Italic.woff",
+          "type": "css",
+          "bytes": 26424
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "type": "script",
+          "bytes": 361028
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2026/05/Hero_Large_Descriptor_Black_Transparent-1536x853.png",
+          "type": "link",
+          "bytes": 347706
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/07/Friendship-Hospital_Thumbnail.png",
+          "type": "img",
+          "bytes": 287078
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/04/Nemacolin_Feature-1200x675.png",
+          "type": "img",
+          "bytes": 263298
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/12/AC-Hotel_Thumbnail.png",
+          "type": "img",
+          "bytes": 257178
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/12/The-Oliver_Feature-1200x675.png",
+          "type": "img",
+          "bytes": 229346
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2024/06/McCourt_Feature-1200x675.jpg",
+          "type": "img",
+          "bytes": 130882
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/09/WIS_Thumbnail_1-600x337.png",
+          "type": "img",
+          "bytes": 91154
+        }
+      ],
+      "totalTransferredKB": 2367,
+      "navItems": [
+        "Our 60-Year Legacy",
+        "Home",
+        "Experts",
+        "Practice",
+        "Projects",
+        "Perspectives",
+        "Careers",
+        "Contact"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 2,
+        "imgsMissingAlt": 6,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://ghtltd.com/",
+      "title": "Home - GHT",
+      "docHeight": 5657,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Combining Passion and Purpose",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "39.2426px",
+        "fontWeight": "400",
+        "letterSpacing": "-1px",
+        "lineHeight": "43.9517px",
+        "color": "rgb(50, 52, 48)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 309,
+        "height": 132
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Our Latest Projects",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "58px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "66.7px",
+        "color": "rgb(50, 52, 48)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 250,
+        "height": 200
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Combining Passion and Purpose\nOur 60-Year Legacy\nHome\nExperts\nPractice\nProjects\n",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(50, 52, 48)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 5657
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Combining Passion and Purpose\nOur 60-Year Legacy\nHome\nExperts\nPractice\nProjects\n",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(50, 52, 48)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 85
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 107,
+        "height": 25
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Our 60-Year Legacy",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20.16px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 295,
+        "height": 31
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Matter, sans-serif",
+        "fontSize": "16.672px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 309,
+        "height": 173
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(50, 52, 48)",
+          2
+        ],
+        [
+          "rgb(244, 244, 237)",
+          1
+        ],
+        [
+          "rgb(23, 61, 89)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(50, 52, 48)",
+          125
+        ],
+        [
+          "rgb(255, 255, 255)",
+          22
+        ],
+        [
+          "rgb(255, 78, 38)",
+          6
+        ],
+        [
+          "rgb(216, 209, 199)",
+          6
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ]
+      ],
+      "imgCount": 18,
+      "imgsSample": [
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2024/03/ght-logo.svg",
+          "w": 252,
+          "h": 52,
+          "loading": "lazy",
+          "alt": "GHT"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2024/03/ght-logo.svg",
+          "w": 252,
+          "h": 52,
+          "loading": "lazy",
+          "alt": "GHT"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2026/05/Hero_Large_Descriptor_Black_Transparent-1536x853.png",
+          "w": 374,
+          "h": 208,
+          "loading": "auto",
+          "alt": "GHT is a mechanical, electrical, and plumbing (MEP"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/07/Friendship-Hospital_Thumbnail.png",
+          "w": 375,
+          "h": 210,
+          "loading": "auto",
+          "alt": "Friendship Hospital for Animals"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/12/AC-Hotel_Thumbnail.png",
+          "w": 375,
+          "h": 210,
+          "loading": "auto",
+          "alt": "AC Hotel Indoor and Outdoor Patio and Bar Hospital"
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/09/WIS_Thumbnail_1-768x431.png",
+          "w": 309,
+          "h": 173,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2024/06/McCourt_Feature-1200x675.jpg",
+          "w": 1200,
+          "h": 675,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://ghtltd.com/wp-content/uploads/2025/04/Nemacolin_Feature-1200x675.png",
+          "w": 1200,
+          "h": 675,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Editor Font:400",
+        "Matter:300",
+        "Matter:400",
+        "Matter:500",
+        "Matter:600"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-Light.woff",
+          "type": "css",
+          "bytes": 32968
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-Regular.woff",
+          "type": "css",
+          "bytes": 34152
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-Medium.woff",
+          "type": "css",
+          "bytes": 34612
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/MatterSQ-SemiBold.woff",
+          "type": "css",
+          "bytes": 34620
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/themes/palermo/fonts/Editor-Italic.woff",
+          "type": "css",
+          "bytes": 26424
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "type": "script",
+          "bytes": 361028
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2026/05/Hero_Large_Descriptor_Black_Transparent-1536x853.png",
+          "type": "link",
+          "bytes": 347706
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/07/Friendship-Hospital_Thumbnail.png",
+          "type": "img",
+          "bytes": 287078
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/04/Nemacolin_Feature-1200x675.png",
+          "type": "img",
+          "bytes": 263298
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/12/AC-Hotel_Thumbnail.png",
+          "type": "img",
+          "bytes": 257178
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/12/The-Oliver_Feature-1200x675.png",
+          "type": "img",
+          "bytes": 229346
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2025/09/WIS_Thumbnail_1-768x431.png",
+          "type": "img",
+          "bytes": 145840
+        },
+        {
+          "name": "https://ghtltd.com/wp-content/uploads/2024/06/McCourt_Feature-1200x675.jpg",
+          "type": "img",
+          "bytes": 130882
+        }
+      ],
+      "totalTransferredKB": 2510,
+      "navItems": [
+        "Our 60-Year Legacy",
+        "Home",
+        "Experts",
+        "Practice",
+        "Projects",
+        "Perspectives",
+        "Careers",
+        "Contact"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 2,
+        "imgsMissingAlt": 6,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

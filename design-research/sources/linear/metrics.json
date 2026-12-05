@@ -1,0 +1,634 @@
+{
+  "slug": "linear",
+  "url": "https://linear.app/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://linear.app/",
+      "title": "Linear – The system for product development",
+      "docHeight": 9990,
+      "overflowX": false,
+      "maxContainerWidth": 1344,
+      "h1": {
+        "tag": "H1",
+        "text": "The product development\nsystem for teams and agents\nThe product development syst",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "510",
+        "letterSpacing": "-1.408px",
+        "lineHeight": "64px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1282,
+        "height": 128
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "A new species of product tool. Purpose-built for modern teams with AI workflows ",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "510",
+        "letterSpacing": "-1.056px",
+        "lineHeight": "48px",
+        "color": "rgb(138, 143, 152)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1250,
+        "height": 144
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content →\nProduct\nResources\nCustomers\nPricing\nNow\nContact\nLog in\nSign up",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgb(8, 9, 10)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 9990
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Product\nResources\nCustomers\nPricing\nNow\nContact\nLog in\nSign up",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": "blur(20px)",
+        "width": 1440,
+        "height": 73
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 104,
+        "height": 32
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Skip to content →",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "510",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(94, 106, 210)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 32
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 104,
+        "height": 32
+      },
+      "topBackgrounds": [
+        [
+          "rgba(255, 255, 255, 0.02)",
+          5
+        ],
+        [
+          "rgb(46, 46, 50)",
+          3
+        ],
+        [
+          "rgb(22, 23, 24)",
+          3
+        ],
+        [
+          "rgb(8, 9, 10)",
+          2
+        ],
+        [
+          "rgb(229, 229, 230)",
+          2
+        ],
+        [
+          "rgb(15, 16, 17)",
+          2
+        ],
+        [
+          "rgb(94, 106, 210)",
+          1
+        ],
+        [
+          "rgb(35, 37, 42)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(247, 248, 248)",
+          134
+        ],
+        [
+          "rgb(138, 143, 152)",
+          18
+        ],
+        [
+          "rgb(208, 214, 224)",
+          12
+        ],
+        [
+          "rgb(98, 102, 109)",
+          9
+        ],
+        [
+          "rgb(255, 255, 255)",
+          4
+        ],
+        [
+          "rgb(8, 9, 10)",
+          2
+        ],
+        [
+          "rgb(226, 228, 231)",
+          1
+        ]
+      ],
+      "imgCount": 39,
+      "imgsSample": [
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/6600ca96-e49b-4fd9-c03a-7979faddad00/f=auto,fit=scale-down,metadat",
+          "w": 2560,
+          "h": 1188,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/c7fa8f5f-d439-4329-6a65-de549b51e300/f=auto,fit=scale-down,metadat",
+          "w": 2560,
+          "h": 1429,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://webassets.linear.app/images/ornj730p/production/f79251b06e9edeeacbf2875384defe629e000b3c-352x352.png?w=72&q=95&auto=format",
+          "w": 144,
+          "h": 144,
+          "loading": "auto",
+          "alt": "Avatar of Karri"
+        },
+        {
+          "src": "https://webassets.linear.app/images/ornj730p/production/f79251b06e9edeeacbf2875384defe629e000b3c-352x352.png?w=72&q=95&auto=format",
+          "w": 144,
+          "h": 144,
+          "loading": "auto",
+          "alt": "Avatar of Karri"
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/f28b59f4-538c-4517-cfd7-510913015200/f=auto,fit=scale-down,metadat",
+          "w": 64,
+          "h": 64,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/c2f6447a-d507-43c1-f3ab-3f2c6fbceb00/f=auto,fit=scale-down,metadat",
+          "w": 64,
+          "h": 64,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/4552f8d7-6f37-4319-68b4-12654bef4e00/f=auto,fit=scale-down,metadat",
+          "w": 64,
+          "h": 64,
+          "loading": "auto",
+          "alt": "Linear"
+        },
+        {
+          "src": "https://webassets.linear.app/images/ornj730p/production/f79251b06e9edeeacbf2875384defe629e000b3c-352x352.png?w=72&q=95&auto=format",
+          "w": 144,
+          "h": 144,
+          "loading": "auto",
+          "alt": "Avatar of Karri"
+        }
+      ],
+      "fontsLoaded": [
+        "Inter Variable:100 900",
+        "Berkeley Mono:100 900"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1",
+          "type": "link",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/cd9c3c96-fbba-4687-8e50-da703a608000/f=auto,fit=scale-do",
+          "type": "css",
+          "bytes": 190906
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/6600ca96-e49b-4fd9-c03a-7979faddad00/f=auto,fit=scale-do",
+          "type": "img",
+          "bytes": 64204
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/c7fa8f5f-d439-4329-6a65-de549b51e300/f=auto,fit=scale-do",
+          "type": "img",
+          "bytes": 26258
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/d0a00c69-e4c9-4e2f-cff9-ec1178dd7700/f=auto,fit=scale-do",
+          "type": "link",
+          "bytes": 1731
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/4552f8d7-6f37-4319-68b4-12654bef4e00/f=auto,fit=scale-do",
+          "type": "link",
+          "bytes": 1218
+        },
+        {
+          "name": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://static.linear.app/web/_next/static/css/Tpxbzi3N.css",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://static.linear.app/web/_next/static/css/ChhNx6g1.css",
+          "type": "link",
+          "bytes": 0
+        }
+      ],
+      "totalTransferredKB": 278,
+      "navItems": [
+        "Customers",
+        "Pricing",
+        "Now",
+        "Contact",
+        "Docs",
+        "Open app",
+        "Log in",
+        "Sign up"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 27,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://linear.app/",
+      "title": "Linear – The system for product development",
+      "docHeight": 5924,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "The product development system for teams and agents\nThe product development syst",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "38px",
+        "fontWeight": "510",
+        "letterSpacing": "-0.836px",
+        "lineHeight": "41.8px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 328,
+        "height": 167
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "A new species of product tool. Purpose-built for modern teams with AI workflows ",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "510",
+        "letterSpacing": "-0.288px",
+        "lineHeight": "31.92px",
+        "color": "rgb(138, 143, 152)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 344,
+        "height": 191
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content →\nLog in\nSign up\nThe product development system for teams and ag",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgb(8, 9, 10)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 5924
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Log in\nSign up",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": "blur(20px)",
+        "width": 375,
+        "height": 65
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 104,
+        "height": 32
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Skip to content →",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "510",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(94, 106, 210)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 32
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(247, 248, 248)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 104,
+        "height": 32
+      },
+      "topBackgrounds": [
+        [
+          "rgba(255, 255, 255, 0.02)",
+          5
+        ],
+        [
+          "rgb(46, 46, 50)",
+          3
+        ],
+        [
+          "rgb(22, 23, 24)",
+          3
+        ],
+        [
+          "rgb(8, 9, 10)",
+          2
+        ],
+        [
+          "rgb(229, 229, 230)",
+          2
+        ],
+        [
+          "rgb(15, 16, 17)",
+          2
+        ],
+        [
+          "rgb(94, 106, 210)",
+          1
+        ],
+        [
+          "rgb(35, 37, 42)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(247, 248, 248)",
+          134
+        ],
+        [
+          "rgb(138, 143, 152)",
+          18
+        ],
+        [
+          "rgb(208, 214, 224)",
+          12
+        ],
+        [
+          "rgb(98, 102, 109)",
+          9
+        ],
+        [
+          "rgb(255, 255, 255)",
+          4
+        ],
+        [
+          "rgb(8, 9, 10)",
+          2
+        ],
+        [
+          "rgb(226, 228, 231)",
+          1
+        ]
+      ],
+      "imgCount": 39,
+      "imgsSample": [
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/6600ca96-e49b-4fd9-c03a-7979faddad00/f=auto,fit=scale-down,metadat",
+          "w": 2560,
+          "h": 1188,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/c7fa8f5f-d439-4329-6a65-de549b51e300/f=auto,fit=scale-down,metadat",
+          "w": 2560,
+          "h": 1429,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://webassets.linear.app/images/ornj730p/production/f79251b06e9edeeacbf2875384defe629e000b3c-352x352.png?w=72&q=95&auto=format",
+          "w": 144,
+          "h": 144,
+          "loading": "auto",
+          "alt": "Avatar of Karri"
+        },
+        {
+          "src": "https://webassets.linear.app/images/ornj730p/production/f79251b06e9edeeacbf2875384defe629e000b3c-352x352.png?w=72&q=95&auto=format",
+          "w": 144,
+          "h": 144,
+          "loading": "auto",
+          "alt": "Avatar of Karri"
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/f28b59f4-538c-4517-cfd7-510913015200/f=auto,fit=scale-down,metadat",
+          "w": 64,
+          "h": 64,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/c2f6447a-d507-43c1-f3ab-3f2c6fbceb00/f=auto,fit=scale-down,metadat",
+          "w": 64,
+          "h": 64,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/4552f8d7-6f37-4319-68b4-12654bef4e00/f=auto,fit=scale-down,metadat",
+          "w": 64,
+          "h": 64,
+          "loading": "auto",
+          "alt": "Linear"
+        },
+        {
+          "src": "https://webassets.linear.app/images/ornj730p/production/f79251b06e9edeeacbf2875384defe629e000b3c-352x352.png?w=72&q=95&auto=format",
+          "w": 144,
+          "h": 144,
+          "loading": "auto",
+          "alt": "Avatar of Karri"
+        }
+      ],
+      "fontsLoaded": [
+        "Inter Variable:100 900",
+        "Berkeley Mono:100 900"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1",
+          "type": "link",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/cd9c3c96-fbba-4687-8e50-da703a608000/f=auto,fit=scale-do",
+          "type": "css",
+          "bytes": 190906
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/6600ca96-e49b-4fd9-c03a-7979faddad00/f=auto,fit=scale-do",
+          "type": "img",
+          "bytes": 64204
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/c7fa8f5f-d439-4329-6a65-de549b51e300/f=auto,fit=scale-do",
+          "type": "img",
+          "bytes": 26258
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/d0a00c69-e4c9-4e2f-cff9-ec1178dd7700/f=auto,fit=scale-do",
+          "type": "link",
+          "bytes": 1731
+        },
+        {
+          "name": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/4552f8d7-6f37-4319-68b4-12654bef4e00/f=auto,fit=scale-do",
+          "type": "link",
+          "bytes": 1218
+        },
+        {
+          "name": "https://static.linear.app/fonts/InterVariable.woff2?v=4.1",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://static.linear.app/web/_next/static/css/Tpxbzi3N.css",
+          "type": "link",
+          "bytes": 0
+        },
+        {
+          "name": "https://static.linear.app/web/_next/static/css/ChhNx6g1.css",
+          "type": "link",
+          "bytes": 0
+        }
+      ],
+      "totalTransferredKB": 278,
+      "navItems": [
+        "Customers",
+        "Pricing",
+        "Now",
+        "Contact",
+        "Docs",
+        "Open app",
+        "Log in",
+        "Sign up"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 27,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

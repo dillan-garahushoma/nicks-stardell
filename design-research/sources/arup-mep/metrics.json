@@ -1,0 +1,574 @@
+{
+  "slug": "arup-mep",
+  "url": "https://www.arup.com/services/building-services-engineering",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.arup.com/services/building-services-engineering/",
+      "title": "Building services engineering - Arup",
+      "docHeight": 4436,
+      "overflowX": false,
+      "maxContainerWidth": 326,
+      "h1": {
+        "tag": "H1",
+        "text": "Building services engineering",
+        "fontFamily": "spectral",
+        "fontSize": "68px",
+        "fontWeight": "400",
+        "letterSpacing": "-4.76px",
+        "lineHeight": "74.8px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 559,
+        "height": 150
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Projects",
+        "fontFamily": "arial",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(117, 117, 117)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 793,
+        "height": 20
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nMarkets\nServices\nProjects\nInsights\nAbout\nCareers\nNews\nContact\nBa",
+        "fontFamily": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "18.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 4436
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Markets\nServices\nProjects\nInsights\nAbout\nCareers\nNews\nContact",
+        "fontFamily": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "18.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 104
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "18.4px",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "1px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 149,
+        "height": 21
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "Close",
+        "fontFamily": "arial",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "120px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 131,
+        "height": 44
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Markets",
+        "fontFamily": "arial",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "1px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 71,
+        "height": 29
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(230, 30, 40)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          114
+        ],
+        [
+          "rgb(255, 255, 255)",
+          24
+        ],
+        [
+          "rgb(0, 0, 238)",
+          11
+        ],
+        [
+          "rgb(117, 117, 117)",
+          9
+        ],
+        [
+          "rgb(230, 30, 40)",
+          2
+        ]
+      ],
+      "imgCount": 27,
+      "imgsSample": [
+        {
+          "src": "https://www.arup.com/contentassets/c0b35589243a44768e907deb565a261c/arup_80yrs_logo_red_rgb-1.svg?width=150&quality=80",
+          "w": 300,
+          "h": 130,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/building-services-engineering/cornell-tech-he",
+          "w": 620,
+          "h": 349,
+          "loading": "auto",
+          "alt": "Cornell Tech"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/building-services-engineering/kaiser-hospital",
+          "w": 620,
+          "h": 349,
+          "loading": "auto",
+          "alt": "Kaiser hospital"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/building-services-engineering/citigroup-citi-",
+          "w": 620,
+          "h": 586,
+          "loading": "auto",
+          "alt": "Citigroup Citi data centre"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/mechanical-engineering/citigroup-data-centre-",
+          "w": 600,
+          "h": 390,
+          "loading": "lazy",
+          "alt": "Citigroup data centre, Frankfurt"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/electrical-engineering/princeton-university-f",
+          "w": 600,
+          "h": 239,
+          "loading": "lazy",
+          "alt": "Princeton University Frick Chemistry Laboratory"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/public-health-engineering/water-treatment-pip",
+          "w": 600,
+          "h": 226,
+          "loading": "lazy",
+          "alt": "Water treatment pipes"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/projects/l/lse-firoz-lalji-global-hub-35-lincolns-inn-fields/35-lincoln-inn-teaser.jpg?fo",
+          "w": 1440,
+          "h": 810,
+          "loading": "lazy",
+          "alt": "A street with buildings along it."
+        }
+      ],
+      "fontsLoaded": [
+        "Spectral:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.arup.com/dist/generated-icons/Spectral-Regular.ttf",
+          "type": "css",
+          "bytes": 263444
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.arup.com/dist/main.js?v=1mO3-4v7L69JIMGrYHtYrtueE7CyAoNL2TQz3_R7JMs",
+          "type": "script",
+          "bytes": 304754
+        },
+        {
+          "name": "https://www.arup.com/dist/generated-icons/Spectral-Regular.ttf",
+          "type": "css",
+          "bytes": 263444
+        },
+        {
+          "name": "https://static.hotjar.com/releases/15.288.1/es2019/1300314-32e3f398.js",
+          "type": "script",
+          "bytes": 193554
+        },
+        {
+          "name": "https://www.arup.com/globalassets/images/projects/i/imperial-college-london-decarbonisation-plan/imperial-decarbonisatio",
+          "type": "img",
+          "bytes": 149526
+        },
+        {
+          "name": "https://www.arup.com/globalassets/images/projects/e/ebury-bridge-estate-westminster/ebury-community-wide-view.jpg?format",
+          "type": "img",
+          "bytes": 139256
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/186829297791528?v=2.9.442&r=stable&domain=www.arup.com&hme=c97a47f1e76c62dde",
+          "type": "script",
+          "bytes": 120607
+        },
+        {
+          "name": "https://www.arup.com/dist/main.css?v=kKBLdJD82m3SPoyPwRy5Gsz1cgq2wwRng-mifciBZSs",
+          "type": "link",
+          "bytes": 102633
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        }
+      ],
+      "totalTransferredKB": 1805,
+      "navItems": [
+        "Markets",
+        "Services",
+        "Projects",
+        "Insights",
+        "About",
+        "Careers",
+        "News",
+        "Contact",
+        "English",
+        "German (Deutsch)",
+        "French (Français)"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 4,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.arup.com/services/building-services-engineering/",
+      "title": "Building services engineering - Arup",
+      "docHeight": 4646,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Building services engineering",
+        "fontFamily": "spectral",
+        "fontSize": "38px",
+        "fontWeight": "400",
+        "letterSpacing": "-1.9px",
+        "lineHeight": "41.8px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 327,
+        "height": 84
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Projects",
+        "fontFamily": "arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "16px",
+        "color": "rgb(117, 117, 117)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 327,
+        "height": 16
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nMarkets\nServices\nProjects\nInsights\nBack to services\nBuilding ser",
+        "fontFamily": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "18.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 4646
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Markets\nServices\nProjects\nInsights",
+        "fontFamily": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "18.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 114
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "18.4px",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "1px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 104,
+        "height": 21
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "Close",
+        "fontFamily": "arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "16px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "120px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 89,
+        "height": 34
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Services",
+        "fontFamily": "arial",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "16px",
+        "color": "rgb(230, 30, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "1px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 61,
+        "height": 34
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(230, 30, 40)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          114
+        ],
+        [
+          "rgb(255, 255, 255)",
+          24
+        ],
+        [
+          "rgb(0, 0, 238)",
+          11
+        ],
+        [
+          "rgb(117, 117, 117)",
+          9
+        ],
+        [
+          "rgb(230, 30, 40)",
+          2
+        ]
+      ],
+      "imgCount": 27,
+      "imgsSample": [
+        {
+          "src": "https://www.arup.com/contentassets/c0b35589243a44768e907deb565a261c/arup_80yrs_logo_red_rgb-1.svg?width=150&quality=80",
+          "w": 300,
+          "h": 130,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/building-services-engineering/cornell-tech-he",
+          "w": 250,
+          "h": 140,
+          "loading": "auto",
+          "alt": "Cornell Tech"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/building-services-engineering/kaiser-hospital",
+          "w": 250,
+          "h": 140,
+          "loading": "auto",
+          "alt": "Kaiser hospital"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/building-services-engineering/citigroup-citi-",
+          "w": 250,
+          "h": 236,
+          "loading": "auto",
+          "alt": "Citigroup Citi data centre"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/mechanical-engineering/citigroup-data-centre-",
+          "w": 320,
+          "h": 208,
+          "loading": "lazy",
+          "alt": "Citigroup data centre, Frankfurt"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/electrical-engineering/princeton-university-f",
+          "w": 320,
+          "h": 127,
+          "loading": "lazy",
+          "alt": "Princeton University Frick Chemistry Laboratory"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/services/engineering-and-technical-services/public-health-engineering/water-treatment-pip",
+          "w": 320,
+          "h": 120,
+          "loading": "lazy",
+          "alt": "Water treatment pipes"
+        },
+        {
+          "src": "https://www.arup.com/globalassets/images/projects/l/lse-firoz-lalji-global-hub-35-lincolns-inn-fields/35-lincoln-inn-teaser.jpg?fo",
+          "w": 375,
+          "h": 210,
+          "loading": "lazy",
+          "alt": "A street with buildings along it."
+        }
+      ],
+      "fontsLoaded": [
+        "Spectral:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.arup.com/dist/generated-icons/Spectral-Regular.ttf",
+          "type": "css",
+          "bytes": 263444
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.arup.com/dist/main.js?v=1mO3-4v7L69JIMGrYHtYrtueE7CyAoNL2TQz3_R7JMs",
+          "type": "script",
+          "bytes": 304754
+        },
+        {
+          "name": "https://www.arup.com/dist/generated-icons/Spectral-Regular.ttf",
+          "type": "css",
+          "bytes": 263444
+        },
+        {
+          "name": "https://static.hotjar.com/releases/15.288.1/es2019/1300314-32e3f398.js",
+          "type": "script",
+          "bytes": 193554
+        },
+        {
+          "name": "https://www.arup.com/globalassets/images/projects/i/imperial-college-london-decarbonisation-plan/imperial-decarbonisatio",
+          "type": "img",
+          "bytes": 149526
+        },
+        {
+          "name": "https://www.arup.com/globalassets/images/projects/e/ebury-bridge-estate-westminster/ebury-community-wide-view.jpg?format",
+          "type": "img",
+          "bytes": 139256
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/186829297791528?v=2.9.442&r=stable&domain=www.arup.com&hme=c97a47f1e76c62dde",
+          "type": "script",
+          "bytes": 120607
+        },
+        {
+          "name": "https://www.arup.com/dist/main.css?v=kKBLdJD82m3SPoyPwRy5Gsz1cgq2wwRng-mifciBZSs",
+          "type": "link",
+          "bytes": 102633
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        }
+      ],
+      "totalTransferredKB": 1806,
+      "navItems": [
+        "Markets",
+        "Services",
+        "Projects",
+        "Insights",
+        "About",
+        "Careers",
+        "News",
+        "Contact",
+        "English",
+        "German (Deutsch)",
+        "French (Français)"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 4,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

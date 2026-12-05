@@ -1,0 +1,676 @@
+{
+  "slug": "durban-solar",
+  "url": "https://durbansolar.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://durbansolar.co.za/",
+      "title": "Tesla Powerwall & Sigenergy Installer Durban | DurbanSolar",
+      "docHeight": 10800,
+      "overflowX": false,
+      "maxContainerWidth": 1320,
+      "h1": {
+        "tag": "H1",
+        "text": "Solar and battery power that stays on. Built for Durban.",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "92.16px",
+        "fontWeight": "800",
+        "letterSpacing": "-3.2256px",
+        "lineHeight": "97.6896px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1208,
+        "height": 210
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "What could solar save you? Slide your bill.",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "800",
+        "letterSpacing": "-2.24px",
+        "lineHeight": "67.84px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1208,
+        "height": 73
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to main content\nNEWS\nDurbanSolar is now a Sigenergy Gold Installer.\nRead th",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.6px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgb(13, 13, 13)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 10800
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Home\nTesla Powerwall\nSigenergy\nSavings\nInstalls\nFAQ\nCALL US\nBOOK A SITE SURVEY",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.6px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 84
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.6px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 125,
+        "height": 44
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Home",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(255, 255, 255, 0.075)",
+        "borderRadius": "999px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 65,
+        "height": 44
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Read the post\n →",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 103,
+        "height": 44
+      },
+      "topBackgrounds": [
+        [
+          "rgb(20, 20, 20)",
+          10
+        ],
+        [
+          "rgba(255, 255, 255, 0.043)",
+          9
+        ],
+        [
+          "rgb(255, 69, 0)",
+          4
+        ],
+        [
+          "rgba(255, 255, 255, 0.02)",
+          3
+        ],
+        [
+          "rgba(255, 255, 255, 0.075)",
+          2
+        ],
+        [
+          "rgb(245, 245, 244)",
+          2
+        ],
+        [
+          "rgba(255, 255, 255, 0.035)",
+          2
+        ],
+        [
+          "rgb(13, 13, 13)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(245, 245, 244)",
+          120
+        ],
+        [
+          "rgb(168, 168, 166)",
+          19
+        ],
+        [
+          "rgb(214, 214, 212)",
+          10
+        ],
+        [
+          "rgb(13, 13, 13)",
+          6
+        ],
+        [
+          "rgb(140, 140, 138)",
+          3
+        ],
+        [
+          "rgb(255, 69, 0)",
+          2
+        ]
+      ],
+      "imgCount": 34,
+      "imgsSample": [
+        {
+          "src": "https://durbansolar.co.za/assets/img/logo.png",
+          "w": 720,
+          "h": 196,
+          "loading": "auto",
+          "alt": "DurbanSolar"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/cert.svg",
+          "w": 281,
+          "h": 55,
+          "loading": "auto",
+          "alt": "Tesla Energy Certified Installer"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/sigen_gold_w.png",
+          "w": 355,
+          "h": 129,
+          "loading": "auto",
+          "alt": "Sigenergy Gold Installer"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/pw2.svg",
+          "w": 242,
+          "h": 55,
+          "loading": "auto",
+          "alt": "Tesla Powerwall"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/ecsa_w.png",
+          "w": 696,
+          "h": 700,
+          "loading": "auto",
+          "alt": "Engineering Council of South Africa (ECSA)"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/sapvia_w.png",
+          "w": 405,
+          "h": 205,
+          "loading": "auto",
+          "alt": "SAPVIA PV GreenCard"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/cert.svg",
+          "w": 281,
+          "h": 55,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/sigen_gold_w.png",
+          "w": 355,
+          "h": 129,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Archivo:100 900",
+        "Geist Mono:400",
+        "Geist Mono:500",
+        "Geist Mono:600"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/archivo-latin-wght-normal.woff2",
+          "type": "link",
+          "bytes": 35228
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/geist-mono-latin-500-normal.woff2",
+          "type": "css",
+          "bytes": 10416
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/geist-mono-latin-600-normal.woff2",
+          "type": "css",
+          "bytes": 10444
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/archivo-latin-wght-italic.woff2",
+          "type": "css",
+          "bytes": 39456
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/geist-mono-latin-400-normal.woff2",
+          "type": "css",
+          "bytes": 10164
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://durbansolar.co.za/assets/img/i9.webp",
+          "type": "img",
+          "bytes": 74400
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/ecsa_w.png",
+          "type": "img",
+          "bytes": 72564
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/i0.webp",
+          "type": "img",
+          "bytes": 72532
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/t04N.webp",
+          "type": "css",
+          "bytes": 68554
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/logo.png",
+          "type": "img",
+          "bytes": 56418
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/i8.webp",
+          "type": "img",
+          "bytes": 52388
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/i1.webp",
+          "type": "img",
+          "bytes": 49772
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/t01N.webp",
+          "type": "img",
+          "bytes": 48338
+        }
+      ],
+      "totalTransferredKB": 867,
+      "navItems": [
+        "Home",
+        "Tesla Powerwall",
+        "Sigenergy",
+        "Savings",
+        "Installs",
+        "FAQ",
+        "CALL US",
+        "Tesla Powerwall 3",
+        "Sigenergy SigenStor",
+        "Sigenergy SigenStack",
+        "Solar PV"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 7,
+        "hasSkipLink": true
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://durbansolar.co.za/",
+      "title": "Tesla Powerwall & Sigenergy Installer Durban | DurbanSolar",
+      "docHeight": 13765,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Solar and battery power that stays on. Built for Durban.",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "44px",
+        "fontWeight": "800",
+        "letterSpacing": "-1.54px",
+        "lineHeight": "46.64px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 343,
+        "height": 201
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "What could solar save you? Slide your bill.",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "34px",
+        "fontWeight": "800",
+        "letterSpacing": "-1.19px",
+        "lineHeight": "36.04px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 343,
+        "height": 116
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to main content\nNEWS\nDurbanSolar is now a Sigenergy Gold Installer.\nRead th",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.6px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgb(13, 13, 13)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 13765
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.6px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 84
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.6px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 103,
+        "height": 44
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "BOOK A SITE SURVEY\n→",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "letterSpacing": "0.9px",
+        "lineHeight": "15px",
+        "color": "rgb(13, 13, 13)",
+        "backgroundColor": "rgb(255, 69, 0)",
+        "borderRadius": "999px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 271,
+        "height": 56
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Read the post\n →",
+        "fontFamily": "Archivo, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(245, 245, 244)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 103,
+        "height": 44
+      },
+      "topBackgrounds": [
+        [
+          "rgb(20, 20, 20)",
+          10
+        ],
+        [
+          "rgba(255, 255, 255, 0.043)",
+          9
+        ],
+        [
+          "rgb(255, 69, 0)",
+          4
+        ],
+        [
+          "rgba(255, 255, 255, 0.02)",
+          3
+        ],
+        [
+          "rgba(255, 255, 255, 0.075)",
+          2
+        ],
+        [
+          "rgb(245, 245, 244)",
+          2
+        ],
+        [
+          "rgba(255, 255, 255, 0.035)",
+          2
+        ],
+        [
+          "rgb(13, 13, 13)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(245, 245, 244)",
+          120
+        ],
+        [
+          "rgb(168, 168, 166)",
+          19
+        ],
+        [
+          "rgb(214, 214, 212)",
+          10
+        ],
+        [
+          "rgb(13, 13, 13)",
+          6
+        ],
+        [
+          "rgb(140, 140, 138)",
+          3
+        ],
+        [
+          "rgb(255, 69, 0)",
+          2
+        ]
+      ],
+      "imgCount": 34,
+      "imgsSample": [
+        {
+          "src": "https://durbansolar.co.za/assets/img/logo.png",
+          "w": 720,
+          "h": 196,
+          "loading": "auto",
+          "alt": "DurbanSolar"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/cert.svg",
+          "w": 281,
+          "h": 55,
+          "loading": "auto",
+          "alt": "Tesla Energy Certified Installer"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/sigen_gold_w.png",
+          "w": 355,
+          "h": 129,
+          "loading": "auto",
+          "alt": "Sigenergy Gold Installer"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/pw2.svg",
+          "w": 242,
+          "h": 55,
+          "loading": "auto",
+          "alt": "Tesla Powerwall"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/ecsa_w.png",
+          "w": 696,
+          "h": 700,
+          "loading": "auto",
+          "alt": "Engineering Council of South Africa (ECSA)"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/sapvia_w.png",
+          "w": 405,
+          "h": 205,
+          "loading": "auto",
+          "alt": "SAPVIA PV GreenCard"
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/cert.svg",
+          "w": 281,
+          "h": 55,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://durbansolar.co.za/assets/img/sigen_gold_w.png",
+          "w": 355,
+          "h": 129,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Archivo:100 900",
+        "Geist Mono:400",
+        "Geist Mono:500",
+        "Geist Mono:600"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/archivo-latin-wght-normal.woff2",
+          "type": "link",
+          "bytes": 35228
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/geist-mono-latin-500-normal.woff2",
+          "type": "css",
+          "bytes": 10416
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/geist-mono-latin-600-normal.woff2",
+          "type": "css",
+          "bytes": 10444
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/archivo-latin-wght-italic.woff2",
+          "type": "css",
+          "bytes": 39456
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/fonts/geist-mono-latin-400-normal.woff2",
+          "type": "css",
+          "bytes": 10164
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://durbansolar.co.za/assets/img/i9.webp",
+          "type": "img",
+          "bytes": 74400
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/ecsa_w.png",
+          "type": "img",
+          "bytes": 72564
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/i0.webp",
+          "type": "img",
+          "bytes": 72532
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/t04N.webp",
+          "type": "css",
+          "bytes": 68554
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/logo.png",
+          "type": "img",
+          "bytes": 56418
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/i8.webp",
+          "type": "img",
+          "bytes": 52388
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/i1.webp",
+          "type": "img",
+          "bytes": 49772
+        },
+        {
+          "name": "https://durbansolar.co.za/assets/img/t01N.webp",
+          "type": "img",
+          "bytes": 48338
+        }
+      ],
+      "totalTransferredKB": 867,
+      "navItems": [
+        "Home",
+        "Tesla Powerwall",
+        "Sigenergy",
+        "Savings",
+        "Installs",
+        "FAQ",
+        "Call us",
+        "Tesla Powerwall 3",
+        "Sigenergy SigenStor",
+        "Sigenergy SigenStack",
+        "Solar PV"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 7,
+        "hasSkipLink": true
+      }
+    }
+  }
+}

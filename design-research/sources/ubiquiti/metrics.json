@@ -1,0 +1,656 @@
+{
+  "slug": "ubiquiti",
+  "url": "https://ui.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://ui.com/",
+      "title": "UniFi - Rethinking IT - Ubiquiti",
+      "docHeight": 3734,
+      "overflowX": false,
+      "maxContainerWidth": 1425,
+      "h1": {
+        "tag": "H1",
+        "text": "Building the Future of IT. License Free",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "42px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(33, 35, 39)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 704,
+        "height": 51
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Brand Principles",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "42px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(33, 35, 39)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 303,
+        "height": 51
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Start Here\nCloud Gateways\nSwitching\nWiFi\nPhysical Security\nDoor Access\nIntegrati",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1425,
+        "height": 3734
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Start Here\nCloud Gateways\nSwitching\nWiFi\nPhysical Security\nDoor Access\nIntegrati",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1425,
+        "height": 48
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 62,
+        "height": 26
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "Start Here",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 102,
+        "height": 48
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Cloud Gateways",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 117,
+        "height": 48
+      },
+      "topBackgrounds": [
+        [
+          "rgb(33, 35, 39)",
+          8
+        ],
+        [
+          "rgb(33, 36, 39)",
+          8
+        ],
+        [
+          "rgb(240, 240, 240)",
+          4
+        ],
+        [
+          "rgb(0, 0, 0)",
+          2
+        ],
+        [
+          "rgb(130, 136, 147)",
+          2
+        ],
+        [
+          "rgb(255, 255, 255)",
+          2
+        ],
+        [
+          "rgb(144, 144, 144)",
+          2
+        ],
+        [
+          "rgba(0, 0, 0, 0.15)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          140
+        ],
+        [
+          "rgb(33, 35, 39)",
+          19
+        ],
+        [
+          "rgb(59, 63, 69)",
+          8
+        ],
+        [
+          "rgb(33, 36, 39)",
+          8
+        ],
+        [
+          "rgb(130, 136, 147)",
+          2
+        ],
+        [
+          "rgb(144, 144, 144)",
+          2
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ]
+      ],
+      "imgCount": 63,
+      "imgsSample": [
+        {
+          "src": "https://images.svc.ui.com/?u=https%3A%2F%2Fui.com%2F_next%2Fstatic%2Fmedia%2Ftablet-bezel.0fpsxnjugx31s.png%3Fdpl%3D7a3f0ac4aff10d",
+          "w": 1200,
+          "h": 704,
+          "loading": "auto",
+          "alt": "tablet bezel"
+        },
+        {
+          "src": "https://images.svc.ui.com/?u=https%3A%2F%2Fui.com%2F_next%2Fstatic%2Fmedia%2Fiphone-bezel.1p026z_e5an5w.png%3Fdpl%3D7a3f0ac4aff10d",
+          "w": 256,
+          "h": 527,
+          "loading": "lazy",
+          "alt": "iphone"
+        },
+        {
+          "src": "https://images.svc.ui.com/?u=https%3A%2F%2Fui.com%2F_next%2Fstatic%2Fmedia%2Findustry-leading.07_tfuog_6mnx.webp%3Fdpl%3D7a3f0ac4a",
+          "w": 980,
+          "h": 780,
+          "loading": "eager",
+          "alt": "Industry Leading Hardware"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "Intuitive Setup and Management"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "Scales Wide, Scales Tall"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "Software Updates that Keep Giving"
+        },
+        {
+          "src": "https://ui.com/_next/static/media/maersk-logo.411q_68otxh3c.svg?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "MAERSK"
+        },
+        {
+          "src": "https://ui.com/_next/static/media/Banff-logo.14zsoiaax0r5s.svg?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Banff Sunshine"
+        }
+      ],
+      "fontsLoaded": [
+        "UI Sans:normal",
+        "UI Sans:bold"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-regular.woff2",
+          "type": "link",
+          "bytes": 30932
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-bold.woff2",
+          "type": "link",
+          "bytes": 27724
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-light.woff2",
+          "type": "link",
+          "bytes": 28328
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://ui.com/_next/static/media/rack.3yky3i7c73_cs.mp4",
+          "type": "video",
+          "bytes": 549115
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/3gomt5m37pu_v.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 72063
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/3_p-06u6zfz3c.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 45202
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/1k8yrv6ys8cro.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 44581
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/3_w-1emub4gzj.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 31073
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-regular.woff2",
+          "type": "link",
+          "bytes": 30932
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-light.woff2",
+          "type": "link",
+          "bytes": 28328
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/06o36-cp_hy_-.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 28069
+        }
+      ],
+      "totalTransferredKB": 1010,
+      "navItems": [
+        "Cloud Gateways",
+        "Switching",
+        "WiFi",
+        "Physical Security",
+        "Door Access",
+        "Integrations",
+        "What's New",
+        "Support",
+        "Store"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 6,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://ui.com/",
+      "title": "UniFi - Rethinking IT - Ubiquiti",
+      "docHeight": 2621,
+      "overflowX": false,
+      "maxContainerWidth": 360,
+      "h1": {
+        "tag": "H1",
+        "text": "Building the Future of IT. License Free",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "40px",
+        "color": "rgb(33, 35, 39)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 328,
+        "height": 80
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Brand Principles",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "40px",
+        "color": "rgb(33, 35, 39)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 276,
+        "height": 40
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Store\nHow It Works?\nCloud Gateways\nSwitching\nWiFi\nPhysical Security\nDoor Access\n",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 360,
+        "height": 2621
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Store\nHow It Works?\nCloud Gateways\nSwitching\nWiFi\nPhysical Security\nDoor Access\n",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 360,
+        "height": 48
+      },
+      "navLink": {
+        "tag": "BUTTON",
+        "text": "",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 32,
+        "height": 32
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "How It Works?",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 296,
+        "height": 43
+      },
+      "secondaryBtn": {
+        "tag": "BUTTON",
+        "text": "Cloud Gateways",
+        "fontFamily": "\"UI Sans\", Lato, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 296,
+        "height": 43
+      },
+      "topBackgrounds": [
+        [
+          "rgb(33, 35, 39)",
+          8
+        ],
+        [
+          "rgb(33, 36, 39)",
+          8
+        ],
+        [
+          "rgba(0, 0, 0, 0.2)",
+          4
+        ],
+        [
+          "rgb(0, 0, 0)",
+          2
+        ],
+        [
+          "rgb(130, 136, 147)",
+          2
+        ],
+        [
+          "rgb(255, 255, 255)",
+          2
+        ],
+        [
+          "rgb(144, 144, 144)",
+          2
+        ],
+        [
+          "rgba(0, 0, 0, 0.15)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          140
+        ],
+        [
+          "rgb(33, 35, 39)",
+          19
+        ],
+        [
+          "rgb(59, 63, 69)",
+          8
+        ],
+        [
+          "rgb(33, 36, 39)",
+          8
+        ],
+        [
+          "rgb(130, 136, 147)",
+          2
+        ],
+        [
+          "rgb(144, 144, 144)",
+          2
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ]
+      ],
+      "imgCount": 63,
+      "imgsSample": [
+        {
+          "src": "https://images.svc.ui.com/?u=https%3A%2F%2Fui.com%2F_next%2Fstatic%2Fmedia%2Ftablet-bezel.0fpsxnjugx31s.png%3Fdpl%3D7a3f0ac4aff10d",
+          "w": 1200,
+          "h": 704,
+          "loading": "auto",
+          "alt": "tablet bezel"
+        },
+        {
+          "src": "https://images.svc.ui.com/?u=https%3A%2F%2Fui.com%2F_next%2Fstatic%2Fmedia%2Fiphone-bezel.1p026z_e5an5w.png%3Fdpl%3D7a3f0ac4aff10d",
+          "w": 256,
+          "h": 527,
+          "loading": "lazy",
+          "alt": "iphone"
+        },
+        {
+          "src": "https://images.svc.ui.com/?u=https%3A%2F%2Fui.com%2F_next%2Fstatic%2Fmedia%2Findustry-leading.07_tfuog_6mnx.webp%3Fdpl%3D7a3f0ac4a",
+          "w": 980,
+          "h": 780,
+          "loading": "eager",
+          "alt": "Industry Leading Hardware"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "Intuitive Setup and Management"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "Scales Wide, Scales Tall"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "Software Updates that Keep Giving"
+        },
+        {
+          "src": "https://ui.com/_next/static/media/maersk-logo.411q_68otxh3c.svg?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "w": 135,
+          "h": 30,
+          "loading": "lazy",
+          "alt": "MAERSK"
+        },
+        {
+          "src": "https://ui.com/_next/static/media/Banff-logo.14zsoiaax0r5s.svg?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "w": 99,
+          "h": 30,
+          "loading": "lazy",
+          "alt": "Banff Sunshine"
+        }
+      ],
+      "fontsLoaded": [
+        "UI Sans:normal",
+        "UI Sans:bold"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-regular.woff2",
+          "type": "link",
+          "bytes": 30932
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-bold.woff2",
+          "type": "link",
+          "bytes": 27724
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-light.woff2",
+          "type": "link",
+          "bytes": 28328
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://ui.com/_next/static/media/rack.3yky3i7c73_cs.mp4",
+          "type": "video",
+          "bytes": 549115
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/3gomt5m37pu_v.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 72063
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/3_p-06u6zfz3c.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 45202
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/1k8yrv6ys8cro.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 44581
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/3_w-1emub4gzj.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 31073
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-regular.woff2",
+          "type": "link",
+          "bytes": 30932
+        },
+        {
+          "name": "https://ui.com/uicom/fonts/ui-sans-v10-light.woff2",
+          "type": "link",
+          "bytes": 28328
+        },
+        {
+          "name": "https://ui.com/_next/static/chunks/06o36-cp_hy_-.js?dpl=7a3f0ac4aff10d9b7ae2fc06643f767b59fdb18c",
+          "type": "script",
+          "bytes": 28069
+        }
+      ],
+      "totalTransferredKB": 1256,
+      "navItems": [
+        "Cloud Gateways",
+        "Switching",
+        "WiFi",
+        "Physical Security",
+        "Door Access",
+        "Integrations",
+        "What's New",
+        "Support",
+        "Store"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 6,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

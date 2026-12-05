@@ -1,0 +1,1397 @@
+{
+  "generatedAt": "2026-12-05",
+  "palettes": [
+    {
+      "id": "palette-01",
+      "name": "Precision Navy & Warm Limestone",
+      "slug": "precision-navy-limestone",
+      "direction": "Deep navy architectural authority grounded on warm limestone instead of sterile clinical white.",
+      "tokens": {
+        "lightFoundation": "#F6F5F1",
+        "darkFoundation": "#0B1B2B",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#EAE7DF",
+        "mainTextOnLight": "#0F1C2A",
+        "mutedTextOnLight": "#4A5563",
+        "mainTextOnDark": "#F6F5F1",
+        "mutedTextOnDark": "#A8B8C8",
+        "actionAccent": "#0F4C81",
+        "interactiveHover": "#0A365C",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#EAE7DF",
+        "secondaryButtonText": "#0F1C2A",
+        "secondaryButtonHover": "#DDD8CD",
+        "textLinkOnLight": "#0B4678",
+        "textLinkOnDark": "#7DD3FC",
+        "focusIndicatorLight": "#002EE6",
+        "focusIndicatorDark": "#60A5FA",
+        "borderSubtle": "#D6D2C7",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#14532D",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#78350F",
+            "border": "#FCD34D"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#7F1D1D",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#E0F2FE",
+            "text": "#0C4A6E",
+            "border": "#7DD3FC"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#FAF9F6",
+        "100": "#F6F5F1",
+        "200": "#EAE7DF",
+        "300": "#D6D2C7",
+        "400": "#9AA3AE",
+        "500": "#677382",
+        "600": "#4A5563",
+        "700": "#2E3A48",
+        "800": "#182636",
+        "900": "#0B1B2B",
+        "950": "#06101A"
+      },
+      "surfaceDistribution": "70% Warm Limestone (#F6F5F1) & Crisp Card (#FFFFFF) / 22% Deep Navy (#0B1B2B) dark sections & footer / 8% Accent & Warm Stone (#EAE7DF)",
+      "intendedUsage": "Editorial and architectural layouts for Stardell where residential warmth meets commercial engineering precision.",
+      "rationale": "Replaces cold #FFFFFF/slate-50 defaults with warm limestone (#F6F5F1), making dark navy headings and photography feel tactile and bespoke.",
+      "potentialWeaknesses": "Warm limestone can look slightly yellowed if paired with cool-tinted stock photography that has harsh cyan casts.",
+      "logoCoexistence": {
+        "onLightFoundation": "Strong. Cobalt #002EE6 Star-A and #02083D stroke sit cleanly on #F6F5F1 and #FFFFFF with crisp edges.",
+        "onDarkFoundation": "Fails without a badge/outline adjustment: #02083D stroke disappears into #0B1B2B and #002EE6 cobalt loses edge contrast against dark navy (contrast ~2.1:1). Requires either a crisp #FFFFFF/#F6F5F1 container pill or white outer stroke variant."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#0F1C2A",
+          "background": "#F6F5F1",
+          "ratio": 15.78,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#0F1C2A",
+          "background": "#FFFFFF",
+          "ratio": 17.22,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#0F1C2A",
+          "background": "#EAE7DF",
+          "ratio": 13.93,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#F6F5F1",
+          "background": "#0B1B2B",
+          "ratio": 15.96,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#4A5563",
+          "background": "#F6F5F1",
+          "ratio": 6.95,
+          "rating": "AA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#4A5563",
+          "background": "#FFFFFF",
+          "ratio": 7.58,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#4A5563",
+          "background": "#EAE7DF",
+          "ratio": 6.13,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#A8B8C8",
+          "background": "#0B1B2B",
+          "ratio": 8.59,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#0F4C81",
+          "ratio": 8.86,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#0A365C",
+          "ratio": 12.39,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#0F1C2A",
+          "background": "#EAE7DF",
+          "ratio": 13.93,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#0B4678",
+          "background": "#F6F5F1",
+          "ratio": 8.91,
+          "rating": "AAA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#7DD3FC",
+          "background": "#0B1B2B",
+          "ratio": 10.44,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F6F5F1",
+          "ratio": 7.6,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#60A5FA",
+          "background": "#0B1B2B",
+          "ratio": 6.85,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F6F5F1",
+          "ratio": 7.6,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#0B1B2B",
+          "ratio": 2.1,
+          "rating": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "palette-02",
+      "name": "Graphite & Electric Cobalt",
+      "slug": "graphite-electric-cobalt",
+      "direction": "Industrial precision engineering inspired by switchgear housings, anodized aluminium, and test instruments.",
+      "tokens": {
+        "lightFoundation": "#F3F5F8",
+        "darkFoundation": "#11141A",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#E4E8EF",
+        "mainTextOnLight": "#11141A",
+        "mutedTextOnLight": "#4B5565",
+        "mainTextOnDark": "#F3F5F8",
+        "mutedTextOnDark": "#9CA6B8",
+        "actionAccent": "#002EE6",
+        "interactiveHover": "#0022B3",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#E4E8EF",
+        "secondaryButtonText": "#11141A",
+        "secondaryButtonHover": "#D3D9E4",
+        "textLinkOnLight": "#002EE6",
+        "textLinkOnDark": "#93C5FD",
+        "focusIndicatorLight": "#002EE6",
+        "focusIndicatorDark": "#60A5FA",
+        "borderSubtle": "#CBD2DD",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#166534",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#92400E",
+            "border": "#FCD34D"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#991B1B",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#DBEAFE",
+            "text": "#1E3A8A",
+            "border": "#93C5FD"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#F9FAFC",
+        "100": "#F3F5F8",
+        "200": "#E4E8EF",
+        "300": "#CBD2DD",
+        "400": "#9CA6B8",
+        "500": "#687387",
+        "600": "#4B5565",
+        "700": "#2F3744",
+        "800": "#1C212B",
+        "900": "#11141A",
+        "950": "#090B0F"
+      },
+      "surfaceDistribution": "60% Cool Mineral (#F3F5F8 / #FFFFFF) / 30% Anodized Graphite (#11141A) / 10% Electric Cobalt (#002EE6) action moments",
+      "intendedUsage": "Modern industrial hardware aesthetic suitable for technical capability sections, DB-board showcases, and B2B commercial pages.",
+      "rationale": "Adopts the Star-A emblem cobalt (#002EE6) directly as the high-voltage action accent while stripping away generic navy-on-blue monotony via neutral graphite.",
+      "potentialWeaknesses": "#002EE6 is highly saturated; overusing it on large backgrounds causes visual fatigue. Must stay restricted to CTAs, active tabs, and micro-indicators.",
+      "logoCoexistence": {
+        "onLightFoundation": "Native match. #002EE6 Star-A matches the primary action accent identically; #02083D outline aligns cleanly with #11141A text.",
+        "onDarkFoundation": "Mixed. On #11141A graphite, #002EE6 has low contrast (2.3:1) and #02083D stroke vanishes. Needs a light badge surface (#F3F5F8) or inverted white ring."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#11141A",
+          "background": "#F3F5F8",
+          "ratio": 16.88,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#11141A",
+          "background": "#FFFFFF",
+          "ratio": 18.44,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#11141A",
+          "background": "#E4E8EF",
+          "ratio": 15,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#F3F5F8",
+          "background": "#11141A",
+          "ratio": 16.88,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#4B5565",
+          "background": "#F3F5F8",
+          "ratio": 6.9,
+          "rating": "AA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#4B5565",
+          "background": "#FFFFFF",
+          "ratio": 7.54,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#4B5565",
+          "background": "#E4E8EF",
+          "ratio": 6.13,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#9CA6B8",
+          "background": "#11141A",
+          "ratio": 7.52,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#002EE6",
+          "ratio": 8.29,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#0022B3",
+          "ratio": 11.17,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#11141A",
+          "background": "#E4E8EF",
+          "ratio": 15,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F3F5F8",
+          "ratio": 7.59,
+          "rating": "AAA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#93C5FD",
+          "background": "#11141A",
+          "ratio": 10.23,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F3F5F8",
+          "ratio": 7.59,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#60A5FA",
+          "background": "#11141A",
+          "ratio": 7.25,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F3F5F8",
+          "ratio": 7.59,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#11141A",
+          "ratio": 2.22,
+          "rating": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "palette-03",
+      "name": "Deep Slate, Muted Teal & Warm Alabaster",
+      "slug": "slate-teal-alabaster",
+      "direction": "Coastal KwaZulu-Natal architectural clarity pairing deep mineral teal with warm alabaster and copper warmth.",
+      "tokens": {
+        "lightFoundation": "#F8F7F4",
+        "darkFoundation": "#0D2126",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#E9ECEA",
+        "mainTextOnLight": "#102124",
+        "mutedTextOnLight": "#495A5E",
+        "mainTextOnDark": "#F8F7F4",
+        "mutedTextOnDark": "#A6BCBF",
+        "actionAccent": "#0B5E5E",
+        "interactiveHover": "#084747",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#E9ECEA",
+        "secondaryButtonText": "#102124",
+        "secondaryButtonHover": "#D8DFDC",
+        "textLinkOnLight": "#0B5E5E",
+        "textLinkOnDark": "#5EEAD4",
+        "focusIndicatorLight": "#0B5E5E",
+        "focusIndicatorDark": "#5EEAD4",
+        "borderSubtle": "#CFD6D3",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#14532D",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#7C2D12",
+            "border": "#FDBA74"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#7F1D1D",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#E0F2FE",
+            "text": "#0C4A6E",
+            "border": "#7DD3FC"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#FCFCFA",
+        "100": "#F8F7F4",
+        "200": "#E9ECEA",
+        "300": "#CFD6D3",
+        "400": "#99A8A5",
+        "500": "#647674",
+        "600": "#495A5E",
+        "700": "#2E4044",
+        "800": "#1A2E33",
+        "900": "#0D2126",
+        "950": "#071418"
+      },
+      "surfaceDistribution": "72% Warm Alabaster & White / 20% Deep Slate-Teal (#0D2126) / 8% Muted Teal (#0B5E5E)",
+      "intendedUsage": "Residential + solar + compliance journeys needing calm trustworthiness without looking like every other blue electrician site.",
+      "rationale": "Breaks free from standard electrical-blue clichés while remaining authoritative, calm, and unmistakably technical.",
+      "potentialWeaknesses": "Noticeable hue distance between teal (#0B5E5E) and the Star-A emblem cobalt (#002EE6).",
+      "logoCoexistence": {
+        "onLightFoundation": "Moderate tension: Star-A cobalt (#002EE6) clashes slightly with teal (#0B5E5E) unless the emblem sits inside a neutral #FFFFFF or #102124 frame.",
+        "onDarkFoundation": "Poor without framing: #002EE6 on #0D2126 creates chromatic vibration and low stroke legibility. Requires a #FFFFFF badge container."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#102124",
+          "background": "#F8F7F4",
+          "ratio": 15.49,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#102124",
+          "background": "#FFFFFF",
+          "ratio": 16.6,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#102124",
+          "background": "#E9ECEA",
+          "ratio": 13.95,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#F8F7F4",
+          "background": "#0D2126",
+          "ratio": 15.52,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#495A5E",
+          "background": "#F8F7F4",
+          "ratio": 6.74,
+          "rating": "AA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#495A5E",
+          "background": "#FFFFFF",
+          "ratio": 7.22,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#495A5E",
+          "background": "#E9ECEA",
+          "ratio": 6.07,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#A6BCBF",
+          "background": "#0D2126",
+          "ratio": 8.37,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#0B5E5E",
+          "ratio": 7.56,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#084747",
+          "ratio": 10.49,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#102124",
+          "background": "#E9ECEA",
+          "ratio": 13.95,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#0B5E5E",
+          "background": "#F8F7F4",
+          "ratio": 7.06,
+          "rating": "AAA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#5EEAD4",
+          "background": "#0D2126",
+          "ratio": 11.24,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#0B5E5E",
+          "background": "#F8F7F4",
+          "ratio": 7.06,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#5EEAD4",
+          "background": "#0D2126",
+          "ratio": 11.24,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F8F7F4",
+          "ratio": 7.74,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#0D2126",
+          "ratio": 2.01,
+          "rating": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "palette-04",
+      "name": "Midnight Indigo & Restrained Amber",
+      "slug": "midnight-amber",
+      "direction": "High-trust engineering midnight paired with copper-amber energy accents for power & solar clarity.",
+      "tokens": {
+        "lightFoundation": "#F5F4F0",
+        "darkFoundation": "#091526",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#E7E4DC",
+        "mainTextOnLight": "#0F172A",
+        "mutedTextOnLight": "#475569",
+        "mainTextOnDark": "#F5F4F0",
+        "mutedTextOnDark": "#A3B3C6",
+        "actionAccent": "#9A4409",
+        "interactiveHover": "#783406",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#E7E4DC",
+        "secondaryButtonText": "#0F172A",
+        "secondaryButtonHover": "#D7D2C6",
+        "textLinkOnLight": "#0E3A6E",
+        "textLinkOnDark": "#FBBF24",
+        "focusIndicatorLight": "#9A4409",
+        "focusIndicatorDark": "#FBBF24",
+        "borderSubtle": "#CFCAC0",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#14532D",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#78350F",
+            "border": "#F59E0B"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#7F1D1D",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#E0F2FE",
+            "text": "#0C4A6E",
+            "border": "#7DD3FC"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#FAF9F6",
+        "100": "#F5F4F0",
+        "200": "#E7E4DC",
+        "300": "#CFCAC0",
+        "400": "#9B968B",
+        "500": "#69665E",
+        "600": "#475569",
+        "700": "#293548",
+        "800": "#162235",
+        "900": "#091526",
+        "950": "#050C17"
+      },
+      "surfaceDistribution": "62% Warm Putty & White / 30% Midnight Indigo (#091526) / 8% Restrained Copper-Amber (#9A4409 on light, #FBBF24 highlights on dark)",
+      "intendedUsage": "Backup power, solar, and emergency fault-finding focal CTAs where warmth signals energy and responsiveness.",
+      "rationale": "Standard bright amber (#F59E0B) fails WCAG AA with white text; darkening the primary button fill to deep burnt amber (#9A4409) passes AA/AAA while reserving luminous amber (#FBBF24) strictly for dark-mode highlights.",
+      "potentialWeaknesses": "Must avoid drifting into generic construction-orange/yellow safety-vest aesthetics.",
+      "logoCoexistence": {
+        "onLightFoundation": "Good. Cobalt Star-A acts as a cool complementary counterpoint to warm burnt amber (#9A4409).",
+        "onDarkFoundation": "Requires white badge frame on #091526; #02083D outline merges into midnight background."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#0F172A",
+          "background": "#F5F4F0",
+          "ratio": 16.22,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#0F172A",
+          "background": "#FFFFFF",
+          "ratio": 17.85,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#0F172A",
+          "background": "#E7E4DC",
+          "ratio": 14.05,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#F5F4F0",
+          "background": "#091526",
+          "ratio": 16.64,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#475569",
+          "background": "#F5F4F0",
+          "ratio": 6.89,
+          "rating": "AA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#475569",
+          "background": "#FFFFFF",
+          "ratio": 7.58,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#475569",
+          "background": "#E7E4DC",
+          "ratio": 5.96,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#A3B3C6",
+          "background": "#091526",
+          "ratio": 8.56,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#9A4409",
+          "ratio": 6.55,
+          "rating": "AA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#783406",
+          "ratio": 9.16,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#0F172A",
+          "background": "#E7E4DC",
+          "ratio": 14.05,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#0E3A6E",
+          "background": "#F5F4F0",
+          "ratio": 10.32,
+          "rating": "AAA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#FBBF24",
+          "background": "#091526",
+          "ratio": 10.97,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#9A4409",
+          "background": "#F5F4F0",
+          "ratio": 5.95,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#FBBF24",
+          "background": "#091526",
+          "ratio": 10.97,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F5F4F0",
+          "ratio": 7.53,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#091526",
+          "ratio": 2.21,
+          "rating": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "palette-05",
+      "name": "Charcoal & Mineral Concrete",
+      "slug": "charcoal-mineral",
+      "direction": "Architectural brutalism & clean-energy earth-continuity green over raw concrete neutrals.",
+      "tokens": {
+        "lightFoundation": "#F4F3EF",
+        "darkFoundation": "#141413",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#E5E3DC",
+        "mainTextOnLight": "#141413",
+        "mutedTextOnLight": "#52524E",
+        "mainTextOnDark": "#F4F3EF",
+        "mutedTextOnDark": "#AEADA6",
+        "actionAccent": "#14532D",
+        "interactiveHover": "#0E3B20",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#E5E3DC",
+        "secondaryButtonText": "#141413",
+        "secondaryButtonHover": "#D4D1C8",
+        "textLinkOnLight": "#14532D",
+        "textLinkOnDark": "#86EFAC",
+        "focusIndicatorLight": "#14532D",
+        "focusIndicatorDark": "#86EFAC",
+        "borderSubtle": "#CCC9BF",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#14532D",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#78350F",
+            "border": "#FCD34D"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#7F1D1D",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#E0F2FE",
+            "text": "#0C4A6E",
+            "border": "#7DD3FC"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#FAFAF8",
+        "100": "#F4F3EF",
+        "200": "#E5E3DC",
+        "300": "#CCC9BF",
+        "400": "#9A9890",
+        "500": "#6E6D67",
+        "600": "#52524E",
+        "700": "#363633",
+        "800": "#222220",
+        "900": "#141413",
+        "950": "#0A0A09"
+      },
+      "surfaceDistribution": "70% Mineral Concrete & White / 24% Deep Charcoal (#141413) / 6% Earth-Green (#14532D)",
+      "intendedUsage": "Architectural & solar-forward positioning emphasising sustainability, clean workmanship, and SANS safety.",
+      "rationale": "Completely avoids blue saturation, differentiating Stardell immediately in a sea of blue-and-yellow local electrician websites.",
+      "potentialWeaknesses": "Can feel overly eco/landscaping-oriented if imagery does not anchor it in heavy electrical switchgear and technical detail; creates visual friction with the cobalt Star-A.",
+      "logoCoexistence": {
+        "onLightFoundation": "Visual tension: #002EE6 Star-A feels disconnected from warm charcoal and forest green unless treated as a legacy crest inside a monochrome seal.",
+        "onDarkFoundation": "Poor without a white pill container; cobalt and charcoal lack contrast."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#141413",
+          "background": "#F4F3EF",
+          "ratio": 16.6,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#141413",
+          "background": "#FFFFFF",
+          "ratio": 18.43,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#141413",
+          "background": "#E5E3DC",
+          "ratio": 14.35,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#F4F3EF",
+          "background": "#141413",
+          "ratio": 16.6,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#52524E",
+          "background": "#F4F3EF",
+          "ratio": 7.07,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#52524E",
+          "background": "#FFFFFF",
+          "ratio": 7.85,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#52524E",
+          "background": "#E5E3DC",
+          "ratio": 6.11,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#AEADA6",
+          "background": "#141413",
+          "ratio": 8.19,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#14532D",
+          "ratio": 9.11,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#0E3B20",
+          "ratio": 12.61,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#141413",
+          "background": "#E5E3DC",
+          "ratio": 14.35,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#14532D",
+          "background": "#F4F3EF",
+          "ratio": 8.21,
+          "rating": "AAA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#86EFAC",
+          "background": "#141413",
+          "ratio": 13.13,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#14532D",
+          "background": "#F4F3EF",
+          "ratio": 8.21,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#86EFAC",
+          "background": "#141413",
+          "ratio": 13.13,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F4F3EF",
+          "ratio": 7.47,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#141413",
+          "ratio": 2.22,
+          "rating": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "palette-06",
+      "name": "Cobalt Architectural Editorial",
+      "slug": "cobalt-editorial",
+      "direction": "Gallery-grade off-white editorial space with disciplined cobalt hairlines and deep ink contrast.",
+      "tokens": {
+        "lightFoundation": "#FAF9F6",
+        "darkFoundation": "#0A1628",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#EBF0F7",
+        "mainTextOnLight": "#0A1628",
+        "mutedTextOnLight": "#475569",
+        "mainTextOnDark": "#FAF9F6",
+        "mutedTextOnDark": "#A9B9D0",
+        "actionAccent": "#002EE6",
+        "interactiveHover": "#0020A3",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#EBF0F7",
+        "secondaryButtonText": "#0A1628",
+        "secondaryButtonHover": "#D6E1F0",
+        "textLinkOnLight": "#002EE6",
+        "textLinkOnDark": "#93C5FD",
+        "focusIndicatorLight": "#002EE6",
+        "focusIndicatorDark": "#93C5FD",
+        "borderSubtle": "#D3DCE8",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#14532D",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#78350F",
+            "border": "#FCD34D"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#7F1D1D",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#EBF0F7",
+            "text": "#0020A3",
+            "border": "#93C5FD"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#FFFFFF",
+        "100": "#FAF9F6",
+        "200": "#EBF0F7",
+        "300": "#D3DCE8",
+        "400": "#94A3B8",
+        "500": "#64748B",
+        "600": "#475569",
+        "700": "#26354D",
+        "800": "#14233C",
+        "900": "#0A1628",
+        "950": "#050C18"
+      },
+      "surfaceDistribution": "78% Warm Gallery White (#FAF9F6 / #FFFFFF) / 14% Deep Ink (#0A1628) / 8% Cobalt (#002EE6) & Pale Mist (#EBF0F7)",
+      "intendedUsage": "High-craft editorial direction directly elevating Stardell’s existing cobalt/navy DNA into a disciplined design system.",
+      "rationale": "Preserves full continuity with the existing Star-A mark (#002EE6) while eliminating heavy gradient fills and replacing them with generous off-white breathing room.",
+      "potentialWeaknesses": "If whitespace and typography scale are weak, a blue-on-white editorial palette can easily regress into looking like a generic template.",
+      "logoCoexistence": {
+        "onLightFoundation": "Exceptional. #002EE6 Star-A and #0A1628 ink share exact chromatic DNA.",
+        "onDarkFoundation": "Requires a #FFFFFF or #FAF9F6 badge enclosure when placed on #0A1628 footer/dark bands."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#0A1628",
+          "background": "#FAF9F6",
+          "ratio": 17.22,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#0A1628",
+          "background": "#FFFFFF",
+          "ratio": 18.13,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#0A1628",
+          "background": "#EBF0F7",
+          "ratio": 15.83,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#FAF9F6",
+          "background": "#0A1628",
+          "ratio": 17.22,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#475569",
+          "background": "#FAF9F6",
+          "ratio": 7.2,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#475569",
+          "background": "#FFFFFF",
+          "ratio": 7.58,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#475569",
+          "background": "#EBF0F7",
+          "ratio": 6.62,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#A9B9D0",
+          "background": "#0A1628",
+          "ratio": 9.1,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#002EE6",
+          "ratio": 8.29,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#0020A3",
+          "ratio": 12.1,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#0A1628",
+          "background": "#EBF0F7",
+          "ratio": 15.83,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#FAF9F6",
+          "ratio": 7.87,
+          "rating": "AAA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#93C5FD",
+          "background": "#0A1628",
+          "ratio": 10.05,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#FAF9F6",
+          "ratio": 7.87,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#93C5FD",
+          "background": "#0A1628",
+          "ratio": 10.05,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#FAF9F6",
+          "ratio": 7.87,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#0A1628",
+          "ratio": 2.19,
+          "rating": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "palette-07",
+      "name": "Smoked Bronze & Deep Petrol",
+      "slug": "petrol-bronze",
+      "direction": "Material-driven engineering palette referencing copper busbars, earthing conductors, and deep petrol switchgear.",
+      "tokens": {
+        "lightFoundation": "#F5F3EE",
+        "darkFoundation": "#0D1F2D",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#E8E3D9",
+        "mainTextOnLight": "#10202B",
+        "mutedTextOnLight": "#4D5A63",
+        "mainTextOnDark": "#F5F3EE",
+        "mutedTextOnDark": "#A6B7C4",
+        "actionAccent": "#8F3F12",
+        "interactiveHover": "#6F2F0B",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#E8E3D9",
+        "secondaryButtonText": "#10202B",
+        "secondaryButtonHover": "#D9D2C4",
+        "textLinkOnLight": "#0E436B",
+        "textLinkOnDark": "#FDBA74",
+        "focusIndicatorLight": "#8F3F12",
+        "focusIndicatorDark": "#FDBA74",
+        "borderSubtle": "#CFC8BA",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#14532D",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#78350F",
+            "border": "#FCD34D"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#7F1D1D",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#E0F2FE",
+            "text": "#0C4A6E",
+            "border": "#7DD3FC"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#FAF9F5",
+        "100": "#F5F3EE",
+        "200": "#E8E3D9",
+        "300": "#CFC8BA",
+        "400": "#9B9589",
+        "500": "#696963",
+        "600": "#4D5A63",
+        "700": "#2C3D49",
+        "800": "#192C3B",
+        "900": "#0D1F2D",
+        "950": "#07121A"
+      },
+      "surfaceDistribution": "65% Warm Stone (#F5F3EE / #FFFFFF) / 27% Deep Petrol (#0D1F2D) / 8% Burnished Copper-Bronze (#8F3F12)",
+      "intendedUsage": "Bespoke architectural contracting & commercial fit-outs where craftsmanship and earthing/copper materiality matter.",
+      "rationale": "Copper/bronze directly references electrical conductivity and earthing installations while pairing naturally with deep petrol blue.",
+      "potentialWeaknesses": "Subdued bronze can feel understated for urgent residential fault-finding unless paired with clear action hierarchy.",
+      "logoCoexistence": {
+        "onLightFoundation": "Acceptable when framed cleanly in header, though #002EE6 cobalt looks cooler/brighter than the warm bronze CTA.",
+        "onDarkFoundation": "Requires white container tile on #0D1F2D."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#10202B",
+          "background": "#F5F3EE",
+          "ratio": 14.99,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#10202B",
+          "background": "#FFFFFF",
+          "ratio": 16.62,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#10202B",
+          "background": "#E8E3D9",
+          "ratio": 13,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#F5F3EE",
+          "background": "#0D1F2D",
+          "ratio": 15.14,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#4D5A63",
+          "background": "#F5F3EE",
+          "ratio": 6.4,
+          "rating": "AA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#4D5A63",
+          "background": "#FFFFFF",
+          "ratio": 7.1,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#4D5A63",
+          "background": "#E8E3D9",
+          "ratio": 5.55,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#A6B7C4",
+          "background": "#0D1F2D",
+          "ratio": 8.15,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#8F3F12",
+          "ratio": 7.27,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#6F2F0B",
+          "ratio": 10.06,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#10202B",
+          "background": "#E8E3D9",
+          "ratio": 13,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#0E436B",
+          "background": "#F5F3EE",
+          "ratio": 9.31,
+          "rating": "AAA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#FDBA74",
+          "background": "#0D1F2D",
+          "ratio": 9.95,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#8F3F12",
+          "background": "#F5F3EE",
+          "ratio": 6.56,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#FDBA74",
+          "background": "#0D1F2D",
+          "ratio": 9.95,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F5F3EE",
+          "ratio": 7.47,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#0D1F2D",
+          "ratio": 2.03,
+          "rating": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "palette-08",
+      "name": "Obsidian & Signal Cyan",
+      "slug": "obsidian-signal-cyan",
+      "direction": "Dark-forward instrumentation and diagnostic clarity suited for industrial/commercial power systems.",
+      "tokens": {
+        "lightFoundation": "#F8FAFC",
+        "darkFoundation": "#0A0F14",
+        "primarySurface": "#FFFFFF",
+        "secondarySurface": "#E2E8F0",
+        "mainTextOnLight": "#0A0F14",
+        "mutedTextOnLight": "#475569",
+        "mainTextOnDark": "#F8FAFC",
+        "mutedTextOnDark": "#94A3B8",
+        "actionAccent": "#0369A1",
+        "interactiveHover": "#075985",
+        "primaryButtonText": "#FFFFFF",
+        "secondaryButtonBg": "#E2E8F0",
+        "secondaryButtonText": "#0A0F14",
+        "secondaryButtonHover": "#CBD5E1",
+        "textLinkOnLight": "#0369A1",
+        "textLinkOnDark": "#38BDF8",
+        "focusIndicatorLight": "#0369A1",
+        "focusIndicatorDark": "#38BDF8",
+        "borderSubtle": "#CBD5E1",
+        "semantic": {
+          "success": {
+            "bg": "#DCFCE7",
+            "text": "#14532D",
+            "border": "#86EFAC"
+          },
+          "warning": {
+            "bg": "#FEF3C7",
+            "text": "#78350F",
+            "border": "#FCD34D"
+          },
+          "error": {
+            "bg": "#FEE2E2",
+            "text": "#7F1D1D",
+            "border": "#FCA5A5"
+          },
+          "info": {
+            "bg": "#E0F2FE",
+            "text": "#0C4A6E",
+            "border": "#38BDF8"
+          }
+        }
+      },
+      "neutralRamp": {
+        "50": "#F8FAFC",
+        "100": "#F1F5F9",
+        "200": "#E2E8F0",
+        "300": "#CBD5E1",
+        "400": "#94A3B8",
+        "500": "#64748B",
+        "600": "#475569",
+        "700": "#334155",
+        "800": "#1E293B",
+        "900": "#0A0F14",
+        "950": "#05080B"
+      },
+      "surfaceDistribution": "50% Obsidian Dark (#0A0F14) / 42% Clean Lab White (#F8FAFC / #FFFFFF) / 8% Signal Cyan-Blue (#0369A1 / #38BDF8)",
+      "intendedUsage": "Dark-hero architectural & technical specification bands alternating with crisp white diagnostic forms.",
+      "rationale": "Uses #0369A1 on light surfaces so white button labels achieve >5.8:1 contrast, while unlocking #38BDF8 luminous cyan exclusively for dark-mode telemetry & focus rings.",
+      "potentialWeaknesses": "High risk of drifting toward generic SaaS/AI dark-mode aesthetics if glow effects or neon gradients are introduced.",
+      "logoCoexistence": {
+        "onLightFoundation": "Works well; #002EE6 complements #0369A1 cleanly.",
+        "onDarkFoundation": "Fails directly on #0A0F14; requires a white/light containment tile in dark footers/headers."
+      },
+      "wcagContrast": {
+        "mainTextOnLight_vs_lightFoundation": {
+          "foreground": "#0A0F14",
+          "background": "#F8FAFC",
+          "ratio": 18.39,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_primarySurface": {
+          "foreground": "#0A0F14",
+          "background": "#FFFFFF",
+          "ratio": 19.24,
+          "rating": "AAA"
+        },
+        "mainTextOnLight_vs_secondarySurface": {
+          "foreground": "#0A0F14",
+          "background": "#E2E8F0",
+          "ratio": 15.61,
+          "rating": "AAA"
+        },
+        "mainTextOnDark_vs_darkFoundation": {
+          "foreground": "#F8FAFC",
+          "background": "#0A0F14",
+          "ratio": 18.39,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_lightFoundation": {
+          "foreground": "#475569",
+          "background": "#F8FAFC",
+          "ratio": 7.24,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_primarySurface": {
+          "foreground": "#475569",
+          "background": "#FFFFFF",
+          "ratio": 7.58,
+          "rating": "AAA"
+        },
+        "mutedTextOnLight_vs_secondarySurface": {
+          "foreground": "#475569",
+          "background": "#E2E8F0",
+          "ratio": 6.15,
+          "rating": "AA"
+        },
+        "mutedTextOnDark_vs_darkFoundation": {
+          "foreground": "#94A3B8",
+          "background": "#0A0F14",
+          "ratio": 7.5,
+          "rating": "AAA"
+        },
+        "primaryButtonText_vs_actionAccent": {
+          "foreground": "#FFFFFF",
+          "background": "#0369A1",
+          "ratio": 5.93,
+          "rating": "AA"
+        },
+        "primaryButtonText_vs_interactiveHover": {
+          "foreground": "#FFFFFF",
+          "background": "#075985",
+          "ratio": 7.56,
+          "rating": "AAA"
+        },
+        "secondaryButtonText_vs_secondaryButtonBg": {
+          "foreground": "#0A0F14",
+          "background": "#E2E8F0",
+          "ratio": 15.61,
+          "rating": "AAA"
+        },
+        "textLinkOnLight_vs_lightFoundation": {
+          "foreground": "#0369A1",
+          "background": "#F8FAFC",
+          "ratio": 5.67,
+          "rating": "AA"
+        },
+        "textLinkOnDark_vs_darkFoundation": {
+          "foreground": "#38BDF8",
+          "background": "#0A0F14",
+          "ratio": 8.98,
+          "rating": "AAA"
+        },
+        "focusIndicatorLight_vs_lightFoundation": {
+          "foreground": "#0369A1",
+          "background": "#F8FAFC",
+          "ratio": 5.67,
+          "rating": "AAA (Large)"
+        },
+        "focusIndicatorDark_vs_darkFoundation": {
+          "foreground": "#38BDF8",
+          "background": "#0A0F14",
+          "ratio": 8.98,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_lightFoundation": {
+          "foreground": "#002EE6",
+          "background": "#F8FAFC",
+          "ratio": 7.92,
+          "rating": "AAA (Large)"
+        },
+        "starACobalt_vs_darkFoundation": {
+          "foreground": "#002EE6",
+          "background": "#0A0F14",
+          "ratio": 2.32,
+          "rating": "FAIL"
+        }
+      }
+    }
+  ]
+}

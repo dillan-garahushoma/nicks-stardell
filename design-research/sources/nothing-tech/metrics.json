@@ -1,0 +1,658 @@
+{
+  "slug": "nothing-tech",
+  "url": "https://nothing.tech/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://nothing.tech/",
+      "title": "Nothing | UK",
+      "docHeight": 9096,
+      "overflowX": false,
+      "maxContainerWidth": 1152,
+      "h1": {
+        "tag": "H1",
+        "text": "Studio-level precision for our most advanced headphone ever.",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "48px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 640,
+        "height": 96
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "A conversation in New York City with Kelela + Sage Elsesser",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "32px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 708,
+        "height": 64
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS\nNOTHING (R)\nAUDIO\nPHONES\nWATCHES\nCMF\nCOMMUN",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(244, 244, 244)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 9096
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS\nNOTHING (R)\nAUDIO\nPHONES\nWATCHES\nCMF\nCOMMUN",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 95
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 708,
+        "height": 30
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "DISCOVER",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 114,
+        "height": 40
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 708,
+        "height": 30
+      },
+      "topBackgrounds": [
+        [
+          "rgba(89, 90, 90, 0.05)",
+          9
+        ],
+        [
+          "rgb(4, 4, 4)",
+          4
+        ],
+        [
+          "rgb(244, 244, 244)",
+          3
+        ],
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgba(255, 255, 255, 0.8)",
+          2
+        ],
+        [
+          "rgba(216, 217, 217, 0.5)",
+          2
+        ],
+        [
+          "rgb(255, 199, 0)",
+          1
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          115
+        ],
+        [
+          "rgb(4, 4, 4)",
+          36
+        ],
+        [
+          "rgb(89, 90, 90)",
+          15
+        ],
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgb(216, 217, 217)",
+          3
+        ],
+        [
+          "rgb(60, 60, 60)",
+          2
+        ],
+        [
+          "rgba(255, 255, 255, 0.8)",
+          2
+        ]
+      ],
+      "imgCount": 14,
+      "imgsSample": [
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/5aa0cea03d493da0ac84c160d0f52edda5a99075-4096x2305.webp?auto=format&fit=max&w=144",
+          "w": 1440,
+          "h": 810,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/5d9c0c7b4fb57a0b36ea19fea809acdc7d4e7c0b-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 244,
+          "h": 244,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/0039bedb58eeb1eb8ca5b3b3c9f108431de8be20-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 244,
+          "h": 244,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/e9f0bd866dafffb3fb3fc5b3e0134240c4e3f47f-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 244,
+          "h": 244,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/b6e221c969dc6513dca20e642b844b2ac523ef2c-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 244,
+          "h": 244,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://image.mux.com/aKlxHmJQiKgrS0213yrEYW5evKDaFy1lcjQ0001ziroQRM/thumbnail.webp?time=0&width=1440",
+          "w": 1440,
+          "h": 810,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/95bf58a4be5f9c85d2c5b94526a6bc6bc3c8b486-2000x1500.jpg?auto=format&fit=min&w=1080",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/94c7db124f13bb521cfc7e715508d30cc93b1c27-2000x1500.jpg?auto=format&fit=min&w=1080",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Geist Variable:100 900",
+        "Geist Mono Variable:100 900",
+        "NType82-Regular:400",
+        "Ndot-Regular:55",
+        "Ndot-Bold:57",
+        "LatteraMonoLL:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/DVQYVosZ.woff2",
+          "type": "link",
+          "bytes": 17644
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/DGPYmcrD.woff2",
+          "type": "link",
+          "bytes": 6368
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://29a8dd6cc0ac.cdn4.forter.com/sn/29a8dd6cc0ac/script.js",
+          "type": "script",
+          "bytes": 190391
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/1615015779742546?v=2.9.442&r=stable&domain=nothing.tech&hme=c97a47f1e76c62dd",
+          "type": "script",
+          "bytes": 120627
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/CDnr9WtA.js",
+          "type": "other",
+          "bytes": 60499
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/B0OHL-r4.js",
+          "type": "other",
+          "bytes": 40046
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/Cn1p_gNx.js",
+          "type": "other",
+          "bytes": 39623
+        },
+        {
+          "name": "https://cdn.shopify.com/shopifycloud/perf-kit/shopify-perf-kit-spa.min.js",
+          "type": "script",
+          "bytes": 26767
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/DuPDDeQw.js",
+          "type": "other",
+          "bytes": 20213
+        }
+      ],
+      "totalTransferredKB": 824,
+      "navItems": [
+        "STUDENTS SAVE UP TO 10% WITH UNIDAYS",
+        "NOTHING (R)",
+        "AUDIO",
+        "PHONES",
+        "WATCHES",
+        "CMF",
+        "COMMUNITY",
+        "ACCOUNT",
+        "CONTACT",
+        "CAREERS",
+        "LEGAL"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 14,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://nothing.tech/",
+      "title": "Nothing | UK",
+      "docHeight": 7595,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Studio-level precision for our most advanced headphone ever.",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "32px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 343,
+        "height": 96
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "A conversation in New York City with Kelela + Sage Elsesser",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "26.4px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 359,
+        "height": 53
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS\nNOTHING (R)\n\nHEADPHONE ( 1 ) PRO\n\nStudio-le",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(244, 244, 244)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 7595
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS\nNOTHING (R)",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 90
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 359,
+        "height": 30
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "DISCOVER",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 114,
+        "height": 40
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "STUDENTS SAVE UP TO 10% WITH UNIDAYS",
+        "fontFamily": "NType82-Regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(4, 4, 4)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 359,
+        "height": 30
+      },
+      "topBackgrounds": [
+        [
+          "rgba(89, 90, 90, 0.05)",
+          9
+        ],
+        [
+          "rgb(4, 4, 4)",
+          4
+        ],
+        [
+          "rgb(244, 244, 244)",
+          3
+        ],
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgba(255, 255, 255, 0.8)",
+          2
+        ],
+        [
+          "rgba(216, 217, 217, 0.5)",
+          2
+        ],
+        [
+          "rgb(255, 199, 0)",
+          1
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          115
+        ],
+        [
+          "rgb(4, 4, 4)",
+          36
+        ],
+        [
+          "rgb(89, 90, 90)",
+          15
+        ],
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgb(216, 217, 217)",
+          3
+        ],
+        [
+          "rgb(60, 60, 60)",
+          2
+        ],
+        [
+          "rgba(255, 255, 255, 0.8)",
+          2
+        ]
+      ],
+      "imgCount": 14,
+      "imgsSample": [
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/d55d070dec0f3c478cf60d4648df6ad3cf21ec69-1080x1920.webp?auto=format&fit=min&w=480",
+          "w": 375,
+          "h": 666,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/5d9c0c7b4fb57a0b36ea19fea809acdc7d4e7c0b-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 247,
+          "h": 247,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/0039bedb58eeb1eb8ca5b3b3c9f108431de8be20-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 247,
+          "h": 247,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/e9f0bd866dafffb3fb3fc5b3e0134240c4e3f47f-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 247,
+          "h": 247,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/b6e221c969dc6513dca20e642b844b2ac523ef2c-1000x1000.webp?auto=format&fit=min&w=320",
+          "w": 247,
+          "h": 247,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://image.mux.com/4m64bZ01TJEp4dpFKnCiMPyO017LR4IBvKlLKQi8tbmgs/thumbnail.webp?time=0&width=640",
+          "w": 375,
+          "h": 666,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/95bf58a4be5f9c85d2c5b94526a6bc6bc3c8b486-2000x1500.jpg?auto=format&fit=min&w=1080",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.sanity.io/images/gtd4w1cq/production/94c7db124f13bb521cfc7e715508d30cc93b1c27-2000x1500.jpg?auto=format&fit=min&w=1080",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Geist Variable:100 900",
+        "Geist Mono Variable:100 900",
+        "NType82-Regular:400",
+        "Ndot-Regular:55",
+        "Ndot-Bold:57",
+        "LatteraMonoLL:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/DVQYVosZ.woff2",
+          "type": "link",
+          "bytes": 17644
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/DGPYmcrD.woff2",
+          "type": "link",
+          "bytes": 6368
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/tnG7LYFA.js",
+          "type": "script",
+          "bytes": 312417
+        },
+        {
+          "name": "https://29a8dd6cc0ac.cdn4.forter.com/sn/29a8dd6cc0ac/script.js",
+          "type": "script",
+          "bytes": 190391
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/1615015779742546?v=2.9.442&r=stable&domain=nothing.tech&hme=c97a47f1e76c62dd",
+          "type": "script",
+          "bytes": 120627
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/CDnr9WtA.js",
+          "type": "other",
+          "bytes": 60499
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/B0OHL-r4.js",
+          "type": "other",
+          "bytes": 40046
+        },
+        {
+          "name": "https://cdn.shopify.com/oxygen-v2/43495/38485/80939/5304764/assets/Cn1p_gNx.js",
+          "type": "other",
+          "bytes": 39623
+        },
+        {
+          "name": "https://cdn.shopify.com/shopifycloud/perf-kit/shopify-perf-kit-spa.min.js",
+          "type": "script",
+          "bytes": 26767
+        }
+      ],
+      "totalTransferredKB": 1129,
+      "navItems": [
+        "STUDENTS SAVE UP TO 10% WITH UNIDAYS",
+        "NOTHING (R)",
+        "Audio",
+        "Phones",
+        "Watches",
+        "CMF",
+        "Community",
+        "ACCOUNT",
+        "CONTACT",
+        "CAREERS",
+        "LEGAL"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 14,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

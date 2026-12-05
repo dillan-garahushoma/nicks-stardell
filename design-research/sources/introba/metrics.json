@@ -1,0 +1,276 @@
+{
+  "slug": "introba",
+  "url": "https://www.introba.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.introba.com/",
+      "title": "Attention Required! | Cloudflare",
+      "docHeight": 1021,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "Sorry, you have been blocked",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "60px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "72px",
+        "color": "rgb(64, 64, 64)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 960,
+        "height": 72
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "You are unable to access introba.com",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "39px",
+        "color": "rgb(89, 89, 89)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 960,
+        "height": 39
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Sorry, you have been blocked\nYou are unable to access introba.com\nWhy have I bee",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 1021
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": null,
+      "secondaryBtn": null,
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          2
+        ],
+        [
+          "rgb(222, 80, 82)",
+          1
+        ],
+        [
+          "rgb(235, 235, 235)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(64, 64, 64)",
+          17
+        ],
+        [
+          "rgb(0, 81, 195)",
+          2
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ],
+        [
+          "rgb(0, 0, 238)",
+          1
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ],
+        [
+          "rgb(89, 89, 89)",
+          1
+        ]
+      ],
+      "imgCount": 0,
+      "imgsSample": [],
+      "fontsLoaded": [],
+      "fontFiles": [],
+      "heavyResources": [
+        {
+          "name": "https://www.introba.com/cdn-cgi/styles/cf.errors.css",
+          "type": "link",
+          "bytes": 4854
+        },
+        {
+          "name": "https://www.introba.com/cdn-cgi/images/cf-no-screenshot-error.png",
+          "type": "css",
+          "bytes": 3513
+        },
+        {
+          "name": "https://www.introba.com/favicon.ico",
+          "type": "other",
+          "bytes": 1874
+        },
+        {
+          "name": "https://www.introba.com/cdn-cgi/images/browser-bar.png?1376755637",
+          "type": "css",
+          "bytes": 1015
+        }
+      ],
+      "totalTransferredKB": 11,
+      "navItems": [],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.introba.com/",
+      "title": "Attention Required! | Cloudflare",
+      "docHeight": 1104,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "Sorry, you have been blocked",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "43.2px",
+        "color": "rgb(64, 64, 64)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 338,
+        "height": 86
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "You are unable to access introba.com",
+        "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "39px",
+        "color": "rgb(89, 89, 89)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 338,
+        "height": 78
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Sorry, you have been blocked\nYou are unable to access introba.com\nWhy have I bee",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 1104
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": null,
+      "secondaryBtn": null,
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          2
+        ],
+        [
+          "rgb(222, 80, 82)",
+          1
+        ],
+        [
+          "rgb(235, 235, 235)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(64, 64, 64)",
+          17
+        ],
+        [
+          "rgb(0, 81, 195)",
+          2
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ],
+        [
+          "rgb(0, 0, 238)",
+          1
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ],
+        [
+          "rgb(89, 89, 89)",
+          1
+        ]
+      ],
+      "imgCount": 0,
+      "imgsSample": [],
+      "fontsLoaded": [],
+      "fontFiles": [],
+      "heavyResources": [
+        {
+          "name": "https://www.introba.com/cdn-cgi/styles/cf.errors.css",
+          "type": "link",
+          "bytes": 4854
+        },
+        {
+          "name": "https://www.introba.com/cdn-cgi/images/cf-no-screenshot-error.png",
+          "type": "css",
+          "bytes": 3513
+        },
+        {
+          "name": "https://www.introba.com/favicon.ico",
+          "type": "other",
+          "bytes": 1874
+        },
+        {
+          "name": "https://www.introba.com/cdn-cgi/images/browser-bar.png?1376755637",
+          "type": "css",
+          "bytes": 1015
+        }
+      ],
+      "totalTransferredKB": 11,
+      "navItems": [],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

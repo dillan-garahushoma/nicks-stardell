@@ -1,0 +1,533 @@
+{
+  "slug": "teenage-engineering",
+  "url": "https://teenage.engineering/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://teenage.engineering/",
+      "title": "teenage engineering",
+      "docHeight": 3295,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": null,
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "now\ninstagram\nnewsletter\nlatest\nstore\ndeals\ncart & checkout\nvisit store\nfinder\ng",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 3295
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "now\ninstagram\nnewsletter\nlatest\nstore\ndeals\ncart & checkout\nvisit store\nfinder\ng",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "100",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(241, 242, 242)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 118
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "teenage engineering",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "100",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(241, 242, 242)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 163,
+        "height": 70
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(211, 212, 215)",
+        "borderRadius": "8.66939px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 358,
+        "height": 358
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "teenage engineering",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "100",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(241, 242, 242)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 163,
+        "height": 70
+      },
+      "topBackgrounds": [
+        [
+          "rgb(211, 212, 215)",
+          48
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          154
+        ],
+        [
+          "rgb(241, 242, 242)",
+          25
+        ],
+        [
+          "rgb(229, 229, 229)",
+          1
+        ]
+      ],
+      "imgCount": 33,
+      "imgsSample": [
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecea48b175f199fb02edc_2048.webp",
+          "w": 1275,
+          "h": 158,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0eced46410a11d7ca7f2c7_128.webp",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://teenage.engineering/assets/door-01_512.PTBUKrjd.webp",
+          "w": 360,
+          "h": 360,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecf113d5bf715915a7735_1024.webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "lazy",
+          "alt": "day 1"
+        },
+        {
+          "src": "https://teenage.engineering/assets/door-02_512.Btvty6pd.webp",
+          "w": 360,
+          "h": 360,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecf115bd02f1591a8af6a_1024.webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "lazy",
+          "alt": "day 2"
+        },
+        {
+          "src": "https://teenage.engineering/assets/door-03_512.Ge4l1NLl.webp",
+          "w": 360,
+          "h": 360,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecf11431a6e1cb02f8383_1024.webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "lazy",
+          "alt": "day 3"
+        }
+      ],
+      "fontsLoaded": [
+        "te-20:100",
+        "te-20:300",
+        "Unicode:100 400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://teenage.engineering/assets/TE20L.B96qqQct.woff2",
+          "type": "link",
+          "bytes": 23772
+        },
+        {
+          "name": "https://teenage.engineering/assets/TE20T.C-qNTEkY.woff2",
+          "type": "css",
+          "bytes": 19236
+        },
+        {
+          "name": "https://cdn.fonts.net/t/trackingCode.js",
+          "type": "script",
+          "bytes": 0
+        },
+        {
+          "name": "https://cdn.fonts.net/t/1.css?apiType=css&projectid=ec359835-db4c-4edb-b05d-072b249c9df0",
+          "type": "link",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://teenage.engineering/assets/door-25_1024.DL4ejCx9.webp",
+          "type": "img",
+          "bytes": 131766
+        },
+        {
+          "name": "https://teenage.engineering/assets/entry.client.CmpaSBS3.js",
+          "type": "other",
+          "bytes": 76864
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-18_512.BdxD-4-h.webp",
+          "type": "img",
+          "bytes": 39960
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-16_512.HTnNPU76.webp",
+          "type": "img",
+          "bytes": 39922
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-06_512.DOi-7s-a.webp",
+          "type": "img",
+          "bytes": 39812
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-22_512.nBekqUSF.webp",
+          "type": "img",
+          "bytes": 38622
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-08_512.B5YzuRy3.webp",
+          "type": "img",
+          "bytes": 38528
+        },
+        {
+          "name": "https://teenage.engineering/assets/chunk-EVOBXE3Y.DjzBvrpV.js",
+          "type": "other",
+          "bytes": 37866
+        }
+      ],
+      "totalTransferredKB": 1228,
+      "navItems": [
+        "teenage engineering",
+        "product",
+        "instruments",
+        "audio",
+        "designs",
+        "store",
+        "checkout",
+        "deals",
+        "newsletter",
+        "instagram",
+        "now",
+        "guides"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 28,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://teenage.engineering/",
+      "title": "teenage engineering",
+      "docHeight": 3743,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": null,
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "checkout\n0\nmenu\nWELCOME TO OUR ADVENT CALENDAR FOR 2026.\nOPEN A NEW DOOR EACH DA",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 3743
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "checkout\n0\nmenu",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 72
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "checkout\n0",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 28,
+        "height": 38
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(211, 212, 215)",
+        "borderRadius": "4.32398px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 186,
+        "height": 186
+      },
+      "secondaryBtn": {
+        "tag": "BUTTON",
+        "text": "menu",
+        "fontFamily": "te-20, Unicode, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(229, 229, 229)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 68,
+        "height": 38
+      },
+      "topBackgrounds": [
+        [
+          "rgb(211, 212, 215)",
+          48
+        ],
+        [
+          "rgb(0, 0, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          154
+        ],
+        [
+          "rgb(241, 242, 242)",
+          25
+        ],
+        [
+          "rgb(229, 229, 229)",
+          1
+        ]
+      ],
+      "imgCount": 33,
+      "imgsSample": [
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecea48b175f199fb02edc_2048.webp",
+          "w": 332,
+          "h": 41,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0eced46410a11d7ca7f2c7_512.webp",
+          "w": 375,
+          "h": 93,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://teenage.engineering/assets/door-01_512.PTBUKrjd.webp",
+          "w": 187,
+          "h": 187,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecf113d5bf715915a7735_1024.webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "lazy",
+          "alt": "day 1"
+        },
+        {
+          "src": "https://teenage.engineering/assets/door-02_512.Btvty6pd.webp",
+          "w": 187,
+          "h": 187,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecf115bd02f1591a8af6a_1024.webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "lazy",
+          "alt": "day 2"
+        },
+        {
+          "src": "https://teenage.engineering/assets/door-03_512.Ge4l1NLl.webp",
+          "w": 187,
+          "h": 187,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://assets.teenage.engineering/_img/6b0ecf11431a6e1cb02f8383_1024.webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "lazy",
+          "alt": "day 3"
+        }
+      ],
+      "fontsLoaded": [
+        "te-20:100",
+        "te-20:300"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://teenage.engineering/assets/TE20L.B96qqQct.woff2",
+          "type": "link",
+          "bytes": 23772
+        },
+        {
+          "name": "https://teenage.engineering/assets/TE20T.C-qNTEkY.woff2",
+          "type": "css",
+          "bytes": 19236
+        },
+        {
+          "name": "https://cdn.fonts.net/t/trackingCode.js",
+          "type": "script",
+          "bytes": 0
+        },
+        {
+          "name": "https://cdn.fonts.net/t/1.css?apiType=css&projectid=ec359835-db4c-4edb-b05d-072b249c9df0",
+          "type": "link",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://teenage.engineering/assets/door-25_1024.DL4ejCx9.webp",
+          "type": "img",
+          "bytes": 131766
+        },
+        {
+          "name": "https://teenage.engineering/assets/entry.client.CmpaSBS3.js",
+          "type": "other",
+          "bytes": 76864
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-18_512.BdxD-4-h.webp",
+          "type": "img",
+          "bytes": 39960
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-16_512.HTnNPU76.webp",
+          "type": "img",
+          "bytes": 39922
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-06_512.DOi-7s-a.webp",
+          "type": "img",
+          "bytes": 39812
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-22_512.nBekqUSF.webp",
+          "type": "img",
+          "bytes": 38622
+        },
+        {
+          "name": "https://teenage.engineering/assets/door-08_512.B5YzuRy3.webp",
+          "type": "img",
+          "bytes": 38528
+        },
+        {
+          "name": "https://teenage.engineering/assets/chunk-EVOBXE3Y.DjzBvrpV.js",
+          "type": "other",
+          "bytes": 37866
+        }
+      ],
+      "totalTransferredKB": 1241,
+      "navItems": [
+        "teenage engineering",
+        "product",
+        "instruments",
+        "audio",
+        "designs",
+        "store",
+        "checkout",
+        "deals",
+        "newsletter",
+        "instagram",
+        "now",
+        "guides"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 28,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

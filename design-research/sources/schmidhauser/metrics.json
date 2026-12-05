@@ -1,0 +1,639 @@
+{
+  "slug": "schmidhauser",
+  "url": "https://schmidhauser.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://schmidhauser.co.za/",
+      "title": "Schmidhauser",
+      "docHeight": 900,
+      "overflowX": false,
+      "maxContainerWidth": 1350,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "About",
+        "fontFamily": "Montserrat, sans-serif",
+        "fontSize": "45px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "48px",
+        "color": "rgb(40, 40, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 784,
+        "height": 88
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "How can we help?\nAbout Us\nPlumbing\nElectrical\nMarine Services\nSolar\nConstruction",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(34, 34, 34)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 900
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "About Us\nPlumbing\nElectrical\nMarine Services\nSolar\nConstruction\nCompliance Inspe",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(34, 34, 34)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1178,
+        "height": 100
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "About Us",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "27px",
+        "color": "rgb(40, 40, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 93,
+        "height": 43
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "How can we help?",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(31, 173, 0)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 176,
+        "height": 37
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "About Us",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "27px",
+        "color": "rgb(40, 40, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 93,
+        "height": 43
+      },
+      "topBackgrounds": [
+        [
+          "rgb(249, 249, 249)",
+          7
+        ],
+        [
+          "rgb(255, 255, 255)",
+          6
+        ],
+        [
+          "rgb(147, 213, 10)",
+          3
+        ],
+        [
+          "rgb(31, 173, 0)",
+          2
+        ],
+        [
+          "rgb(246, 246, 246)",
+          2
+        ],
+        [
+          "rgb(35, 31, 32)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(34, 34, 34)",
+          57
+        ],
+        [
+          "rgb(255, 255, 255)",
+          23
+        ],
+        [
+          "rgb(40, 40, 40)",
+          23
+        ],
+        [
+          "rgb(33, 37, 41)",
+          21
+        ],
+        [
+          "rgb(185, 185, 185)",
+          20
+        ],
+        [
+          "rgb(17, 17, 17)",
+          12
+        ],
+        [
+          "rgb(0, 0, 0)",
+          4
+        ]
+      ],
+      "imgCount": 11,
+      "imgsSample": [
+        {
+          "src": "https://schmidhauser.co.za/logo-white.png",
+          "w": 3500,
+          "h": 829,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/hamburger.png",
+          "w": 32,
+          "h": 32,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/home-slider/01.jpg",
+          "w": 1920,
+          "h": 1097,
+          "loading": "auto",
+          "alt": "schmidhauser"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/Meter-Power-Analyzer_323x323.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "schmidhauser meter power analyzer"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/compliance.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "Compliance Inspections"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/Plumbing_Services_334x721.jpg",
+          "w": 334,
+          "h": 721,
+          "loading": "auto",
+          "alt": "schmidhauser plumbing serives"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/Thermal-Imaging_323x323.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "schmidhauser thermal imaging"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/domestic.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "schmidhauser domestic"
+        }
+      ],
+      "fontsLoaded": [
+        "Open Sans:400",
+        "Open Sans:600",
+        "Montserrat:700",
+        "FontAwesome:normal"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css?family=Open+Sans:400,600&display=swap",
+          "type": "link",
+          "bytes": 1957
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Montserrat:600,700&display=swap",
+          "type": "link",
+          "bytes": 887
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/plugins/font-awesome/css/font-awesome.min.css",
+          "type": "link",
+          "bytes": 7136
+        },
+        {
+          "name": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+          "type": "link",
+          "bytes": 5931
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=PT+Sans&subset=latin,latin-ext",
+          "type": "css",
+          "bytes": 759
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://schmidhauser.co.za/assets/images/Schmidhauser_team.jpg",
+          "type": "css",
+          "bytes": 394376
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/news-banner.jpg",
+          "type": "img",
+          "bytes": 164986
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/Meter-Power-Analyzer_323x323.jpg",
+          "type": "img",
+          "bytes": 119683
+        },
+        {
+          "name": "https://schmidhauser.co.za/logo-white.png",
+          "type": "img",
+          "bytes": 103835
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/home-slider/01.jpg",
+          "type": "img",
+          "bytes": 100727
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/plugins/jquery-3.1.0.min.js",
+          "type": "script",
+          "bytes": 83406
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/Plumbing_Services_334x721.jpg",
+          "type": "img",
+          "bytes": 65122
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/commercial.jpg",
+          "type": "img",
+          "bytes": 48405
+        }
+      ],
+      "totalTransferredKB": 1328,
+      "navItems": [
+        "About Us",
+        "About",
+        "News",
+        "Galleries",
+        "Client Testimonials",
+        "Vacancies",
+        "Plumbing",
+        "Plumbing",
+        "Northern Suburbs",
+        "Southern Surburbs",
+        "Cape Town Central",
+        "Atlantic Seaboard"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 3,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://schmidhauser.co.za/",
+      "title": "Schmidhauser",
+      "docHeight": 812,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "About",
+        "fontFamily": "Montserrat, sans-serif",
+        "fontSize": "28.8px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(40, 40, 40)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 345,
+        "height": 75
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "How can we help?\n24/7 CONSTRUCTION, ELECTRICAL & PLUMBING SERVICES\n\nWelcome to S",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(34, 34, 34)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 812
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(34, 34, 34)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 355,
+        "height": 16
+      },
+      "navLink": {
+        "tag": "BUTTON",
+        "text": "",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 56,
+        "height": 40
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "How can we help?",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(31, 173, 0)",
+        "borderRadius": "6px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 176,
+        "height": 37
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "REQUEST A COMPLIANCE INSPECTION",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(147, 213, 10)",
+        "borderRadius": "4px",
+        "boxShadow": "rgba(0, 0, 0, 0.1) 0px 8px 15px 0px",
+        "backdropFilter": null,
+        "width": 400,
+        "height": 38
+      },
+      "topBackgrounds": [
+        [
+          "rgb(249, 249, 249)",
+          7
+        ],
+        [
+          "rgb(255, 255, 255)",
+          6
+        ],
+        [
+          "rgb(147, 213, 10)",
+          3
+        ],
+        [
+          "rgb(31, 173, 0)",
+          2
+        ],
+        [
+          "rgb(246, 246, 246)",
+          1
+        ],
+        [
+          "rgb(35, 31, 32)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(34, 34, 34)",
+          57
+        ],
+        [
+          "rgb(255, 255, 255)",
+          23
+        ],
+        [
+          "rgb(40, 40, 40)",
+          23
+        ],
+        [
+          "rgb(33, 37, 41)",
+          21
+        ],
+        [
+          "rgb(185, 185, 185)",
+          20
+        ],
+        [
+          "rgb(17, 17, 17)",
+          12
+        ],
+        [
+          "rgb(0, 0, 0)",
+          4
+        ]
+      ],
+      "imgCount": 11,
+      "imgsSample": [
+        {
+          "src": "https://schmidhauser.co.za/logo-white.png",
+          "w": 3500,
+          "h": 829,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/hamburger.png",
+          "w": 32,
+          "h": 32,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/home-slider/01.jpg",
+          "w": 1920,
+          "h": 1097,
+          "loading": "auto",
+          "alt": "schmidhauser"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/Meter-Power-Analyzer_323x323.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "schmidhauser meter power analyzer"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/compliance.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "Compliance Inspections"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/Plumbing_Services_334x721.jpg",
+          "w": 334,
+          "h": 721,
+          "loading": "auto",
+          "alt": "schmidhauser plumbing serives"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/Thermal-Imaging_323x323.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "schmidhauser thermal imaging"
+        },
+        {
+          "src": "https://schmidhauser.co.za/assets/images/domestic.jpg",
+          "w": 323,
+          "h": 323,
+          "loading": "auto",
+          "alt": "schmidhauser domestic"
+        }
+      ],
+      "fontsLoaded": [
+        "Open Sans:400",
+        "Open Sans:600",
+        "Montserrat:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css?family=Open+Sans:400,600&display=swap",
+          "type": "link",
+          "bytes": 1957
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Montserrat:600,700&display=swap",
+          "type": "link",
+          "bytes": 887
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/plugins/font-awesome/css/font-awesome.min.css",
+          "type": "link",
+          "bytes": 7136
+        },
+        {
+          "name": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+          "type": "link",
+          "bytes": 5931
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=PT+Sans&subset=latin,latin-ext",
+          "type": "css",
+          "bytes": 759
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://schmidhauser.co.za/assets/images/Schmidhauser_team.jpg",
+          "type": "css",
+          "bytes": 394376
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/news-banner.jpg",
+          "type": "img",
+          "bytes": 164986
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/Meter-Power-Analyzer_323x323.jpg",
+          "type": "img",
+          "bytes": 119683
+        },
+        {
+          "name": "https://schmidhauser.co.za/logo-white.png",
+          "type": "img",
+          "bytes": 103835
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/home-slider/01.jpg",
+          "type": "img",
+          "bytes": 100727
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/plugins/jquery-3.1.0.min.js",
+          "type": "script",
+          "bytes": 83406
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/Plumbing_Services_334x721.jpg",
+          "type": "img",
+          "bytes": 65122
+        },
+        {
+          "name": "https://schmidhauser.co.za/assets/images/commercial.jpg",
+          "type": "img",
+          "bytes": 48405
+        }
+      ],
+      "totalTransferredKB": 1328,
+      "navItems": [
+        "About Us",
+        "About",
+        "News",
+        "Galleries",
+        "Client Testimonials",
+        "Vacancies",
+        "Plumbing",
+        "Plumbing",
+        "Northern Suburbs",
+        "Southern Surburbs",
+        "Cape Town Central",
+        "Atlantic Seaboard"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 3,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

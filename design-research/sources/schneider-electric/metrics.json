@@ -1,0 +1,6 @@
+{
+  "slug": "schneider-electric",
+  "url": "https://www.se.com/za/en/",
+  "status": "FAILED_OPEN",
+  "error": "Timeout after 28000ms"
+}

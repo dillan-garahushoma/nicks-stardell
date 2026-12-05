@@ -1,0 +1,6 @@
+{
+  "slug": "abb",
+  "url": "https://global.abb/group/en",
+  "status": "FAILED_OPEN",
+  "error": "### Browser `s_abb` opened with pid 16524.\n### Error\nError: net::ERR_HTTP2_PROTOCOL_ERROR at https://global.abb/group/en\nCall log:\n\u001b[2m  - navigating to \"https://global.abb/group/en\", waiting until \"domcontentloaded\"\u001b[22m\n\n"
+}

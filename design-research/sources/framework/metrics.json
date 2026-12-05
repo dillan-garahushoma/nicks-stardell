@@ -1,0 +1,130 @@
+{
+  "slug": "framework",
+  "url": "https://frame.work/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://frame.work/",
+      "title": "Framework",
+      "docHeight": 900,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": null,
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "Error 408",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1424,
+        "height": 18
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": null,
+      "secondaryBtn": null,
+      "topBackgrounds": [],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          2
+        ]
+      ],
+      "imgCount": 0,
+      "imgsSample": [],
+      "fontsLoaded": [],
+      "fontFiles": [],
+      "heavyResources": [
+        {
+          "name": "https://frame.work/favicon.ico",
+          "type": "other",
+          "bytes": 455
+        },
+        {
+          "name": "https://frame.work/cdn-cgi/speculation",
+          "type": "other",
+          "bytes": 451
+        }
+      ],
+      "totalTransferredKB": 1,
+      "navItems": [],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://frame.work/",
+      "title": "Framework",
+      "docHeight": 812,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": null,
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "Error 408",
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 359,
+        "height": 18
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": null,
+      "secondaryBtn": null,
+      "topBackgrounds": [],
+      "topTextColors": [
+        [
+          "rgb(0, 0, 0)",
+          2
+        ]
+      ],
+      "imgCount": 0,
+      "imgsSample": [],
+      "fontsLoaded": [],
+      "fontFiles": [],
+      "heavyResources": [
+        {
+          "name": "https://frame.work/favicon.ico",
+          "type": "other",
+          "bytes": 455
+        },
+        {
+          "name": "https://frame.work/cdn-cgi/speculation",
+          "type": "other",
+          "bytes": 451
+        }
+      ],
+      "totalTransferredKB": 1,
+      "navItems": [],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 0,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

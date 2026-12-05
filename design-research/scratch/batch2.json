@@ -1,0 +1,12 @@
+[
+  { "track": "C", "slug": "schneider-electric", "url": "https://www.se.com/za/en/" },
+  { "track": "C", "slug": "victron-energy", "url": "https://www.victronenergy.com/" },
+  { "track": "C", "slug": "tesla-energy", "url": "https://www.tesla.com/energy" },
+  { "track": "C", "slug": "enphase", "url": "https://enphase.com/" },
+  { "track": "C", "slug": "wago", "url": "https://www.wago.com/global/" },
+  { "track": "C", "slug": "ckr-engineers", "url": "https://ckr.co.za/" },
+  { "track": "C", "slug": "ght-mep", "url": "https://www.ghtltd.com/" },
+  { "track": "C", "slug": "gkc-arch", "url": "https://www.gkc.ca/" },
+  { "track": "C", "slug": "wsp", "url": "https://www.wsp.com/" },
+  { "track": "C", "slug": "abb", "url": "https://global.abb/group/en" }
+]

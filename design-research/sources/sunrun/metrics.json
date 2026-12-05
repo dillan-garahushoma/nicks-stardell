@@ -1,0 +1,606 @@
+{
+  "slug": "sunrun",
+  "url": "https://www.sunrun.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.sunrun.com/",
+      "title": "Sunrun | America's #1 Home Storage & Solar Power Company",
+      "docHeight": 8490,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "Price. Quality. Confidence.",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "500",
+        "letterSpacing": "-1.28px",
+        "lineHeight": "70.4px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 940,
+        "height": 70
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Trusted by the best",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "56px",
+        "fontWeight": "500",
+        "letterSpacing": "-1.12px",
+        "lineHeight": "61.6px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 600,
+        "height": 62
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\n\nEnter your location\nSunrun Customers: Add battery storage to yo",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgba(0, 0, 0, 0.87)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 8490
+      },
+      "header": null,
+      "navLink": {
+        "tag": "A",
+        "text": "Sunrun Customers: Add battery storage to your current system. See if you qualify",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.28px",
+        "lineHeight": "16.8px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 427,
+        "height": 34
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.32px",
+        "lineHeight": "24px",
+        "color": "rgb(31, 38, 71)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "800px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 241,
+        "height": 40
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Sunrun Customers: Add battery storage to your current system. See if you qualify",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.28px",
+        "lineHeight": "16.8px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 427,
+        "height": 34
+      },
+      "topBackgrounds": [
+        [
+          "rgb(7, 9, 17)",
+          6
+        ],
+        [
+          "rgb(255, 255, 255)",
+          5
+        ],
+        [
+          "rgba(0, 0, 0, 0.8)",
+          2
+        ],
+        [
+          "rgb(252, 232, 56)",
+          1
+        ],
+        [
+          "rgb(255, 252, 245)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          89
+        ],
+        [
+          "rgb(195, 219, 255)",
+          40
+        ],
+        [
+          "rgb(31, 38, 71)",
+          13
+        ],
+        [
+          "rgb(255, 251, 240)",
+          9
+        ],
+        [
+          "rgba(0, 0, 0, 0.87)",
+          5
+        ],
+        [
+          "rgb(208, 204, 195)",
+          4
+        ]
+      ],
+      "imgCount": 17,
+      "imgsSample": [
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/7LEUBSiFEJDPwdnPyhE4.png?width=1680&format=webp",
+          "w": 1680,
+          "h": 945,
+          "loading": "auto",
+          "alt": "presentation"
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/rpNaJrw1ufQ5oC8du8mJ.png?width=1440&format=webp",
+          "w": 1440,
+          "h": 1080,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/51USaSUe6PWyEWYWo94n.jpg?width=1440&format=webp",
+          "w": 1440,
+          "h": 1080,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/YAAAxK5qLBH3Y414qajW.png?width=1440&format=webp",
+          "w": 1440,
+          "h": 1080,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/XwaTsyzb3ofHJEz3xVxd.png?width=1440&format=webp",
+          "w": 1440,
+          "h": 1080,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn-assets-us.frontify.com/s3/frontify-enterprise-files-us/eyJwYXRoIjoic3VucnVuXC9maWxlXC85NmUyS0dDQkU4UzhMdTVGZVVCRi5wbmc",
+          "w": 1680,
+          "h": 945,
+          "loading": "auto",
+          "alt": "sunrun subscription plan"
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=1440&format=webp",
+          "w": 1440,
+          "h": 1027,
+          "loading": "auto",
+          "alt": "Go solar with confidence"
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=1920&format=webp",
+          "w": 1920,
+          "h": 1369,
+          "loading": "auto",
+          "alt": "Go solar with confidence"
+        }
+      ],
+      "fontsLoaded": [
+        "Roobert:400",
+        "Roobert:500",
+        "Roobert:600",
+        "Roobert:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-Medium.woff2",
+          "type": "css",
+          "bytes": 43920
+        },
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-SemiBold.woff2",
+          "type": "css",
+          "bytes": 44248
+        },
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-Regular.woff2",
+          "type": "css",
+          "bytes": 43228
+        },
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-Bold.woff2",
+          "type": "css",
+          "bytes": 44576
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=1920&format=webp",
+          "type": "link",
+          "bytes": 769532
+        },
+        {
+          "name": "https://www.sunrun.com/_next/static/chunks/pages/_app-87ca788678ebccc7.js",
+          "type": "script",
+          "bytes": 526475
+        },
+        {
+          "name": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=1440&format=webp",
+          "type": "img",
+          "bytes": 466024
+        },
+        {
+          "name": "https://media.ffycdn.net/us/sunrun/7LEUBSiFEJDPwdnPyhE4.png?width=1680&format=webp",
+          "type": "img",
+          "bytes": 307462
+        },
+        {
+          "name": "https://www.sunrun.com/gtm-metrics/?id=GTM-NWCXLCP",
+          "type": "script",
+          "bytes": 217673
+        },
+        {
+          "name": "https://www.sunrun.com/gtm-metrics/xGUKtcs1hD8D2tOevNrNj-aow33DnG3wXdvpJLaBoRthLJd4",
+          "type": "script",
+          "bytes": 205252
+        },
+        {
+          "name": "https://www.sunrun.com/gtm-metrics/xGUKtcs1gkV5ub35sKO594PJw33DnG3wXdvpJLaBoRthLJd4",
+          "type": "script",
+          "bytes": 181334
+        },
+        {
+          "name": "https://www.sunrun.com/gtm-metrics/xGUKtcs1gkV5sbn6vKm_9oDL0zjY2TO1HMjwdL_Q8k4wLwSXeA",
+          "type": "script",
+          "bytes": 180907
+        }
+      ],
+      "totalTransferredKB": 4500,
+      "navItems": [
+        "Sunrun Customers:  Add battery storage to your current system. See if you qualify.",
+        "Sunrun logo",
+        "Get a quote",
+        "(833) 324-5886",
+        "Login",
+        "Sunrun Customers: Add battery storage to your current system. See if you qualify.",
+        "Call (833) 324-5886 for an instant quote",
+        "Login"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 7,
+        "hasSkipLink": true
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.sunrun.com/",
+      "title": "Sunrun | America's #1 Home Storage & Solar Power Company",
+      "docHeight": 9147,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Price. Quality. Confidence.",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "40px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.8px",
+        "lineHeight": "44px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 269,
+        "height": 88
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "Trusted by the best",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.64px",
+        "lineHeight": "35.2px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 327,
+        "height": 35
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\n\nSunrun Customers: Add battery storage to your current system. S",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgba(0, 0, 0, 0.87)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 9147
+      },
+      "header": null,
+      "navLink": {
+        "tag": "A",
+        "text": "Sunrun Customers: Add battery storage to your current system. See if you qualify",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.32px",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "800px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 359,
+        "height": 42
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Get a quote",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.32px",
+        "lineHeight": "24px",
+        "color": "rgb(31, 38, 71)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "800px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 107,
+        "height": 32
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Sunrun Customers: Add battery storage to your current system. See if you qualify",
+        "fontFamily": "Roobert, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "letterSpacing": "-0.32px",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "800px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 359,
+        "height": 42
+      },
+      "topBackgrounds": [
+        [
+          "rgb(7, 9, 17)",
+          6
+        ],
+        [
+          "rgb(255, 255, 255)",
+          5
+        ],
+        [
+          "rgba(0, 0, 0, 0.8)",
+          2
+        ],
+        [
+          "rgb(252, 232, 56)",
+          1
+        ],
+        [
+          "rgb(255, 252, 245)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          89
+        ],
+        [
+          "rgb(195, 219, 255)",
+          40
+        ],
+        [
+          "rgb(31, 38, 71)",
+          13
+        ],
+        [
+          "rgb(255, 251, 240)",
+          9
+        ],
+        [
+          "rgba(0, 0, 0, 0.87)",
+          5
+        ],
+        [
+          "rgb(208, 204, 195)",
+          4
+        ]
+      ],
+      "imgCount": 17,
+      "imgsSample": [
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/b6DHGZg3RkAc61GgnGQa.png?width=640&format=webp",
+          "w": 640,
+          "h": 1260,
+          "loading": "auto",
+          "alt": "presentation"
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/9tFD5gsPjfYgNMvqJhSj.png?width=1024&format=webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/4EXpZkhyTMh73bpSVsJx.png?width=1024&format=webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/54CUP3YRhvWtU6aUwiiA.png?width=1024&format=webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/SfRKhkYHqhJa1yrrwQ4b.png?width=1024&format=webp",
+          "w": 1024,
+          "h": 1024,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn-assets-us.frontify.com/s3/frontify-enterprise-files-us/eyJwYXRoIjoic3VucnVuXC9maWxlXC9ZTjl0ZmNxQnZKMXhycUhFbzdoZi5wbmc",
+          "w": 640,
+          "h": 640,
+          "loading": "auto",
+          "alt": "sunrun subscription plan"
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=768&format=webp",
+          "w": 768,
+          "h": 548,
+          "loading": "auto",
+          "alt": "Go solar with confidence"
+        },
+        {
+          "src": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=1920&format=webp",
+          "w": 1920,
+          "h": 1369,
+          "loading": "auto",
+          "alt": "Go solar with confidence"
+        }
+      ],
+      "fontsLoaded": [
+        "Roobert:400",
+        "Roobert:500",
+        "Roobert:600",
+        "Roobert:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-Medium.woff2",
+          "type": "css",
+          "bytes": 43920
+        },
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-SemiBold.woff2",
+          "type": "css",
+          "bytes": 44248
+        },
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-Regular.woff2",
+          "type": "css",
+          "bytes": 43228
+        },
+        {
+          "name": "https://www.sunrun.com/cmsAssets/fonts/Roobert/Roobert-Bold.woff2",
+          "type": "css",
+          "bytes": 44576
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=1920&format=webp",
+          "type": "link",
+          "bytes": 769532
+        },
+        {
+          "name": "https://www.sunrun.com/_next/static/chunks/pages/_app-87ca788678ebccc7.js",
+          "type": "script",
+          "bytes": 526475
+        },
+        {
+          "name": "https://media.ffycdn.net/us/sunrun/G81L7uKSHQQEEDDJ2DYq.jpg?width=1440&format=webp",
+          "type": "img",
+          "bytes": 466024
+        },
+        {
+          "name": "https://media.ffycdn.net/us/sunrun/52TZE6yFVHPm3uRdcngS.png?width=1024&format=webp",
+          "type": "img",
+          "bytes": 310106
+        },
+        {
+          "name": "https://media.ffycdn.net/us/sunrun/7LEUBSiFEJDPwdnPyhE4.png?width=1680&format=webp",
+          "type": "img",
+          "bytes": 307462
+        },
+        {
+          "name": "https://www.sunrun.com/gtm-metrics/?id=GTM-NWCXLCP",
+          "type": "script",
+          "bytes": 217673
+        },
+        {
+          "name": "https://www.sunrun.com/gtm-metrics/xGUKtcs1hD8D2tOevNrNj-aow33DnG3wXdvpJLaBoRthLJd4",
+          "type": "script",
+          "bytes": 205252
+        },
+        {
+          "name": "https://www.sunrun.com/gtm-metrics/xGUKtcs1gkV5ub35sKO594PJw33DnG3wXdvpJLaBoRthLJd4",
+          "type": "script",
+          "bytes": 181334
+        }
+      ],
+      "totalTransferredKB": 5400,
+      "navItems": [
+        "Sunrun Customers: Add battery storage to your current system. See if you qualify.",
+        "Get a quote",
+        "Sunrun Customers:  Add battery storage to your current system. See if you qualify.",
+        "Call (833) 324-5886 for an instant quote",
+        "Login",
+        "Sunrun logo",
+        "Overview",
+        "Sunrun Subscription Plan"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 7,
+        "hasSkipLink": true
+      }
+    }
+  }
+}

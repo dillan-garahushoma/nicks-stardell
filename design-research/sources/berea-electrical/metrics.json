@@ -1,0 +1,652 @@
+{
+  "slug": "berea-electrical",
+  "url": "https://bereaelectrical.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://bereaelectrical.co.za/",
+      "title": "Durban electrical contractors",
+      "docHeight": 3264,
+      "overflowX": false,
+      "maxContainerWidth": 1170,
+      "h1": {
+        "tag": "H1",
+        "text": "Berea Electrical",
+        "fontFamily": "\"Roboto Condensed\", sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "39.6px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1140,
+        "height": 40
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "35 Morans Ln Berea Durban\n\n 031 301 0409 || 082 491 0612\n\n bereaelectrical@iburs",
+        "fontFamily": "\"Roboto Condensed\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.8571px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 3264
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "BEREA ELECTRICAL\nHOME\nABOUT\nPROJECTS\nSERVICES\nCONTACT",
+        "fontFamily": "\"Roboto Condensed\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.8571px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1140,
+        "height": 50
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "BEREA ELECTRICAL",
+        "fontFamily": "\"Open Sans\", sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "45px",
+        "color": "rgb(172, 41, 37)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 322,
+        "height": 50
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "BEREA ELECTRICAL",
+        "fontFamily": "\"Open Sans\", sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "45px",
+        "color": "rgb(172, 41, 37)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 322,
+        "height": 50
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "HOME",
+        "fontFamily": "\"Varela Round\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "color": "rgb(251, 87, 16)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 80,
+        "height": 34
+      },
+      "topBackgrounds": [
+        [
+          "rgb(0, 0, 0)",
+          5
+        ],
+        [
+          "rgb(59, 89, 152)",
+          5
+        ],
+        [
+          "rgb(29, 161, 242)",
+          5
+        ],
+        [
+          "rgb(40, 103, 178)",
+          5
+        ],
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgba(0, 0, 0, 0.81)",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0.54)",
+          1
+        ],
+        [
+          "rgb(251, 87, 16)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(51, 51, 51)",
+          85
+        ],
+        [
+          "rgb(255, 255, 255)",
+          23
+        ],
+        [
+          "rgb(251, 87, 16)",
+          11
+        ],
+        [
+          "rgb(51, 122, 183)",
+          10
+        ],
+        [
+          "rgb(191, 191, 191)",
+          8
+        ],
+        [
+          "rgb(153, 153, 153)",
+          3
+        ],
+        [
+          "rgb(172, 41, 37)",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0)",
+          1
+        ]
+      ],
+      "imgCount": 17,
+      "imgsSample": [
+        {
+          "src": "https://bereaelectrical.co.za/images/durban_electrical_contractor.jpg",
+          "w": 640,
+          "h": 873,
+          "loading": "auto",
+          "alt": " Durban electrical contractor"
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/insurance_approved_electrical.jpg",
+          "w": 140,
+          "h": 90,
+          "loading": "auto",
+          "alt": "approved_electrical_contractor"
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/approved_electrical_contractor.png",
+          "w": 172,
+          "h": 122,
+          "loading": "auto",
+          "alt": "aproved electrical contractors"
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/public_works.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/chicken_licken.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/derivco.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/bytes.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/spur.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Glyphicons Halflings:normal",
+        "FontAwesome:normal",
+        "Roboto Condensed:400",
+        "Roboto Condensed:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://bereaelectrical.co.za/css/font-awesome.min.css",
+          "type": "link",
+          "bytes": 29365
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Josefin+Sans:100,100i,300,300i,400,400i,600,600i,700,700i",
+          "type": "link",
+          "bytes": 947
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700italic,700,400italic,300italic,300",
+          "type": "link",
+          "bytes": 1163
+        },
+        {
+          "name": "https://bereaelectrical.co.za/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "type": "css",
+          "bytes": 72196
+        },
+        {
+          "name": "https://bereaelectrical.co.za/fonts/glyphicons-halflings-regular.woff2",
+          "type": "css",
+          "bytes": 18328
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://bereaelectrical.co.za/images/durban_electrical_contractor.jpg",
+          "type": "img",
+          "bytes": 187186
+        },
+        {
+          "name": "https://bereaelectrical.co.za/css/bootstrap.css",
+          "type": "link",
+          "bytes": 148506
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/1.jpg",
+          "type": "css",
+          "bytes": 135443
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/department_of_labour.png",
+          "type": "img",
+          "bytes": 113395
+        },
+        {
+          "name": "https://bereaelectrical.co.za/js/jquery-2.1.4.min.js",
+          "type": "script",
+          "bytes": 84649
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/spur.png",
+          "type": "img",
+          "bytes": 81462
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/department_of_correctional_services.png",
+          "type": "img",
+          "bytes": 72920
+        },
+        {
+          "name": "https://bereaelectrical.co.za/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "type": "css",
+          "bytes": 72196
+        }
+      ],
+      "totalTransferredKB": 1620,
+      "navItems": [
+        "BEREA ELECTRICAL",
+        "HOME",
+        "ABOUT",
+        "PROJECTS",
+        "SERVICES",
+        "CONTACT"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 2,
+        "imgsMissingAlt": 10,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://bereaelectrical.co.za/",
+      "title": "Durban electrical contractors",
+      "docHeight": 4021,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Berea Electrical",
+        "fontFamily": "\"Roboto Condensed\", sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "39.6px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 345,
+        "height": 40
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "35 Morans Ln Berea Durban\n\n 031 301 0409 || 082 491 0612\n\n bereaelectrical@iburs",
+        "fontFamily": "\"Roboto Condensed\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.8571px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 4021
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "Toggle navigation\nBEREA ELECTRICAL",
+        "fontFamily": "\"Roboto Condensed\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.8571px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 345,
+        "height": 92
+      },
+      "navLink": {
+        "tag": "BUTTON",
+        "text": "Toggle navigation",
+        "fontFamily": "\"Roboto Condensed\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.8571px",
+        "color": "rgb(51, 51, 51)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "4px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 44,
+        "height": 34
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "BEREA ELECTRICAL",
+        "fontFamily": "\"Open Sans\", sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "45px",
+        "color": "rgb(172, 41, 37)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 322,
+        "height": 50
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Certified and Registered with\nThe Department of Labour (DoL)",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.8571px",
+        "color": "rgb(51, 122, 183)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 232,
+        "height": 40
+      },
+      "topBackgrounds": [
+        [
+          "rgb(0, 0, 0)",
+          6
+        ],
+        [
+          "rgb(59, 89, 152)",
+          5
+        ],
+        [
+          "rgb(29, 161, 242)",
+          5
+        ],
+        [
+          "rgb(40, 103, 178)",
+          5
+        ],
+        [
+          "rgb(255, 255, 255)",
+          2
+        ],
+        [
+          "rgba(0, 0, 0, 0.81)",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0.54)",
+          1
+        ],
+        [
+          "rgb(255, 247, 244)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(51, 51, 51)",
+          85
+        ],
+        [
+          "rgb(255, 255, 255)",
+          23
+        ],
+        [
+          "rgb(251, 87, 16)",
+          11
+        ],
+        [
+          "rgb(51, 122, 183)",
+          10
+        ],
+        [
+          "rgb(191, 191, 191)",
+          8
+        ],
+        [
+          "rgb(153, 153, 153)",
+          3
+        ],
+        [
+          "rgb(172, 41, 37)",
+          1
+        ],
+        [
+          "rgba(0, 0, 0, 0)",
+          1
+        ]
+      ],
+      "imgCount": 17,
+      "imgsSample": [
+        {
+          "src": "https://bereaelectrical.co.za/images/durban_electrical_contractor.jpg",
+          "w": 640,
+          "h": 873,
+          "loading": "auto",
+          "alt": " Durban electrical contractor"
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/insurance_approved_electrical.jpg",
+          "w": 140,
+          "h": 90,
+          "loading": "auto",
+          "alt": "approved_electrical_contractor"
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/approved_electrical_contractor.png",
+          "w": 172,
+          "h": 122,
+          "loading": "auto",
+          "alt": "aproved electrical contractors"
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/public_works.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/chicken_licken.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/derivco.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/bytes.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://bereaelectrical.co.za/images/spur.png",
+          "w": 400,
+          "h": 300,
+          "loading": "auto",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Glyphicons Halflings:normal",
+        "FontAwesome:normal",
+        "Roboto Condensed:400",
+        "Roboto Condensed:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://bereaelectrical.co.za/css/font-awesome.min.css",
+          "type": "link",
+          "bytes": 29365
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Josefin+Sans:100,100i,300,300i,400,400i,600,600i,700,700i",
+          "type": "link",
+          "bytes": 947
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700italic,700,400italic,300italic,300",
+          "type": "link",
+          "bytes": 1163
+        },
+        {
+          "name": "https://bereaelectrical.co.za/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "type": "css",
+          "bytes": 72196
+        },
+        {
+          "name": "https://bereaelectrical.co.za/fonts/glyphicons-halflings-regular.woff2",
+          "type": "css",
+          "bytes": 18328
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://bereaelectrical.co.za/images/durban_electrical_contractor.jpg",
+          "type": "img",
+          "bytes": 187186
+        },
+        {
+          "name": "https://bereaelectrical.co.za/css/bootstrap.css",
+          "type": "link",
+          "bytes": 148506
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/1.jpg",
+          "type": "css",
+          "bytes": 135443
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/department_of_labour.png",
+          "type": "img",
+          "bytes": 113395
+        },
+        {
+          "name": "https://bereaelectrical.co.za/js/jquery-2.1.4.min.js",
+          "type": "script",
+          "bytes": 84649
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/spur.png",
+          "type": "img",
+          "bytes": 81462
+        },
+        {
+          "name": "https://bereaelectrical.co.za/images/department_of_correctional_services.png",
+          "type": "img",
+          "bytes": 72920
+        },
+        {
+          "name": "https://bereaelectrical.co.za/fonts/fontawesome-webfont.woff2?v=4.6.3",
+          "type": "css",
+          "bytes": 72196
+        }
+      ],
+      "totalTransferredKB": 1620,
+      "navItems": [
+        "BEREA ELECTRICAL",
+        "Home",
+        "About",
+        "Projects",
+        "Services",
+        "Contact"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 2,
+        "imgsMissingAlt": 10,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

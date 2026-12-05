@@ -1,0 +1,631 @@
+{
+  "slug": "kbs-electrical",
+  "url": "https://kbselectrical.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.kbselectrical.co.za/",
+      "title": "COC Electrician in Cape Town | KBS Electrical Contractors",
+      "docHeight": 6597,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "KBS Electrical Contractors In Cape Town Lead With Over 20 Years Of Industry Expe",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "50px",
+        "fontWeight": "900",
+        "letterSpacing": "normal",
+        "lineHeight": "60px",
+        "color": "rgb(19, 21, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 923,
+        "height": 180
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Home\nCommercial/Industrial Electrical COC\nCOC Certificates\nElectric Fencing\nCont",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "26px",
+        "color": "rgb(98, 98, 98)",
+        "backgroundColor": "rgb(8, 8, 8)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 6597
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Home\nCommercial/Industrial Electrical COC\nCOC Certificates\nElectric Fencing\nCont",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "26px",
+        "color": "rgb(98, 98, 98)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 125
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "26px",
+        "color": "rgb(248, 1, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 300,
+        "height": 125
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Request a COC Inspection",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "15px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(248, 1, 0)",
+        "borderRadius": "3px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 217,
+        "height": 39
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "26px",
+        "color": "rgb(248, 1, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 300,
+        "height": 125
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          6
+        ],
+        [
+          "rgb(230, 230, 230)",
+          3
+        ],
+        [
+          "rgb(8, 8, 8)",
+          2
+        ],
+        [
+          "rgba(0, 0, 0, 0.05)",
+          1
+        ],
+        [
+          "rgb(248, 1, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(98, 98, 98)",
+          118
+        ],
+        [
+          "rgb(255, 255, 255)",
+          26
+        ],
+        [
+          "rgb(248, 1, 0)",
+          7
+        ],
+        [
+          "rgb(19, 21, 24)",
+          5
+        ],
+        [
+          "rgb(0, 0, 0)",
+          4
+        ]
+      ],
+      "imgCount": 10,
+      "imgsSample": [
+        {
+          "src": "https://www.kbselectrical.co.za/wp-content/uploads/2026/05/KBS-Electrical-Contractors-Cape-Town-Header-Logo.webp",
+          "w": 300,
+          "h": 125,
+          "loading": "lazy",
+          "alt": "Logo of KBS Electrical Contractors Cape Town, set "
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "KBS Electrical Contractors Cape Town team of quali"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Electrical contractor conducting electrical instal"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Electrical contractors Cape Town team standing bes"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Certified electrical contractor in Cape Town carry"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Electrical contractors Cape Town preparing tools a"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Experienced electrical contractors Cape Town team "
+        }
+      ],
+      "fontsLoaded": [
+        "Kanit:300",
+        "Kanit:400",
+        "Kanit:500",
+        "Kanit:700",
+        "Kanit:900",
+        "Font Awesome 5 Brands:400",
+        "Font Awesome 5 Free:900"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+          "type": "css",
+          "bytes": 78496
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
+          "type": "css",
+          "bytes": 81912
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4-ORWnVaE.woff2",
+          "type": "css",
+          "bytes": 19348
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKZ-Go6G5tXcraVGwA.woff2",
+          "type": "css",
+          "bytes": 19600
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr5mOBWnVaE.woff2",
+          "type": "css",
+          "bytes": 19536
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4WPBWnVaE.woff2",
+          "type": "css",
+          "bytes": 19516
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4uPhWnVaE.woff2",
+          "type": "css",
+          "bytes": 19576
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/revslider/public/js/sr7.js?ver=6.8.2",
+          "type": "script",
+          "bytes": 343923
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
+          "type": "css",
+          "bytes": 81912
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+          "type": "css",
+          "bytes": 78496
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/uploads/2023/09/KBS-back-001.webp",
+          "type": "css",
+          "bytes": 28942
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKZ-Go6G5tXcraVGwA.woff2",
+          "type": "css",
+          "bytes": 19600
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4uPhWnVaE.woff2",
+          "type": "css",
+          "bytes": 19576
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr5mOBWnVaE.woff2",
+          "type": "css",
+          "bytes": 19536
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4WPBWnVaE.woff2",
+          "type": "css",
+          "bytes": 19516
+        }
+      ],
+      "totalTransferredKB": 643,
+      "navItems": [
+        "Home",
+        "Commercial/Industrial Electrical COC",
+        "COC Certificates",
+        "Electrical Certificate of Compliance",
+        "Commercial Electrical COC",
+        "Electric Fence COC",
+        "Plumbing COC",
+        "Gas COC",
+        "Beetle Certificate of Compliance",
+        "Electric Fencing",
+        "Electric Fence Installers"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 2,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.kbselectrical.co.za/",
+      "title": "COC Electrician in Cape Town | KBS Electrical Contractors",
+      "docHeight": 9019,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": null,
+      "h2": {
+        "tag": "H2",
+        "text": "KBS Electrical Contractors In Cape Town Lead With Over 20 Years Of Industry Expe",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "30px",
+        "fontWeight": "900",
+        "letterSpacing": "normal",
+        "lineHeight": "36px",
+        "color": "rgb(19, 21, 24)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 338,
+        "height": 180
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Home\nCommercial/Industrial Electrical COC\nCOC Certificates\nElectric Fencing\nCont",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "19px",
+        "color": "rgb(98, 98, 98)",
+        "backgroundColor": "rgb(8, 8, 8)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 9019
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Home\nCommercial/Industrial Electrical COC\nCOC Certificates\nElectric Fencing\nCont",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "19px",
+        "color": "rgb(98, 98, 98)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 178
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "19px",
+        "color": "rgb(248, 1, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 300,
+        "height": 125
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Kanit, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "19px",
+        "color": "rgb(248, 1, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 300,
+        "height": 125
+      },
+      "secondaryBtn": null,
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          6
+        ],
+        [
+          "rgb(230, 230, 230)",
+          3
+        ],
+        [
+          "rgb(8, 8, 8)",
+          2
+        ],
+        [
+          "rgba(0, 0, 0, 0.05)",
+          1
+        ],
+        [
+          "rgb(248, 1, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(98, 98, 98)",
+          118
+        ],
+        [
+          "rgb(255, 255, 255)",
+          26
+        ],
+        [
+          "rgb(248, 1, 0)",
+          7
+        ],
+        [
+          "rgb(19, 21, 24)",
+          5
+        ],
+        [
+          "rgb(0, 0, 0)",
+          4
+        ]
+      ],
+      "imgCount": 10,
+      "imgsSample": [
+        {
+          "src": "https://www.kbselectrical.co.za/wp-content/uploads/2026/05/KBS-Electrical-Contractors-Cape-Town-Header-Logo.webp",
+          "w": 300,
+          "h": 125,
+          "loading": "lazy",
+          "alt": "Logo of KBS Electrical Contractors Cape Town, set "
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "KBS Electrical Contractors Cape Town team of quali"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Electrical contractor conducting electrical instal"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Electrical contractors Cape Town team standing bes"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Certified electrical contractor in Cape Town carry"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Electrical contractors Cape Town preparing tools a"
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": "Experienced electrical contractors Cape Town team "
+        }
+      ],
+      "fontsLoaded": [
+        "Kanit:300",
+        "Kanit:400",
+        "Kanit:500",
+        "Kanit:700",
+        "Kanit:900",
+        "eicons:400",
+        "Font Awesome 5 Brands:400",
+        "Font Awesome 5 Free:900"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+          "type": "css",
+          "bytes": 78496
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
+          "type": "css",
+          "bytes": 81912
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4-ORWnVaE.woff2",
+          "type": "css",
+          "bytes": 19348
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKZ-Go6G5tXcraVGwA.woff2",
+          "type": "css",
+          "bytes": 19600
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr5mOBWnVaE.woff2",
+          "type": "css",
+          "bytes": 19536
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4WPBWnVaE.woff2",
+          "type": "css",
+          "bytes": 19516
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4uPhWnVaE.woff2",
+          "type": "css",
+          "bytes": 19576
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.57.0",
+          "type": "css",
+          "bytes": 109348
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/revslider/public/js/sr7.js?ver=6.8.2",
+          "type": "script",
+          "bytes": 343923
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.57.0",
+          "type": "css",
+          "bytes": 109348
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
+          "type": "css",
+          "bytes": 81912
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+          "type": "css",
+          "bytes": 78496
+        },
+        {
+          "name": "https://www.kbselectrical.co.za/wp-content/uploads/2023/09/KBS-back-001.webp",
+          "type": "css",
+          "bytes": 28942
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKZ-Go6G5tXcraVGwA.woff2",
+          "type": "css",
+          "bytes": 19600
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr4uPhWnVaE.woff2",
+          "type": "css",
+          "bytes": 19576
+        },
+        {
+          "name": "https://fonts.gstatic.com/s/kanit/v17/nKKU-Go6G5tXcr5mOBWnVaE.woff2",
+          "type": "css",
+          "bytes": 19536
+        }
+      ],
+      "totalTransferredKB": 749,
+      "navItems": [
+        "Home",
+        "Commercial/Industrial Electrical COC",
+        "COC Certificates",
+        "Electrical Certificate of Compliance",
+        "Commercial Electrical COC",
+        "Electric Fence COC",
+        "Plumbing COC",
+        "Gas COC",
+        "Beetle Certificate of Compliance",
+        "Electric Fencing",
+        "Electric Fence Installers"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 2,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

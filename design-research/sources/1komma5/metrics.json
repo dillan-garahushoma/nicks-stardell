@@ -1,0 +1,7 @@
+{
+  "slug": "1komma5",
+  "url": "https://1komma5.com/",
+  "status": "FAILED_AUDIT",
+  "error": "Timeout after 50000ms",
+  "stderr": ""
+}

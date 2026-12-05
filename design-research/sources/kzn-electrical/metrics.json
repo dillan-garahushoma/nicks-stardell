@@ -1,0 +1,370 @@
+{
+  "slug": "kzn-electrical",
+  "url": "https://kznelectrical.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://kznelectrical.co.za/",
+      "title": "KZN Electrical",
+      "docHeight": 900,
+      "overflowX": false,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "KZN Electrical",
+        "fontFamily": "CartoGothicStdBold, Arial, sans-serif",
+        "fontSize": "39px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "39px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 239,
+        "height": 149
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "KZN Electrical\nHome\nServices\nProject Gallery\nAbout\nContact\nKZN Electrical\nCopyri",
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(38, 36, 41)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 900
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Home",
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.75px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(42, 89, 115)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 85,
+        "height": 33
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "KZN Electrical",
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(204, 204, 204)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 273,
+        "height": 124
+      },
+      "topBackgrounds": [
+        [
+          "rgb(38, 36, 41)",
+          3
+        ],
+        [
+          "rgb(42, 89, 115)",
+          3
+        ],
+        [
+          "rgb(210, 210, 212)",
+          1
+        ],
+        [
+          "rgb(243, 243, 243)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          24
+        ],
+        [
+          "rgb(38, 36, 41)",
+          4
+        ],
+        [
+          "rgb(204, 204, 204)",
+          1
+        ],
+        [
+          "rgb(130, 141, 161)",
+          1
+        ]
+      ],
+      "imgCount": 1,
+      "imgsSample": [
+        {
+          "src": "https://kznelectrical.co.za/GetFileContent/1?width=920",
+          "w": 914,
+          "h": 530,
+          "loading": "auto",
+          "alt": "KZN Electrical"
+        }
+      ],
+      "fontsLoaded": [
+        "CartoGothicStdBold:normal"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://kznelectrical.co.za/Content/fonts/Carto/CartoGothicStd-Bold-webfont.woff",
+          "type": "css",
+          "bytes": 14208
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://kznelectrical.co.za/GetFileContent/1?width=920",
+          "type": "img",
+          "bytes": 113417
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/jQuery/js/jquery-1.7.2.min.js",
+          "type": "script",
+          "bytes": 95140
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/bg.jpg",
+          "type": "css",
+          "bytes": 34376
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/brandmark.png",
+          "type": "css",
+          "bytes": 22338
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/header.jpg",
+          "type": "css",
+          "bytes": 20207
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/fonts/Carto/CartoGothicStd-Bold-webfont.woff",
+          "type": "css",
+          "bytes": 14208
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_css/layout.css",
+          "type": "css",
+          "bytes": 9354
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/background-text/header-home.png",
+          "type": "css",
+          "bytes": 5925
+        }
+      ],
+      "totalTransferredKB": 323,
+      "navItems": [],
+      "a11y": {
+        "hasLang": false,
+        "h1Count": 1,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://kznelectrical.co.za/",
+      "title": "KZN Electrical",
+      "docHeight": 866,
+      "overflowX": true,
+      "maxContainerWidth": null,
+      "h1": {
+        "tag": "H1",
+        "text": "KZN Electrical",
+        "fontFamily": "CartoGothicStdBold, Arial, sans-serif",
+        "fontSize": "39px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "39px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 239,
+        "height": 149
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "KZN Electrical\nHome\nServices\nProject Gallery\nAbout\nContact\nKZN Electrical\nCopyri",
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(38, 36, 41)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 812
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Home",
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.75px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(42, 89, 115)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 85,
+        "height": 33
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "KZN Electrical",
+        "fontFamily": "Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(204, 204, 204)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 273,
+        "height": 124
+      },
+      "topBackgrounds": [
+        [
+          "rgb(38, 36, 41)",
+          3
+        ],
+        [
+          "rgb(42, 89, 115)",
+          3
+        ],
+        [
+          "rgb(210, 210, 212)",
+          1
+        ],
+        [
+          "rgb(243, 243, 243)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          24
+        ],
+        [
+          "rgb(38, 36, 41)",
+          4
+        ],
+        [
+          "rgb(204, 204, 204)",
+          1
+        ],
+        [
+          "rgb(130, 141, 161)",
+          1
+        ]
+      ],
+      "imgCount": 1,
+      "imgsSample": [
+        {
+          "src": "https://kznelectrical.co.za/GetFileContent/1?width=920",
+          "w": 914,
+          "h": 530,
+          "loading": "auto",
+          "alt": "KZN Electrical"
+        }
+      ],
+      "fontsLoaded": [
+        "CartoGothicStdBold:normal"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://kznelectrical.co.za/Content/fonts/Carto/CartoGothicStd-Bold-webfont.woff",
+          "type": "css",
+          "bytes": 14208
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://kznelectrical.co.za/GetFileContent/1?width=920",
+          "type": "img",
+          "bytes": 113417
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/jQuery/js/jquery-1.7.2.min.js",
+          "type": "script",
+          "bytes": 95140
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/bg.jpg",
+          "type": "css",
+          "bytes": 34376
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/brandmark.png",
+          "type": "css",
+          "bytes": 22338
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/header.jpg",
+          "type": "css",
+          "bytes": 20207
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/fonts/Carto/CartoGothicStd-Bold-webfont.woff",
+          "type": "css",
+          "bytes": 14208
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_css/layout.css",
+          "type": "css",
+          "bytes": 9354
+        },
+        {
+          "name": "https://kznelectrical.co.za/Content/_images/background-text/header-home.png",
+          "type": "css",
+          "bytes": 5925
+        }
+      ],
+      "totalTransferredKB": 323,
+      "navItems": [],
+      "a11y": {
+        "hasLang": false,
+        "h1Count": 1,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

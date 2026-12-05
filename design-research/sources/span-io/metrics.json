@@ -1,0 +1,549 @@
+{
+  "slug": "span-io",
+  "url": "https://www.span.io/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.span.io/",
+      "title": "SPAN® | Smart Electrical Panels",
+      "docHeight": 9487,
+      "overflowX": false,
+      "maxContainerWidth": 1400,
+      "h1": {
+        "tag": "H1",
+        "text": "SPAN saved me $70K in extra costs",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "42px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 345,
+        "height": 84
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "What is SPAN?",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "68px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "68px",
+        "color": "rgb(31, 31, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 663,
+        "height": 236
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Press Alt+1 for screen-reader mode, Alt+0 to cancel\nAccessibility Screen-Reader ",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 31, 31)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 9487
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Upgrade Panel",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(249, 79, 0)",
+        "borderRadius": "24px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 160,
+        "height": 40
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Learn More",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 31, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "24px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 160,
+        "height": 40
+      },
+      "topBackgrounds": [
+        [
+          "rgb(239, 239, 239)",
+          12
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ],
+        [
+          "rgb(245, 245, 245)",
+          1
+        ],
+        [
+          "rgb(31, 31, 31)",
+          1
+        ],
+        [
+          "rgb(247, 42, 99)",
+          1
+        ],
+        [
+          "rgb(255, 149, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(31, 31, 31)",
+          101
+        ],
+        [
+          "rgb(255, 255, 255)",
+          53
+        ],
+        [
+          "rgb(111, 112, 112)",
+          3
+        ],
+        [
+          "rgb(250, 250, 250)",
+          3
+        ]
+      ],
+      "imgCount": 268,
+      "imgsSample": [
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6af6a0ff740c750d904b7878_replus-logo.svg",
+          "w": 119,
+          "h": 63,
+          "loading": "lazy",
+          "alt": "RE+"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6af6a0fd17f7e2f91422c847_replus-banner-close.svg",
+          "w": 18,
+          "h": 18,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/66da14518c67a933bab046a3_arrow%20left.svg",
+          "w": 0,
+          "h": 0,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/66c62a37cdf63f75fcbd50b0_Open%20Panel%20breaker%20unedited%200%20deg%2",
+          "w": 483,
+          "h": 242,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6aaad5fd01f77783a0989af0_Home.png",
+          "w": 295,
+          "h": 354,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6aebc4aeff470bfba6b8ef2c_drive-plus-green-w-loop.png",
+          "w": 130,
+          "h": 378,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/69dc3ea7a54be86fca47b0a0_xfra.gif",
+          "w": 150,
+          "h": 150,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/66db7e79d1d0fe6894a9645f_Category%20tile.avif",
+          "w": 512,
+          "h": 360,
+          "loading": "eager",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Graphik:700",
+        "Graphik:500",
+        "Graphik:600",
+        "Graphik:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+          "type": "script",
+          "bytes": 5737
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Space+Grotesk:300,400,500,600,700",
+          "type": "link",
+          "bytes": 835
+        },
+        {
+          "name": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/628f30266c2fc90464095e1c_Graphik-Semibold.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/628f30265670b5f19a085d4e_Graphik-Bold.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/628f3026f50c26953c9a88d7_Graphik-Medium.woff2",
+          "type": "css",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "type": "script",
+          "bytes": 361028
+        },
+        {
+          "name": "https://www.span.io/xa5e8du3i6ydNjI4ZjI2ZGUyNmYwMjUyYjQwOTQzNzhi/d5hsTnapUYbIlm4FaGkBisN-HmZXYXkdpzwah7vUGltpkSw4",
+          "type": "script",
+          "bytes": 203762
+        },
+        {
+          "name": "https://www.span.io/xa5e8du3i6ydNjI4ZjI2ZGUyNmYwMjUyYjQwOTQzNzhi/d5hsTnapUf-06Gx0F2Vy6tksOA",
+          "type": "script",
+          "bytes": 186372
+        },
+        {
+          "name": "https://www.span.io/xa5e8du3i6ydNjI4ZjI2ZGUyNmYwMjUyYjQwOTQzNzhi/d5hsTnapV_zU8Q8LbxkD4KUGHmZXYXkdpzwah7vUGltpkSw4",
+          "type": "script",
+          "bytes": 179997
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/695645081133359?v=2.9.442&r=stable&domain=www.span.io&hme=c97a47f1e76c62dde8",
+          "type": "script",
+          "bytes": 121052
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        },
+        {
+          "name": "https://www.span.io/terms-of-service",
+          "type": "link",
+          "bytes": 41775
+        },
+        {
+          "name": "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+          "type": "script",
+          "bytes": 37791
+        }
+      ],
+      "totalTransferredKB": 1734,
+      "navItems": [
+        "Upgrade Panel",
+        "Upgrade Panel",
+        "Upgrade Panel"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 7,
+        "imgsMissingAlt": 264,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.span.io/",
+      "title": "SPAN® | Smart Electrical Panels",
+      "docHeight": 10971,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "SPAN saved me $70K in extra costs",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "36px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "42px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 247,
+        "height": 126
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "What is SPAN?",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "48px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "68px",
+        "color": "rgb(31, 31, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 327,
+        "height": 136
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window\nPr",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 31, 31)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 10971
+      },
+      "header": null,
+      "navLink": null,
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Learn More",
+        "fontFamily": "Graphik, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(31, 31, 31)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "24px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 160,
+        "height": 40
+      },
+      "secondaryBtn": null,
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          14
+        ],
+        [
+          "rgb(245, 245, 245)",
+          1
+        ],
+        [
+          "rgb(31, 31, 31)",
+          1
+        ],
+        [
+          "rgb(247, 42, 99)",
+          1
+        ],
+        [
+          "rgb(255, 149, 0)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(31, 31, 31)",
+          103
+        ],
+        [
+          "rgb(255, 255, 255)",
+          51
+        ],
+        [
+          "rgb(111, 112, 112)",
+          3
+        ],
+        [
+          "rgb(250, 250, 250)",
+          3
+        ]
+      ],
+      "imgCount": 268,
+      "imgsSample": [
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6af6a0ff740c750d904b7878_replus-logo.svg",
+          "w": 119,
+          "h": 63,
+          "loading": "lazy",
+          "alt": "RE+"
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6af6a0fd17f7e2f91422c847_replus-banner-close.svg",
+          "w": 18,
+          "h": 18,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/66da14518c67a933bab046a3_arrow%20left.svg",
+          "w": 33,
+          "h": 25,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/66c62a37cdf63f75fcbd50b0_Open%20Panel%20breaker%20unedited%200%20deg%2",
+          "w": 483,
+          "h": 242,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6aaad5fd01f77783a0989af0_Home.png",
+          "w": 295,
+          "h": 354,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/6aebc4aeff470bfba6b8ef2c_drive-plus-green-w-loop.png",
+          "w": 130,
+          "h": 378,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/69dc3ea7a54be86fca47b0a0_xfra.gif",
+          "w": 150,
+          "h": 150,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "src": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/66db7e79d1d0fe6894a9645f_Category%20tile.avif",
+          "w": 512,
+          "h": 360,
+          "loading": "eager",
+          "alt": ""
+        }
+      ],
+      "fontsLoaded": [
+        "Graphik:700",
+        "Graphik:500",
+        "Graphik:600",
+        "Graphik:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+          "type": "script",
+          "bytes": 5737
+        },
+        {
+          "name": "https://fonts.googleapis.com/css?family=Space+Grotesk:300,400,500,600,700",
+          "type": "link",
+          "bytes": 835
+        },
+        {
+          "name": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/628f30266c2fc90464095e1c_Graphik-Semibold.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/628f30265670b5f19a085d4e_Graphik-Bold.woff2",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "name": "https://cdn.prod.website-files.com/628f26de26f0252b4094378b/628f3026f50c26953c9a88d7_Graphik-Medium.woff2",
+          "type": "css",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "type": "script",
+          "bytes": 361028
+        },
+        {
+          "name": "https://www.span.io/xa5e8du3i6ydNjI4ZjI2ZGUyNmYwMjUyYjQwOTQzNzhi/d5hsTnapUYbIlm4FaGkBisN-HmZXYXkdpzwah7vUGltpkSw4",
+          "type": "script",
+          "bytes": 203762
+        },
+        {
+          "name": "https://www.span.io/xa5e8du3i6ydNjI4ZjI2ZGUyNmYwMjUyYjQwOTQzNzhi/d5hsTnapUf-06Gx0F2Vy6tksOA",
+          "type": "script",
+          "bytes": 186372
+        },
+        {
+          "name": "https://www.span.io/xa5e8du3i6ydNjI4ZjI2ZGUyNmYwMjUyYjQwOTQzNzhi/d5hsTnapV_zU8Q8LbxkD4KUGHmZXYXkdpzwah7vUGltpkSw4",
+          "type": "script",
+          "bytes": 179997
+        },
+        {
+          "name": "https://connect.facebook.net/signals/config/695645081133359?v=2.9.442&r=stable&domain=www.span.io&hme=c97a47f1e76c62dde8",
+          "type": "script",
+          "bytes": 121052
+        },
+        {
+          "name": "https://connect.facebook.net/en_US/fbevents.js",
+          "type": "script",
+          "bytes": 99177
+        },
+        {
+          "name": "https://www.span.io/terms-of-service",
+          "type": "link",
+          "bytes": 41775
+        },
+        {
+          "name": "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+          "type": "script",
+          "bytes": 37791
+        }
+      ],
+      "totalTransferredKB": 1734,
+      "navItems": [
+        "Upgrade Panel",
+        "Upgrade Panel",
+        "Upgrade Panel"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 7,
+        "imgsMissingAlt": 264,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

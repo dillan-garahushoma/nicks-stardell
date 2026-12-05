@@ -1,0 +1,514 @@
+{
+  "slug": "maritz-electrical",
+  "url": "https://maritzelectrical.co.za/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.maritzelectrical.co.za/",
+      "title": "Maritz Electrical | Turnkey electrical and lighting solution",
+      "docHeight": 3089,
+      "overflowX": false,
+      "maxContainerWidth": 1200,
+      "h1": {
+        "tag": "H1",
+        "text": "Delivering energy efficient electrical and lighting installations since 2000.",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "letterSpacing": "1px",
+        "lineHeight": "33px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 930,
+        "height": 33
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nLinkedIn\nYouTube\n021 703 0867\n \ntenders@jtm.co.za\nHOME\nABOUT\nSER",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "29.7px",
+        "color": "rgb(29, 29, 69)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 2772
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "HOME\nABOUT\nSERVICES\nCAREERS\nCONTACT",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "29.7px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 80
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "29.7px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 190,
+        "height": 22
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "HOME",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 85,
+        "height": 80
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "ABOUT",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 93,
+        "height": 80
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(18, 22, 70)",
+          2
+        ],
+        [
+          "rgb(29, 29, 69)",
+          1
+        ],
+        [
+          "rgb(243, 199, 22)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(29, 29, 69)",
+          122
+        ],
+        [
+          "rgb(255, 255, 255)",
+          30
+        ],
+        [
+          "rgb(236, 127, 27)",
+          6
+        ],
+        [
+          "rgb(255, 149, 0)",
+          2
+        ]
+      ],
+      "imgCount": 18,
+      "imgsSample": [
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-header-logo-2.png",
+          "w": 600,
+          "h": 189,
+          "loading": "auto",
+          "alt": "Maritz Electrical"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-logo-Dark.png",
+          "w": 726,
+          "h": 206,
+          "loading": "auto",
+          "alt": "Maritz Electrical"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Logo-Icon-30.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Logo Icon 30"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Logo-Icon-30.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Logo Icon 30"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-14.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 14"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-15.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 15"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-16.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 16"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-17.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 17"
+        }
+      ],
+      "fontsLoaded": [
+        "Roboto:300",
+        "Roboto:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,",
+          "type": "link",
+          "bytes": 3109
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/Background-2.jpg?id=288",
+          "type": "css",
+          "bytes": 414055
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/maritz-new.mp4",
+          "type": "video",
+          "bytes": 81721
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/themes/Total/style.css?ver=6.8.1",
+          "type": "link",
+          "bytes": 42356
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "script",
+          "bytes": 30044
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-logo-Dark.png",
+          "type": "img",
+          "bytes": 20794
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/plugins/js_composer/assets/css/js_composer_optimized.min.css?ver=9.1",
+          "type": "link",
+          "bytes": 20014
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-header-logo-2.png",
+          "type": "img",
+          "bytes": 17634
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/logo7-300x212.jpg",
+          "type": "img",
+          "bytes": 13672
+        }
+      ],
+      "totalTransferredKB": 720,
+      "navItems": [
+        "HOME",
+        "ABOUT",
+        "SERVICES",
+        "CAREERS",
+        "CONTACT",
+        "Open mobile menuClose mobile menu"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 4,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": true
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.maritzelectrical.co.za/",
+      "title": "Maritz Electrical | Turnkey electrical and lighting solution",
+      "docHeight": 5519,
+      "overflowX": false,
+      "maxContainerWidth": 338,
+      "h1": {
+        "tag": "H1",
+        "text": "Delivering energy efficient electrical and lighting installations since 2000.",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "letterSpacing": "1px",
+        "lineHeight": "33px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 345,
+        "height": 99
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to content\nOpen mobile menu\nClose mobile menu\n\nUnparalleled supplier of ele",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "29.7px",
+        "color": "rgb(29, 29, 69)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 5519
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Open mobile menu\nClose mobile menu",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "29.7px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 80
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "300",
+        "letterSpacing": "normal",
+        "lineHeight": "29.7px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 190,
+        "height": 22
+      },
+      "primaryBtn": null,
+      "secondaryBtn": null,
+      "topBackgrounds": [
+        [
+          "rgb(18, 22, 70)",
+          2
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ],
+        [
+          "rgb(29, 29, 69)",
+          1
+        ],
+        [
+          "rgb(243, 199, 22)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(29, 29, 69)",
+          122
+        ],
+        [
+          "rgb(255, 255, 255)",
+          30
+        ],
+        [
+          "rgb(236, 127, 27)",
+          6
+        ],
+        [
+          "rgb(255, 149, 0)",
+          2
+        ]
+      ],
+      "imgCount": 18,
+      "imgsSample": [
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-header-logo-2.png",
+          "w": 600,
+          "h": 189,
+          "loading": "auto",
+          "alt": "Maritz Electrical"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-logo-Dark.png",
+          "w": 726,
+          "h": 206,
+          "loading": "auto",
+          "alt": "Maritz Electrical"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Logo-Icon-30.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Logo Icon 30"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Logo-Icon-30.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Logo Icon 30"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-14.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 14"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-15.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 15"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-16.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 16"
+        },
+        {
+          "src": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-17.svg",
+          "w": 150,
+          "h": 150,
+          "loading": "lazy",
+          "alt": "Me Web 17"
+        }
+      ],
+      "fontsLoaded": [
+        "Roboto:300",
+        "Roboto:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,",
+          "type": "link",
+          "bytes": 3109
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/Background-2.jpg?id=288",
+          "type": "css",
+          "bytes": 414055
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/maritz-new.mp4",
+          "type": "video",
+          "bytes": 81721
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/themes/Total/style.css?ver=6.8.1",
+          "type": "link",
+          "bytes": 42356
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "script",
+          "bytes": 30044
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-logo-Dark.png",
+          "type": "img",
+          "bytes": 20794
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/plugins/js_composer/assets/css/js_composer_optimized.min.css?ver=9.1",
+          "type": "link",
+          "bytes": 20014
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/ME-Web-header-logo-2.png",
+          "type": "img",
+          "bytes": 17634
+        },
+        {
+          "name": "https://www.maritzelectrical.co.za/wp-content/uploads/2022/05/logo7-300x212.jpg",
+          "type": "img",
+          "bytes": 13672
+        }
+      ],
+      "totalTransferredKB": 720,
+      "navItems": [
+        "Home",
+        "About",
+        "Services",
+        "Careers",
+        "Contact",
+        "Open mobile menu\nClose mobile menu"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 4,
+        "imgsMissingAlt": 0,
+        "hasSkipLink": true
+      }
+    }
+  }
+}

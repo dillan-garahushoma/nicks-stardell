@@ -1,0 +1,604 @@
+{
+  "slug": "buro-happold",
+  "url": "https://www.burohappold.com/specialisms/building-services-engineering-mep",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://www.burohappold.com/specialisms/building-services-engineering-mep/",
+      "title": "Building services engineering (MEP) mechanical engineering for building environments",
+      "docHeight": 6272,
+      "overflowX": false,
+      "maxContainerWidth": 1300,
+      "h1": {
+        "tag": "H1",
+        "text": "Building\nServices\nEngineering\n(MEP)",
+        "fontFamily": "bh-medium",
+        "fontSize": "54px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "64.8px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 892,
+        "height": 105
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "Consent\nDetails\nAbout\nThis website uses cookies\nOur policies and terms outline t",
+        "fontFamily": "bh-medium",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "27px",
+        "color": "rgb(33, 37, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 6272
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "Menu\nen",
+        "fontFamily": "bh-medium, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "27px",
+        "color": "rgb(33, 37, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 116
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "bh-medium, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "27px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 200,
+        "height": 51
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "Customize",
+        "fontFamily": "sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "3.75px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 282,
+        "height": 58
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Consent",
+        "fontFamily": "sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "0.1px",
+        "lineHeight": "24px",
+        "color": "rgb(149, 139, 130)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 300,
+        "height": 57
+      },
+      "topBackgrounds": [
+        [
+          "rgba(0, 0, 0, 0.05)",
+          16
+        ],
+        [
+          "rgb(88, 82, 83)",
+          15
+        ],
+        [
+          "rgb(0, 0, 0)",
+          2
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          146
+        ],
+        [
+          "rgb(149, 139, 130)",
+          13
+        ],
+        [
+          "rgb(33, 37, 41)",
+          1
+        ]
+      ],
+      "imgCount": 35,
+      "imgsSample": [
+        {
+          "src": "data:,",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "logo"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        }
+      ],
+      "fontsLoaded": [
+        "Bh-medium:400",
+        "Bh-black:400",
+        "Bh-medium:500",
+        "Font Awesome 5 Pro:400",
+        "Font Awesome 6 Brands:400",
+        "Font Awesome 6 Pro:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap",
+          "type": "link",
+          "bytes": 939
+        },
+        {
+          "name": "https://kit.fontawesome.com/eab6e0077d.js?ver=6.7.2",
+          "type": "script",
+          "bytes": 0
+        },
+        {
+          "name": "https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap",
+          "type": "css",
+          "bytes": 691
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/themes/burohappold_theme/assets/fonts/_f/BH_BrandonText-Medium.woff",
+          "type": "css",
+          "bytes": 46985
+        },
+        {
+          "name": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro.min.css?token=eab6e0077d",
+          "type": "fetch",
+          "bytes": 0
+        },
+        {
+          "name": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-shims.min.css?token=eab6e0077d",
+          "type": "fetch",
+          "bytes": 0
+        },
+        {
+          "name": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v5-font-face.min.css?token=eab6e0077d",
+          "type": "fetch",
+          "bytes": 0
+        },
+        {
+          "name": "https://kit.fontawesome.com/eab6e0077d/66087220/kit-upload.css",
+          "type": "fetch",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.burohappold.com/wp-content/cache/minify/72f6d.js",
+          "type": "link",
+          "bytes": 916922
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2016/04/building-services-engineering-1500x1000px2.jpg",
+          "type": "img",
+          "bytes": 706464
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/cache/minify/7c35f.css",
+          "type": "link",
+          "bytes": 565013
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2026/11/TheaterLampegiet_01_MVRDV-1024x683.jpg",
+          "type": "img",
+          "bytes": 158724
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2026/10/RDM-Maaswater-Eric-Fecken-1024x683.jpg",
+          "type": "img",
+          "bytes": 119645
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2024/04/bh-person-EU_Rod-Manson_Partner-1024x683.jpg",
+          "type": "img",
+          "bytes": 68683
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/cache/minify/e2be1.css",
+          "type": "link",
+          "bytes": 54073
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/themes/burohappold_theme/assets/fonts/_f/BH_BrandonText-Medium.woff",
+          "type": "css",
+          "bytes": 46985
+        }
+      ],
+      "totalTransferredKB": 2689,
+      "navItems": [
+        "Deutsch (German)"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 13,
+        "hasSkipLink": false
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://www.burohappold.com/specialisms/building-services-engineering-mep/",
+      "title": "Building services engineering (MEP) mechanical engineering for building environments",
+      "docHeight": 6747,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "Building\nServices\nEngineering\n(MEP)",
+        "fontFamily": "bh-medium",
+        "fontSize": "40px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "48px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 358,
+        "height": 156
+      },
+      "h2": null,
+      "body": {
+        "tag": "BODY",
+        "text": "Consent\nDetails\nAbout\nThis website uses cookies\nOur policies and terms outline t",
+        "fontFamily": "bh-medium",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(33, 37, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 6747
+      },
+      "header": {
+        "tag": "NAV",
+        "text": "en",
+        "fontFamily": "bh-medium, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(33, 37, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 92
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "bh-medium, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 158,
+        "height": 51
+      },
+      "primaryBtn": {
+        "tag": "BUTTON",
+        "text": "Allow all",
+        "fontFamily": "sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "normal",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "3.75px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 329,
+        "height": 58
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Consent",
+        "fontFamily": "sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "letterSpacing": "0.1px",
+        "lineHeight": "24px",
+        "color": "rgb(149, 139, 130)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 120,
+        "height": 55
+      },
+      "topBackgrounds": [
+        [
+          "rgba(0, 0, 0, 0.05)",
+          16
+        ],
+        [
+          "rgb(88, 82, 83)",
+          15
+        ],
+        [
+          "rgb(0, 0, 0)",
+          2
+        ],
+        [
+          "rgb(255, 255, 255)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(255, 255, 255)",
+          146
+        ],
+        [
+          "rgb(149, 139, 130)",
+          13
+        ],
+        [
+          "rgb(33, 37, 41)",
+          1
+        ]
+      ],
+      "imgCount": 35,
+      "imgsSample": [
+        {
+          "src": "data:,",
+          "w": 0,
+          "h": 0,
+          "loading": "auto",
+          "alt": "logo"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        },
+        {
+          "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8",
+          "w": 18,
+          "h": 18,
+          "loading": "auto",
+          "alt": "opens in a new window"
+        }
+      ],
+      "fontsLoaded": [
+        "Bh-medium:400",
+        "Bh-black:400",
+        "Bh-medium:500",
+        "Font Awesome 5 Pro:400",
+        "Font Awesome 6 Brands:400",
+        "Font Awesome 6 Pro:400"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap",
+          "type": "link",
+          "bytes": 939
+        },
+        {
+          "name": "https://kit.fontawesome.com/eab6e0077d.js?ver=6.7.2",
+          "type": "script",
+          "bytes": 0
+        },
+        {
+          "name": "https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap",
+          "type": "css",
+          "bytes": 691
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/themes/burohappold_theme/assets/fonts/_f/BH_BrandonText-Medium.woff",
+          "type": "css",
+          "bytes": 46985
+        },
+        {
+          "name": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro.min.css?token=eab6e0077d",
+          "type": "fetch",
+          "bytes": 0
+        },
+        {
+          "name": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v4-shims.min.css?token=eab6e0077d",
+          "type": "fetch",
+          "bytes": 0
+        },
+        {
+          "name": "https://ka-p.fontawesome.com/releases/v6.7.2/css/pro-v5-font-face.min.css?token=eab6e0077d",
+          "type": "fetch",
+          "bytes": 0
+        },
+        {
+          "name": "https://kit.fontawesome.com/eab6e0077d/66087220/kit-upload.css",
+          "type": "fetch",
+          "bytes": 0
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://www.burohappold.com/wp-content/cache/minify/72f6d.js",
+          "type": "link",
+          "bytes": 916922
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2016/04/building-services-engineering-1500x1000px2.jpg",
+          "type": "img",
+          "bytes": 706464
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/cache/minify/7c35f.css",
+          "type": "link",
+          "bytes": 565013
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2026/11/TheaterLampegiet_01_MVRDV-1024x683.jpg",
+          "type": "img",
+          "bytes": 158724
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2026/10/RDM-Maaswater-Eric-Fecken-1024x683.jpg",
+          "type": "img",
+          "bytes": 119645
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/uploads/2024/04/bh-person-EU_Rod-Manson_Partner-1024x683.jpg",
+          "type": "img",
+          "bytes": 68683
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/cache/minify/e2be1.css",
+          "type": "link",
+          "bytes": 54073
+        },
+        {
+          "name": "https://www.burohappold.com/wp-content/themes/burohappold_theme/assets/fonts/_f/BH_BrandonText-Medium.woff",
+          "type": "css",
+          "bytes": 46985
+        }
+      ],
+      "totalTransferredKB": 2689,
+      "navItems": [
+        "Deutsch (German)"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 13,
+        "hasSkipLink": false
+      }
+    }
+  }
+}

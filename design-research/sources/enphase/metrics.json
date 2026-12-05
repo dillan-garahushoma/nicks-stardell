@@ -1,0 +1,641 @@
+{
+  "slug": "enphase",
+  "url": "https://enphase.com/",
+  "status": "OK",
+  "dateInspected": "2026-12-06",
+  "data": {
+    "desktop": {
+      "label": "desktop-1440",
+      "url": "https://enphase.com/en-za",
+      "title": "Home – Solar & Battery Energy Systems | Enphase ZA",
+      "docHeight": 3819,
+      "overflowX": false,
+      "maxContainerWidth": 702,
+      "h1": {
+        "tag": "H1",
+        "text": "It’s a new day for solar power",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "400",
+        "letterSpacing": "-1.28px",
+        "lineHeight": "76.8px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1190,
+        "height": 77
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "IQ Battery 10Z",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "64px",
+        "fontWeight": "400",
+        "letterSpacing": "-1.28px",
+        "lineHeight": "76.8px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1190,
+        "height": 77
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to main content\nHomeowners\nBusiness owners\nInstallers\nSupport\nGet Enphase \n",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(250, 246, 239)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 3820
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Homeowners\nBusiness owners\nInstallers\nSupport\nGet Enphase",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1440,
+        "height": 54
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "Skip to main content",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1,
+        "height": 1
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Learn more",
+        "fontFamily": "enphase-visuelt-medium",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "56px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 180,
+        "height": 54
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "letterSpacing": "0.24px",
+        "lineHeight": "40.8px",
+        "color": "rgb(20, 20, 20)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 197,
+        "height": 41
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          7
+        ],
+        [
+          "rgb(0, 0, 0)",
+          6
+        ],
+        [
+          "rgb(250, 246, 239)",
+          1
+        ],
+        [
+          "rgb(243, 115, 33)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(20, 20, 20)",
+          93
+        ],
+        [
+          "rgb(0, 0, 0)",
+          32
+        ],
+        [
+          "rgb(110, 110, 115)",
+          16
+        ],
+        [
+          "rgb(220, 220, 214)",
+          6
+        ],
+        [
+          "rgb(117, 117, 117)",
+          5
+        ],
+        [
+          "rgb(255, 255, 255)",
+          4
+        ],
+        [
+          "rgb(250, 246, 239)",
+          2
+        ],
+        [
+          "rgb(60, 60, 60)",
+          2
+        ]
+      ],
+      "imgCount": 17,
+      "imgsSample": [
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/dismiss.svg",
+          "w": 19,
+          "h": 19,
+          "loading": "auto",
+          "alt": "Dismiss"
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/logo-white.svg",
+          "w": 133,
+          "h": 24,
+          "loading": "auto",
+          "alt": "Enphase logo default"
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/logo-white.svg",
+          "w": 133,
+          "h": 24,
+          "loading": "auto",
+          "alt": "Enphase logo white"
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/search.svg",
+          "w": 24,
+          "h": 24,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/search.svg",
+          "w": 24,
+          "h": 24,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://enphase.com/sites/default/files/2025-09/thumbnail%20%285%29.png?width=1280&quality=81",
+          "w": 1280,
+          "h": 720,
+          "loading": "eager",
+          "alt": "It’s a new day for solar power"
+        },
+        {
+          "src": "https://embed-ssl.wistia.com/deliveries/92f9455e7c1a3668bd1494d1cb466df0.webp?image_crop_resized=1280x720",
+          "w": 1280,
+          "h": 720,
+          "loading": "eager",
+          "alt": "Video poster"
+        },
+        {
+          "src": "https://enphase.com/sites/default/files/2023-07/12_Garage_4batteries_SystemControllerINT_02_Alt.png?width=1440&quality=79",
+          "w": 1290,
+          "h": 860,
+          "loading": "eager",
+          "alt": "IQ battery 5p"
+        }
+      ],
+      "fontsLoaded": [
+        "enphase-visuelt-regular:normal",
+        "enphase-visuelt-medium:normal",
+        "T-Star Pro:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts.css?v=1",
+          "type": "link",
+          "bytes": 568
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Regular.woff2",
+          "type": "link",
+          "bytes": 54632
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Medium.woff2",
+          "type": "link",
+          "bytes": 56952
+        },
+        {
+          "name": "https://fast.wistia.net/assets/external/interFontFace.js@0938780b149cb7efff14f5b99f01163885aae617",
+          "type": "script",
+          "bytes": 17918
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/T-StarPro-Bold.woff2",
+          "type": "css",
+          "bytes": 35084
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://fast.wistia.net/assets/external/engines/hls_video.js@0938780b149cb7efff14f5b99f01163885aae617",
+          "type": "script",
+          "bytes": 176846
+        },
+        {
+          "name": "https://fast.wistia.com/assets/external/publicApi.js",
+          "type": "script",
+          "bytes": 141709
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/main.js?v=3.62",
+          "type": "script",
+          "bytes": 88024
+        },
+        {
+          "name": "https://enphase.com/sites/default/files/css/css_e07YfhEN2cbd89WFMdYp015tukm5KIprSzsTRxejQ1U.css?delta=1&language=en-za&t",
+          "type": "link",
+          "bytes": 80504
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Medium.woff2",
+          "type": "link",
+          "bytes": 56952
+        },
+        {
+          "name": "https://enphase.com/sites/default/files/2023-04/Installer_Center_Home_640x587%20%281%29%20%281%29.jpg?width=750&quality=",
+          "type": "img",
+          "bytes": 56875
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Regular.woff2",
+          "type": "link",
+          "bytes": 54632
+        },
+        {
+          "name": "https://enphase.com/sites/default/files/2023-07/12_Garage_4batteries_SystemControllerINT_02_Alt.png?width=1440&quality=7",
+          "type": "img",
+          "bytes": 53513
+        }
+      ],
+      "totalTransferredKB": 1128,
+      "navItems": [
+        "Skip to main content",
+        "Next",
+        "Cancel",
+        "Homeowners",
+        "Installers",
+        "Homeowners"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 2,
+        "hasSkipLink": true
+      }
+    },
+    "mobile": {
+      "label": "mobile-375",
+      "url": "https://enphase.com/en-za",
+      "title": "Home – Solar & Battery Energy Systems | Enphase ZA",
+      "docHeight": 3681,
+      "overflowX": false,
+      "maxContainerWidth": 375,
+      "h1": {
+        "tag": "H1",
+        "text": "It’s a new day for solar power",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.64px",
+        "lineHeight": "38.4px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 335,
+        "height": 77
+      },
+      "h2": {
+        "tag": "H2",
+        "text": "IQ Battery 10Z",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "letterSpacing": "-0.64px",
+        "lineHeight": "38.4px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 335,
+        "height": 38
+      },
+      "body": {
+        "tag": "BODY",
+        "text": "Skip to main content\nGet Enphase \nIt’s a new day for solar power\nMake, use, save",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 3681
+      },
+      "header": {
+        "tag": "HEADER",
+        "text": "Get Enphase",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 375,
+        "height": 68
+      },
+      "navLink": {
+        "tag": "A",
+        "text": "Skip to main content",
+        "fontFamily": "enphase-visuelt-regular, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 1,
+        "height": 1
+      },
+      "primaryBtn": {
+        "tag": "A",
+        "text": "Learn more",
+        "fontFamily": "enphase-visuelt-medium",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "19.6px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "56px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 136,
+        "height": 44
+      },
+      "secondaryBtn": {
+        "tag": "A",
+        "text": "Watch video",
+        "fontFamily": "enphase-visuelt-medium",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "19.6px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "56px",
+        "boxShadow": null,
+        "backdropFilter": null,
+        "width": 136,
+        "height": 44
+      },
+      "topBackgrounds": [
+        [
+          "rgb(255, 255, 255)",
+          10
+        ],
+        [
+          "rgb(0, 0, 0)",
+          6
+        ],
+        [
+          "rgb(243, 115, 33)",
+          1
+        ]
+      ],
+      "topTextColors": [
+        [
+          "rgb(20, 20, 20)",
+          93
+        ],
+        [
+          "rgb(0, 0, 0)",
+          37
+        ],
+        [
+          "rgb(250, 246, 239)",
+          18
+        ],
+        [
+          "rgb(117, 117, 117)",
+          5
+        ],
+        [
+          "rgb(255, 255, 255)",
+          3
+        ],
+        [
+          "rgb(60, 60, 60)",
+          2
+        ],
+        [
+          "rgb(220, 220, 214)",
+          2
+        ]
+      ],
+      "imgCount": 17,
+      "imgsSample": [
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/dismiss.svg",
+          "w": 19,
+          "h": 19,
+          "loading": "auto",
+          "alt": "Dismiss"
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/logo-white.svg",
+          "w": 133,
+          "h": 24,
+          "loading": "auto",
+          "alt": "Enphase logo default"
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/logo-white.svg",
+          "w": 133,
+          "h": 24,
+          "loading": "auto",
+          "alt": "Enphase logo white"
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/search.svg",
+          "w": 24,
+          "h": 24,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://enphase.com/themes/custom/smalcode/dist/images/search.svg",
+          "w": 24,
+          "h": 24,
+          "loading": "auto",
+          "alt": ""
+        },
+        {
+          "src": "https://enphase.com/sites/default/files/2025-09/thumbnail%20%285%29.png?width=1280&quality=81",
+          "w": 1280,
+          "h": 720,
+          "loading": "eager",
+          "alt": "It’s a new day for solar power"
+        },
+        {
+          "src": "https://embed-ssl.wistia.com/deliveries/92f9455e7c1a3668bd1494d1cb466df0.webp?image_crop_resized=1280x720",
+          "w": 375,
+          "h": 210,
+          "loading": "eager",
+          "alt": "Video poster"
+        },
+        {
+          "src": "https://enphase.com/sites/default/files/2023-07/12_Garage_4batteries_SystemControllerINT_02_Alt.png?width=1440&quality=79",
+          "w": 375,
+          "h": 250,
+          "loading": "eager",
+          "alt": "IQ battery 5p"
+        }
+      ],
+      "fontsLoaded": [
+        "enphase-visuelt-regular:normal",
+        "enphase-visuelt-medium:normal",
+        "T-Star Pro:700"
+      ],
+      "fontFiles": [
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts.css?v=1",
+          "type": "link",
+          "bytes": 568
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Regular.woff2",
+          "type": "link",
+          "bytes": 54632
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Medium.woff2",
+          "type": "link",
+          "bytes": 56952
+        },
+        {
+          "name": "https://fast.wistia.net/assets/external/interFontFace.js@0938780b149cb7efff14f5b99f01163885aae617",
+          "type": "script",
+          "bytes": 17918
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/T-StarPro-Bold.woff2",
+          "type": "css",
+          "bytes": 35084
+        }
+      ],
+      "heavyResources": [
+        {
+          "name": "https://fast.wistia.net/assets/external/engines/hls_video.js@0938780b149cb7efff14f5b99f01163885aae617",
+          "type": "script",
+          "bytes": 176846
+        },
+        {
+          "name": "https://fast.wistia.com/assets/external/publicApi.js",
+          "type": "script",
+          "bytes": 141709
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/main.js?v=3.62",
+          "type": "script",
+          "bytes": 88024
+        },
+        {
+          "name": "https://enphase.com/sites/default/files/css/css_e07YfhEN2cbd89WFMdYp015tukm5KIprSzsTRxejQ1U.css?delta=1&language=en-za&t",
+          "type": "link",
+          "bytes": 80504
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Medium.woff2",
+          "type": "link",
+          "bytes": 56952
+        },
+        {
+          "name": "https://enphase.com/sites/default/files/2023-04/Installer_Center_Home_640x587%20%281%29%20%281%29.jpg?width=750&quality=",
+          "type": "img",
+          "bytes": 56875
+        },
+        {
+          "name": "https://enphase.com/themes/custom/smalcode/dist/fonts/EnphaseVisuelt-Regular.woff2",
+          "type": "link",
+          "bytes": 54632
+        },
+        {
+          "name": "https://enphase.com/sites/default/files/2023-07/12_Garage_4batteries_SystemControllerINT_02_Alt.png?width=1440&quality=7",
+          "type": "img",
+          "bytes": 53513
+        }
+      ],
+      "totalTransferredKB": 1128,
+      "navItems": [
+        "Skip to main content",
+        "Next",
+        "Cancel",
+        "Homeowners",
+        "Installers",
+        "Homeowners",
+        "Enphase for home"
+      ],
+      "a11y": {
+        "hasLang": true,
+        "h1Count": 1,
+        "imgsMissingAlt": 2,
+        "hasSkipLink": true
+      }
+    }
+  }
+}
