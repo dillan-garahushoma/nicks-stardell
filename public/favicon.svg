@@ -1,16 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 192">
-  <polygon
-    points="100,6 124,74 195,74 138,116 159,185 100,143 41,185 62,116 5,74 76,74"
-    fill="#002EE6"
-    stroke="#02083D"
-    stroke-width="6"
-    stroke-linejoin="miter"
-  />
-  <path
-    d="M100 54 L63 148 L80 148 L89 124 L111 124 L120 148 L137 148 Z M94 109 L100 91 L106 109 Z"
-    fill="#FFFFFF"
-    stroke="#02083D"
-    stroke-width="3.5"
-    stroke-linejoin="miter"
-  />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B1B2B" />
+  <g transform="translate(8 7) scale(0.48)" stroke="#F6F5F1" stroke-width="5.2" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M58 34 L50 11 L40 40 L10 40 L34 58 L25 87" />
+    <path d="M62 40 L90 40 L25 87" />
+    <path d="M52 67 L75 87 L65 58" />
+  </g>
 </svg>

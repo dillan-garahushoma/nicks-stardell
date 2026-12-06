@@ -1,0 +1,144 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: var(--bg-limestone);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-limestone);
+    color: var(--text-main);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--action-primary);
+    outline-offset: 3px;
+  }
+
+  .dark-surface :focus-visible {
+    outline-color: #93c5fd;
+  }
+}
+
+/* Glass pill controls — restrained translucent surface with legible contrast */
+.glass-pill {
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(14px) saturate(1.25);
+  -webkit-backdrop-filter: blur(14px) saturate(1.25);
+  color: #f6f5f1;
+  transition: background-color 220ms var(--ease-out-quart), border-color 220ms var(--ease-out-quart), transform 220ms var(--ease-out-quart);
+}
+
+.glass-pill:hover {
+  background: rgba(255, 255, 255, 0.19);
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+.glass-pill-light {
+  background: rgba(246, 245, 241, 0.88);
+  border: 1px solid rgba(15, 28, 42, 0.12);
+  backdrop-filter: blur(14px) saturate(1.15);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+  color: #0f1c2a;
+}
+
+.glass-pill-solid {
+  background: #f6f5f1;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: #0b1b2b;
+  transition: background-color 220ms var(--ease-out-quart), transform 220ms var(--ease-out-quart);
+}
+
+.glass-pill-solid:hover {
+  background: #ffffff;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-pill {
+    background: rgba(11, 27, 43, 0.92);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .glass-pill-light {
+    background: #f6f5f1;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* Organic asymmetric image masks */
+.mask-organic-a {
+  border-radius: 2.5rem 2.5rem 7.5rem 2.5rem;
+}
+
+.mask-organic-b {
+  border-radius: 6.5rem 2rem 2rem 2rem;
+}
+
+.mask-organic-pill {
+  border-radius: 3rem 1.25rem 3rem 1.25rem;
+}
+
+/* Draw-on-scroll technical schematic stroke */
+.schematic-draw {
+  stroke-dasharray: 640;
+  stroke-dashoffset: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .schematic-draw[data-animate='true'] {
+    stroke-dashoffset: 640;
+    transition: stroke-dashoffset 900ms var(--ease-out-expo);
+  }
+  .schematic-draw[data-animate='true'][data-visible='true'] {
+    stroke-dashoffset: 0;
+  }
+
+  .reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 550ms var(--ease-out-expo), transform 550ms var(--ease-out-expo);
+  }
+  .reveal-on-scroll[data-visible='true'] {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-pill,
+  .glass-pill-solid {
+    transition: background-color 150ms linear, border-color 150ms linear;
+  }
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
+}

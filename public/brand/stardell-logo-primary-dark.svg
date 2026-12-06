@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" fill="none">
+  <!-- Stardell Primary Horizontal Logo — Light (for dark surfaces) -->
+  <g transform="translate(4 6) scale(0.6)" stroke="#F6F5F1" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M58 34 L50 11 L40 40 L10 40 L34 58 L25 87" />
+    <path d="M62 40 L90 40 L25 87" />
+    <path d="M52 67 L75 87 L65 58" />
+  </g>
+  <text x="80" y="39" fill="#F6F5F1" font-family="'Space Grotesk', system-ui, sans-serif" font-size="30" font-weight="600" letter-spacing="4.5">STARDELL</text>
+  <text x="82" y="58" fill="#F6F5F1" fill-opacity="0.72" font-family="'Instrument Sans', system-ui, sans-serif" font-size="11.5" font-weight="500" letter-spacing="5.8">ELECTRICAL</text>
+</svg>

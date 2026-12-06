@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('/fonts/space-grotesk-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  src: url('/fonts/instrument-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-limestone: #f6f5f1;
+  --bg-white: #ffffff;
+  --bg-stone: #eae7df;
+  --bg-navy: #0b1b2b;
+  --bg-navy-deep: #07121e;
+
+  --text-main: #0f1c2a;
+  --text-muted: #4a5563;
+  --text-light: #f6f5f1;
+  --text-light-muted: rgba(246, 245, 241, 0.72);
+
+  --action-primary: #0f4c81;
+  --action-hover: #0a365c;
+  --accent-cobalt: #002ee6;
+
+  --border-subtle: #d6d2c7;
+  --border-dark: rgba(246, 245, 241, 0.14);
+
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.22, 1, 0.36, 1);
+}
