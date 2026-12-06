@@ -709,3 +709,246 @@ The broader site should be commercially grounded, visually varied and narrative-
 No production files should be modified until the creative direction and prototype gates have been reviewed.
 
 **The measure of success is not how many effects or components the website contains. It is whether every visual and interaction decision has a clear purpose—and whether the finished experience could only plausibly belong to Stardell.**
+
+
+---
+
+## 16. Sharpened creative and content decisions
+
+The visual direction above is the selected hypothesis. The following decisions make it easier to prototype consistently.
+
+### 16.1 Positioning and headline test
+
+Keep the hero headline specific enough to identify the business, but memorable enough to establish a point of view. Test these three directions with the same supporting sentence and image so the headline itself is what changes:
+
+| Route | Candidate | Strength | Risk |
+|---|---|---|---|
+| Clear and human | **Electrical expertise for the places you live and work.** | Connects the two principal customer contexts and explains the category | Slightly long; can feel corporate if the type treatment is too formal |
+| Memorable and concise | **Power, properly handled.** | Distinctive, confident, easy to remember | Needs a clear service descriptor immediately beneath it |
+| Outcome-led | **Keep your property powered and protected.** | Speaks to the customer's desired outcome | Could over-emphasise power/backup versus the full service catalogue |
+
+The recommended baseline is the first option because it communicates category and audience without relying on a promise. The second should be the challenger. Do not combine two taglines or put a long paragraph in the hero to compensate for an unclear headline.
+
+### 16.2 Customer-first copy framework
+
+Use this sequence on each service page:
+
+1. **Recognise the situation:** the issue or project the visitor has.
+2. **State the relevant capability:** name the service in plain language.
+3. **Explain the work:** describe what Stardell actually does.
+4. **Reduce uncertainty:** explain what information is needed and what the next step is.
+5. **Offer the next action:** call, request a quote, or ask a focused question.
+
+Examples of section-heading directions to prototype:
+- Maintenance: **When something keeps tripping, start with the cause.**
+- Residential: **Electrical work planned around the way your home is used.**
+- Commercial: **Electrical work that fits the demands of your premises.**
+- Compliance: **Know what your property's electrical inspection needs to cover.**
+- Solar/backup: **Plan backup power around the property—not a package on a shelf.**
+
+These are copy directions, not claims about response times, outcomes, or guaranteed performance. The body copy must describe verified services and limitations.
+
+### 16.3 One page, varied compositions
+
+Do not let the design system collapse into a repeating component template. Create a small number of composition families and assign each section deliberately:
+
+| Composition family | Appropriate content | Avoid using it for |
+|---|---|---|
+| Cinematic full-bleed | Homepage opening, selected service introduction | Every service subheading |
+| Typographic index | Service discovery, navigation between related scopes | Detailed explanations |
+| Editorial image/text split | Residential/commercial context, process explanation | Every section consecutively |
+| Technical diagram | CoC, earthing, protection, system explanation | Decorative background filler |
+| Structured data/table | Verified specifications, service inclusions/exclusions | Generic marketing statements |
+| Open-form composition | Quote journey, contact details | Full-width unstructured content dumps |
+| Gallery sequence | Genuine project evidence | Stock-photo portfolios |
+
+Use visual intensity as a rhythm: dramatic opening, quiet reading, a strong service index, a more technical feature, then a clear conversion scene.
+
+---
+
+## 17. Architecture decision: do not overbuild the marketing site
+
+The repository currently uses React 18, Vite 5 and Tailwind 3.4, with the application concentrated in one large component and state-based view switching. A marketing website with multiple service pages needs real URLs and page metadata. It does not automatically need a full-stack application framework.
+
+| Option | Complexity | Maintenance | Cost / hosting | Lock-in | Assessment |
+|---|---|---|---|---|---|
+| Keep Vite + add route-based navigation and static pre-rendering | Low–medium | Low if the existing stack is retained | Low; static hosting remains viable | Low | Best first implementation path if the migration is incremental |
+| Astro with React islands for interactive components | Medium migration | Low–medium for mostly static content | Low on static hosting | Low–medium | Strong alternative if the team is willing to restructure the site for content-first delivery |
+| Next.js | Medium–high | Higher framework surface area | Depends on hosting and server features | Medium | Not justified unless SSR, server rendering, CMS, or application functionality becomes a real requirement |
+
+**Recommendation:** keep the existing React/Vite foundation for the first implementation, add real URL routes, and ensure public routes are pre-rendered or otherwise delivered with indexable page content and correct metadata. Reconsider Astro only if the refactor is already substantial and the site remains predominantly content and lead generation. Do not migrate to Next.js solely because it is fashionable.
+
+### 17.1 Form delivery options
+
+The quote form is a business-critical lead channel. Choose the lightest option that gives Stardell reliable delivery and visibility.
+
+| Approach | Complexity | Maintenance | Cost / lock-in | Appropriate when |
+|---|---|---|---|---|
+| Managed form provider (e.g. Formspree/Basin-class service) | Low | Low | Recurring provider dependency; inspect retention, limits and data location | A small business needs a reliable launch without building a backend |
+| CRM-native form (e.g. HubSpot) | Low–medium | Low–medium | More platform dependency; CRM feature/plan constraints | Stardell already has a CRM and will actually manage leads there |
+| Owned API endpoint + database/CRM integration + transactional email provider | Medium–high | Medium | More control; engineering and operational responsibility | Lead ownership, integrations, reporting, or custom workflow justify it |
+
+Do not select a vendor based on a demo alone. Verify attachment handling, spam controls, data retention, access permissions, delivery failure alerts, exportability, privacy terms, and whether the business will respond to submissions. The form's success state must only follow an accepted submission.
+
+### 17.2 Suggested application boundaries
+
+Keep the business site content-led and avoid introducing domain complexity it does not need.
+
+- **Route layer:** URL, metadata, page shell and navigation state.
+- **Content model:** service-family content, FAQs, approved contact details and verified credentials.
+- **Presentation:** page-specific compositions built from a limited set of primitives.
+- **Interaction:** service selectors, accordions and adaptive enquiry state.
+- **Submission boundary:** server/provider adapter for validation, persistence/delivery and error handling.
+- **Observability:** privacy-aware enquiry reference, operational error logging, and conversion events that do not capture unnecessary personal data.
+
+Suggested route/data relationship:
+
+```mermaid
+flowchart LR
+  A[URL route] --> B[Page composition]
+  B --> C[Service content model]
+  B --> D[Shared design primitives]
+  B --> E[Page-specific visual sections]
+  E --> F[Customer action]
+  F --> G[Enquiry boundary]
+  G --> H[Confirmed delivery / CRM]
+```
+
+Keep service content out of JSX where it is genuinely reusable. Do not abstract every unique section into a universal `SectionRenderer`; page-specific art direction is part of the product.
+
+---
+
+## 18. Business data and content model
+
+Maintain a single canonical source for facts that appear in multiple places. This reduces the risk of the phone number, trading hours, address, or policy diverging between the header, footer, contact page and enquiry journey.
+
+A practical initial data model should include:
+
+- **Business profile:** public name, legal name if needed, email, verified phone, address, hours, location coordinates and confirmed service area.
+- **Service family:** slug, public label, customer problem, service description, included work, exclusions, relevant FAQs, image references, quote-intent key and verification status.
+- **Credential:** exact credential name, holder (person or business), issuing/recognising body, identifier, validity/current-status date, evidence reference and display permission.
+- **Project:** location at an appropriately non-sensitive level, work type, date, approved photos, description, customer permission and evidence status.
+- **Enquiry schema:** service intent, property type, suburb, description, attachments, contact details, consent text version, timestamp, submission reference and delivery state.
+
+Do not expose internal verification flags to visitors. Use them in the content workflow to stop unapproved data from reaching public pages.
+
+---
+
+## 19. Measurement and post-launch learning
+
+Do not optimise solely for clicks on the largest button. Instrument the meaningful stages of the customer journey, subject to the site's privacy notice and consent requirements.
+
+Suggested events:
+- Service-family selected.
+- Service detail viewed.
+- Phone CTA activated.
+- Quote flow started.
+- Quote step completed.
+- Quote validation error.
+- Quote submission accepted.
+- Quote submission failed.
+- FAQ expanded.
+
+Do not record form values, names, phone numbers, email addresses, uploaded file names or free-text descriptions in analytics.
+
+Initial review questions after launch:
+- Which service pages create the most qualified enquiries?
+- Where do visitors abandon the quote flow?
+- Do visitors use the telephone route instead of the form?
+- Which customer situations are difficult to route?
+- Do solar visitors understand the new-equipment-only policy before submitting?
+- Are commercial visitors finding enough scope detail to make an informed enquiry?
+
+Use this evidence to adjust service prominence and page content. Do not assume all five service families generate equal revenue or have equal business value.
+
+---
+
+## 20. Detailed prototype acceptance checklist
+
+### Homepage hero
+- [ ] The visitor can identify Stardell as an electrical contractor at first glance.
+- [ ] Centered typography feels intentional and is integrated with the photograph.
+- [ ] The image supports the service category and is not misleadingly presented as a Stardell project.
+- [ ] Text remains readable over the brightest and most detailed parts of the crop.
+- [ ] Desktop, tablet and mobile crops have been art-directed separately.
+- [ ] Headline line breaks do not create a stranded word or an awkward short final line.
+- [ ] The hero has no redundant badge, decorative dot, trust strip or third CTA.
+- [ ] The hero asset is optimised and does not delay first content.
+
+### Homepage narrative
+- [ ] Each section answers a different visitor question.
+- [ ] The service index gives equal discovery to all five service families.
+- [ ] The page has more than one composition pattern.
+- [ ] There is enough quiet space to read between high-impact sections.
+- [ ] Every image has a real role in the story.
+- [ ] The process and proof sections contain only verified statements.
+- [ ] The final enquiry action is obvious but not repeated after every section.
+
+### Service pages
+- [ ] Each page leads with a customer problem and names the service clearly.
+- [ ] Work scope and exclusions are explained where needed.
+- [ ] The page has a distinct composition suited to its subject.
+- [ ] Related FAQs and enquiry fields are context-aware.
+- [ ] Solar's new-equipment-only policy is visible in the solar journey.
+- [ ] No page implies coverage, qualification, response time, emergency availability or guarantees that have not been confirmed.
+
+### Enquiry flow
+- [ ] Visitors can choose "not sure" or an equivalent route.
+- [ ] Fields are conditional and do not ask irrelevant questions.
+- [ ] Back-navigation preserves entered data.
+- [ ] File upload is optional, validated and explained.
+- [ ] Keyboard focus is managed across steps.
+- [ ] Errors are inline and understandable.
+- [ ] Success is shown only after the server/provider accepts the submission.
+- [ ] Provider/server failure presents a retry and a direct contact alternative.
+- [ ] The submission can be found and acted on by the business.
+
+### Quality
+- [ ] No console errors or broken assets.
+- [ ] No horizontal overflow at narrow viewport widths.
+- [ ] Navigation, accordions and quote flow work using keyboard alone.
+- [ ] Reduced motion is respected.
+- [ ] Touch targets are comfortably sized.
+- [ ] Images have dimensions and responsive variants.
+- [ ] Fonts are self-hosted and loaded without render-blocking CSS imports.
+- [ ] Page routes have meaningful titles, descriptions and share metadata.
+- [ ] A physical Android test is completed before launch.
+- [ ] Real-user performance is measured after release.
+
+---
+
+## 21. Creative review scorecard
+
+Score each concept from 1 (weak) to 5 (excellent). Add one sentence of evidence for each score; avoid scores based only on preference.
+
+| Dimension | Weight | Review question |
+|---|---:|---|
+| Business comprehension | 20% | Can a first-time visitor quickly tell what Stardell does and who it serves? |
+| Customer-path clarity | 20% | Can each major visitor type find a relevant service and next step? |
+| Art direction | 20% | Does the page feel composed, distinctive and specific rather than templated? |
+| Content credibility | 15% | Is every important claim supported, and is representative imagery clearly distinguished from project evidence? |
+| Mobile experience | 15% | Does the composition feel designed for a phone, not compressed from desktop? |
+| Accessibility and performance | 10% | Is the experience usable, readable, responsive and fast? |
+
+A concept fails regardless of total score when it contains fabricated proof, hides the solar limitation, has an inaccessible navigation/form, or makes the central mobile journey unusable.
+
+---
+
+## 22. Handoff instruction for the design/prototyping agent
+
+Treat this document and the existing research library as the source of truth for the next design phase.
+
+**Your assignment is concept design, not production implementation.**
+
+1. Read this blueprint and the existing research files before designing.
+2. Build the three hero concepts and a homepage slice using the same content, comparable image quality and the same design tokens.
+3. Include responsive layouts at 1440px, 768px and 375px.
+4. Prototype the service index and at least one adaptive quote path.
+5. Use authentic Stardell assets only where they are available. Otherwise mark imagery as representative concept material.
+6. Do not fabricate credentials, testimonials, clients, statistics, team members, completed projects, operating hours or geographical coverage.
+7. Do not alter `src/`, `public/`, `index.html`, `package.json` or production configuration during this concept phase.
+8. Put all concept work in an isolated design/prototype directory and document how to view it.
+9. Include screenshots and a short decision rationale. Explain what changed between concepts and why.
+10. Recommend one direction with evidence from the scorecard; do not simply choose the most decorative result.
+
+The goal is to make a design decision with evidence before spending time implementing the full site.
