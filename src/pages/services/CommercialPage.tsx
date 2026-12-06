@@ -30,7 +30,7 @@ export function CommercialPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal-bright">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold">
                 Commercial &amp; Light Industrial
               </p>
               <h1 className="mt-2 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-limestone">
@@ -56,16 +56,16 @@ export function CommercialPage() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
               to="/quote?service=commercial"
-              className="inline-flex h-11 items-center gap-2 rounded-full bg-signal-bright px-6 text-sm font-medium text-navy hover:bg-signal-bright-hover transition-colors"
+              className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
             >
               <span>Request Site Assessment</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
             </Link>
             <a
               href={SITE_INFO.phoneHref}
-              className="glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-sm font-medium"
+              className="btn-tactile glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-sm font-medium"
             >
-              <Phone className="h-4 w-4 text-signal-bright" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
               <span>{SITE_INFO.phoneDisplay}</span>
             </a>
           </div>

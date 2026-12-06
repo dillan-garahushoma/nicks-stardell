@@ -14,7 +14,7 @@ export function ServiceAreasPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-6">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
                 Operating Location &amp; Coverage
               </p>
               <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
@@ -29,17 +29,17 @@ export function ServiceAreasPage() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <a
                   href={SITE_INFO.phoneHref}
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-signal px-6 font-mono text-sm font-medium text-white hover:bg-signal-hover transition-colors"
+                  className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 font-mono text-sm font-medium text-navy hover:bg-gold-hover"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   <span>Confirm by Phone: {SITE_INFO.phoneDisplay}</span>
                 </a>
                 <Link
                   to="/quote"
-                  className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white"
                 >
                   <span>Check via Quote Flow</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -47,7 +47,7 @@ export function ServiceAreasPage() {
             <div className="lg:col-span-6">
               <div className="dark-surface rounded-[2.25rem] bg-navy p-8 sm:p-11 text-limestone shadow-studio">
                 <div className="flex items-start gap-3">
-                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-limestone/80" aria-hidden="true" />
+                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-gold" aria-hidden="true" />
                   <div>
                     <h2 className="font-display text-2xl font-medium text-white">
                       {SITE_INFO.baseLocality}
@@ -60,7 +60,7 @@ export function ServiceAreasPage() {
                   </div>
                 </div>
 
-                <div className="mt-8 border-t border-white/15 pt-6 space-y-3 text-sm text-limestone/82">
+                <div className="mt-8 border-t border-white/15 pt-6 space-y-3 text-sm text-limestone/80">
                   <p className="font-display font-medium text-white">
                     When checking availability for your property, let us know:
                   </p>

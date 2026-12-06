@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { SiteLayout } from '@/components/layout/SiteLayout';
-import { SERVICE_FAMILIES, WORKSHOP_MEDIA } from '@/data/services';
+import { WORKSHOP_MEDIA } from '@/data/services';
 import { SITE_INFO } from '@/data/site';
 import { ResponsivePicture } from '@/components/ui/ResponsivePicture';
+import { CapabilitiesCoverflow } from '@/components/interactions/CapabilitiesCoverflow';
 import { FinalEnquirySection } from '@/components/sections/CredibilityAndFaqSection';
 
 export function AboutPage() {
@@ -16,7 +17,7 @@ export function AboutPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
             <div className="lg:col-span-6">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
                 About Stardell Electrical
               </p>
               <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
@@ -35,14 +36,14 @@ export function AboutPage() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/services"
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-signal px-6 text-sm font-medium text-white hover:bg-signal-hover transition-colors"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
                 >
                   <span>Explore Services</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link
                   to="/contact"
-                  className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
+                  className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white px-6 text-sm font-medium text-ink hover:bg-stone/50"
                 >
                   <span>Contact Stardell</span>
                 </Link>
@@ -63,49 +64,23 @@ export function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-stone py-20 sm:py-24">
+      {/* Rebuilt Confirmed Capabilities Section with 21st.dev-inspired Coverflow Carousel */}
+      <section className="bg-stone py-16 sm:py-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <h2 className="font-display text-2xl sm:text-3xl font-medium text-ink">
-                Confirmed capabilities
-              </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-muted">
-                We publish only what accurately reflects the services Stardell Electrical offers—no
-                inflated statistics, invented awards, or placeholder portfolios.
-              </p>
-            </div>
-
-            <div className="lg:col-span-7 grid grid-cols-1 gap-6 sm:grid-cols-2">
-              {SERVICE_FAMILIES.map((service) => (
-                <Link
-                  key={service.id}
-                  to={service.route}
-                  className="group rounded-[1.5rem] border border-hairline bg-limestone/80 p-6 transition-colors hover:bg-white"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <h3 className="font-display text-lg font-medium text-ink group-hover:text-action transition-colors">
-                      {service.title}
-                    </h3>
-                    <ArrowRight
-                      className="h-4 w-4 shrink-0 text-ink-muted group-hover:text-action"
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-muted">{service.summary}</p>
-                </Link>
-              ))}
-              <div className="rounded-[1.5rem] border border-action/25 bg-white p-6">
-                <h3 className="font-display text-lg font-medium text-ink">
-                  Solar Equipment Policy
-                </h3>
-                <p className="mt-2 flex items-start gap-2 text-sm leading-relaxed text-ink-muted">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-action" aria-hidden="true" />
-                  <span>{SITE_INFO.solarPolicy}</span>
-                </p>
-              </div>
-            </div>
+          <div className="mx-auto max-w-2xl text-center mb-10">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+              Verified Scope
+            </p>
+            <h2 className="mt-2 font-sans text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
+              Confirmed capabilities
+            </h2>
+            <p className="mt-3 text-sm sm:text-base leading-relaxed text-ink-muted">
+              We publish only what accurately reflects the services Stardell Electrical offers—no
+              inflated statistics, invented awards, or placeholder portfolios.
+            </p>
           </div>
+
+          <CapabilitiesCoverflow />
         </div>
       </section>
 

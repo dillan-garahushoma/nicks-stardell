@@ -22,12 +22,12 @@ export function CredibilityAndFaqSection() {
         {/* Verified Business Context (No invented trust claims or numbers) */}
         <RevealOnScroll className="grid grid-cols-1 gap-10 border-b border-hairline pb-16 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-5">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
               Operating Context
             </p>
             <h2
               id="credibility-faq-heading"
-              className="mt-3 font-display text-[clamp(1.9rem,3.2vw,2.75rem)] font-medium leading-[1.1] text-ink"
+              className="mt-3 font-display text-[clamp(1.85rem,3.1vw,2.65rem)] font-medium leading-[1.1] text-ink"
             >
               Clear scope, direct contact, and plain-spoken standards.
             </h2>
@@ -132,7 +132,7 @@ export function FinalEnquirySection() {
         <div className="dark-surface relative overflow-hidden rounded-[2rem] bg-navy px-7 py-9 text-limestone shadow-elevated sm:px-11 sm:py-11">
           <div className="relative z-10 grid grid-cols-1 gap-7 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal-bright">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold">
                 Ready when you are
               </p>
               <h2
@@ -149,23 +149,23 @@ export function FinalEnquirySection() {
             <div className="lg:col-span-5 flex flex-wrap items-center gap-3 lg:justify-end">
               <Link
                 to="/quote"
-                className="inline-flex h-11 items-center gap-2 rounded-full bg-signal-bright px-6 text-sm font-medium text-navy hover:bg-signal-bright-hover transition-colors"
+                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
               >
                 <span>Request a Quotation</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
               </Link>
 
               <a
                 href={SITE_INFO.phoneHref}
-                className="glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-xs sm:text-sm font-medium"
+                className="btn-tactile glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-xs sm:text-sm font-medium"
               >
-                <Phone className="h-3.5 w-3.5 text-signal-bright" aria-hidden="true" />
+                <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
                 <span>{SITE_INFO.phoneDisplay}</span>
               </a>
 
               <a
                 href={SITE_INFO.emailHref}
-                className="inline-flex h-11 items-center gap-2 rounded-full px-4 text-xs sm:text-sm font-medium text-limestone/82 hover:text-white transition-colors"
+                className="inline-flex h-11 items-center gap-2 rounded-full px-4 text-xs sm:text-sm font-medium text-limestone/80 hover:text-white transition-colors"
               >
                 <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{SITE_INFO.email}</span>

@@ -29,20 +29,50 @@
   }
 
   h1,
-  h2,
+  h2 {
+    font-family: var(--font-display);
+    letter-spacing: -0.018em;
+  }
+
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.025em;
+    letter-spacing: -0.01em;
   }
 
   :focus-visible {
-    outline: 2px solid var(--signal-accent);
+    outline: 2px solid var(--gold-text);
     outline-offset: 3px;
   }
 
   .dark-surface :focus-visible {
-    outline-color: var(--signal-bright);
+    outline-color: var(--gold-accent);
+  }
+}
+
+/* Tactile button hover & arrow glide */
+.btn-tactile {
+  transition:
+    transform 220ms var(--ease-out-quart),
+    background-color 220ms var(--ease-out-quart),
+    border-color 220ms var(--ease-out-quart),
+    box-shadow 220ms var(--ease-out-quart),
+    color 220ms var(--ease-out-quart);
+}
+
+.btn-tactile .btn-arrow {
+  transition: transform 220ms var(--ease-out-quart);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn-tactile:hover {
+    transform: translateY(-1.5px);
+  }
+  .btn-tactile:active {
+    transform: translateY(0) scale(0.985);
+  }
+  .btn-tactile:hover .btn-arrow {
+    transform: translateX(3px);
   }
 }
 

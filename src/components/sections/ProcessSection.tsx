@@ -44,7 +44,7 @@ export function ProcessSection() {
             </p>
           </div>
 
-          <div className="mt-12 rounded-[2rem] border border-hairline bg-limestone/85 p-6 sm:p-10">
+          <div className="mt-10 rounded-[2rem] border border-hairline bg-limestone/90 p-6 sm:p-10">
             <div className="hidden lg:block">
               <Timeline
                 items={items}

@@ -30,7 +30,7 @@ export function ComplianceSchematic() {
   }, []);
 
   return (
-    <figure className="relative rounded-[2rem] border border-white/15 bg-[#07121E]/85 p-6 sm:p-8">
+    <figure className="relative rounded-[2rem] border border-white/15 bg-navy-deep/90 p-6 sm:p-8">
       <svg
         ref={ref}
         viewBox="0 0 560 300"
@@ -69,11 +69,11 @@ export function ComplianceSchematic() {
         </text>
 
         {/* RCD / Earth Leakage Block */}
-        <rect x="240" y="114" width="112" height="54" rx="10" stroke="#F27830" strokeWidth="1.5" fill="rgba(242,120,48,0.12)" />
+        <rect x="240" y="114" width="112" height="54" rx="10" stroke="#F0B418" strokeWidth="1.5" fill="rgba(240,180,24,0.12)" />
         <text x="296" y="139" textAnchor="middle" fill="#F6F5F1" fontSize="11" fontFamily="JetBrains Mono, monospace">
           RCD TEST
         </text>
-        <text x="296" y="155" textAnchor="middle" fill="rgba(246,245,241,0.72)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+        <text x="296" y="155" textAnchor="middle" fill="rgba(246,245,241,0.75)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
           TRIP / CONTINUITY
         </text>
 
@@ -98,7 +98,7 @@ export function ComplianceSchematic() {
 
         <path
           d="M 194 106 V 176 M 194 222 V 256"
-          stroke="#93C5FD"
+          stroke="#F0B418"
           strokeWidth="1.75"
           strokeLinecap="round"
           className="schematic-draw"
@@ -107,27 +107,27 @@ export function ComplianceSchematic() {
         />
 
         {/* IEC Earth Symbol */}
-        <g stroke="#93C5FD" strokeWidth="1.75" strokeLinecap="round">
+        <g stroke="#F0B418" strokeWidth="1.75" strokeLinecap="round">
           <line x1="168" y1="256" x2="220" y2="256" />
           <line x1="177" y1="266" x2="211" y2="266" />
           <line x1="186" y1="276" x2="202" y2="276" />
         </g>
 
         {/* Labels */}
-        <text x="48" y="66" fill="rgba(246,245,241,0.68)" fontSize="10" fontFamily="JetBrains Mono, monospace">
+        <text x="48" y="66" fill="rgba(246,245,241,0.7)" fontSize="10" fontFamily="JetBrains Mono, monospace">
           SUPPLY IN
         </text>
-        <text x="502" y="84" fill="rgba(246,245,241,0.78)" fontSize="10" fontFamily="JetBrains Mono, monospace">
+        <text x="502" y="84" fill="rgba(246,245,241,0.8)" fontSize="10" fontFamily="JetBrains Mono, monospace">
           CIRCUITS
         </text>
-        <text x="502" y="204" fill="rgba(246,245,241,0.78)" fontSize="10" fontFamily="JetBrains Mono, monospace">
+        <text x="502" y="204" fill="rgba(246,245,241,0.8)" fontSize="10" fontFamily="JetBrains Mono, monospace">
           PROTECTED
         </text>
-        <text x="234" y="270" fill="#93C5FD" fontSize="10" fontFamily="JetBrains Mono, monospace">
+        <text x="234" y="270" fill="#F0B418" fontSize="10" fontFamily="JetBrains Mono, monospace">
           EARTHING PATH
         </text>
       </svg>
-      <figcaption className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-3 text-xs text-limestone/65">
+      <figcaption className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-3 text-xs text-limestone/70">
         <span>Illustrative protection architecture: isolation, residual-current tripping, surge diversion, and earthing continuity.</span>
       </figcaption>
     </figure>

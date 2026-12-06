@@ -61,7 +61,7 @@ export function CompliancePage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal-bright">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold">
                 Compliance &amp; Electrical Protection
               </p>
               <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-limestone">
@@ -73,10 +73,10 @@ export function CompliancePage() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/quote?service=compliance"
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-signal-bright px-6 text-sm font-medium text-navy hover:bg-signal-bright-hover transition-colors"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
                 >
                   <span>Enquire About CoC or Protection</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
             </div>

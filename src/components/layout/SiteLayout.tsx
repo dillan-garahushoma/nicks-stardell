@@ -54,17 +54,17 @@ export function SiteLayout({
         <div className="mx-auto flex max-w-md items-center gap-2.5">
           <a
             href={SITE_INFO.phoneHref}
-            className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full border border-hairline bg-white px-4 font-mono text-xs font-medium text-ink"
+            className="btn-tactile inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full border border-hairline bg-white px-4 font-mono text-xs font-medium text-ink"
           >
-            <Phone className="h-3.5 w-3.5 text-signal" aria-hidden="true" />
+            <Phone className="h-3.5 w-3.5 text-gold-text" aria-hidden="true" />
             <span>{SITE_INFO.phoneDisplay}</span>
           </a>
           <Link
             to="/quote"
-            className="inline-flex h-11 flex-[1.2] items-center justify-center gap-2 rounded-full bg-signal px-4 text-xs font-medium text-white"
+            className="btn-tactile group inline-flex h-11 flex-[1.2] items-center justify-center gap-2 rounded-full bg-gold px-4 text-xs font-medium text-navy hover:bg-gold-hover"
           >
             <span>Request Quote</span>
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
       </div>

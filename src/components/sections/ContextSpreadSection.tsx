@@ -41,7 +41,7 @@ export function ContextSpreadSection() {
           </div>
 
           <div className="lg:col-span-5">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
               In the home
             </p>
             <h3 className="mt-3 font-display text-2xl sm:text-3xl font-medium leading-tight text-ink">
@@ -58,10 +58,10 @@ export function ContextSpreadSection() {
             <div className="mt-7">
               <Link
                 to={residential.route}
-                className="inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover transition-colors"
+                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
               >
                 <span>Residential Electrical</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
           </div>
@@ -70,7 +70,7 @@ export function ContextSpreadSection() {
         {/* Offset Commercial & Light-Industrial Spread */}
         <RevealOnScroll className="mt-20 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="order-2 lg:order-1 lg:col-span-5 lg:pl-4">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
               In business &amp; light industry
             </p>
             <h3 className="mt-3 font-display text-2xl sm:text-3xl font-medium leading-tight text-ink">
@@ -87,10 +87,10 @@ export function ContextSpreadSection() {
             <div className="mt-7">
               <Link
                 to={commercial.route}
-                className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
+                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white"
               >
                 <span>Commercial &amp; Light Industrial</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
           </div>

@@ -40,17 +40,17 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-50 transition-colors duration-300',
+        'fixed inset-x-0 top-0 z-50',
         overDarkHero
-          ? 'bg-transparent text-limestone'
-          : 'border-b border-hairline/80 bg-limestone/92 text-ink backdrop-blur-md'
+          ? 'border-b border-white/10 bg-navy-deep/90 text-limestone backdrop-blur-md'
+          : 'border-b border-hairline bg-limestone/95 text-ink shadow-sm backdrop-blur-md'
       )}
     >
-      <div className="mx-auto flex h-[4.5rem] max-w-[1380px] items-center justify-between gap-4 px-5 sm:px-8">
+      <div className="mx-auto flex h-[4.5rem] max-w-[1380px] items-center justify-between gap-6 px-5 sm:px-8">
         <Link
           to="/"
           aria-label="Stardell Electrical — Home"
-          className="rounded-full py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action"
+          className="rounded-full py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
         >
           <StardellLogo
             variant={overDarkHero ? 'light' : 'dark'}
@@ -58,71 +58,53 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
           />
         </Link>
 
-        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-7">
+        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-8">
           {PRIMARY_NAV.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
                 cn(
-                  'relative text-sm font-medium transition-colors py-1',
+                  'relative text-sm font-medium transition-colors py-1.5',
                   overDarkHero
                     ? isActive
-                      ? 'text-signal-bright'
-                      : 'text-limestone/82 hover:text-white'
+                      ? 'text-gold'
+                      : 'text-limestone/80 hover:text-white'
                     : isActive
-                      ? 'text-signal'
+                      ? 'text-gold-text'
                       : 'text-ink/80 hover:text-ink'
                 )
               }
             >
-              {item.label}
+              {({ isActive }) => (
+                <>
+                  <span>{item.label}</span>
+                  {isActive && (
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        'absolute inset-x-0 -bottom-0.5 h-[2px] rounded-full',
+                        overDarkHero ? 'bg-gold' : 'bg-gold'
+                      )}
+                    />
+                  )}
+                </>
+              )}
             </NavLink>
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-4">
-          <a
-            href={SITE_INFO.phoneHref}
-            className={cn(
-              'inline-flex items-center gap-2 whitespace-nowrap font-mono text-[0.8125rem] font-medium transition-colors rounded-full px-3 py-2',
-              overDarkHero
-                ? 'text-limestone/85 hover:text-white hover:bg-white/10'
-                : 'text-ink/85 hover:text-action hover:bg-stone/70'
-            )}
-          >
-            <Phone className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span>{SITE_INFO.phoneDisplay}</span>
-          </a>
-
+        <div className="hidden lg:flex items-center">
           <Link
             to="/quote"
-            className={cn(
-              'inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium whitespace-nowrap transition-all duration-200',
-              overDarkHero
-                ? 'bg-signal-bright text-navy hover:bg-signal-bright-hover shadow-elevated'
-                : 'bg-signal text-white hover:bg-signal-hover shadow-elevated'
-            )}
+            className="btn-tactile group inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-sm font-medium text-navy hover:bg-gold-hover shadow-[0_8px_22px_-8px_rgba(240,180,24,0.5)] whitespace-nowrap"
           >
             <span>Request a Quotation</span>
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
-          <a
-            href={SITE_INFO.phoneHref}
-            aria-label={`Call ${SITE_INFO.phoneDisplay}`}
-            className={cn(
-              'inline-flex h-10 w-10 items-center justify-center rounded-full border transition-colors',
-              overDarkHero
-                ? 'border-white/25 bg-white/10 text-limestone'
-                : 'border-hairline bg-white/75 text-ink'
-            )}
-          >
-            <Phone className="h-4 w-4" aria-hidden="true" />
-          </a>
-
           <button
             type="button"
             aria-expanded={drawerOpen}
@@ -133,7 +115,7 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
               'inline-flex h-10 w-10 items-center justify-center rounded-full border transition-colors',
               overDarkHero
                 ? 'border-white/25 bg-white/10 text-limestone'
-                : 'border-hairline bg-white/75 text-ink'
+                : 'border-hairline bg-white text-ink'
             )}
           >
             {drawerOpen ? (
@@ -189,14 +171,14 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
           <div className="mt-6 flex flex-col gap-3 border-t border-hairline pt-6">
             <Link
               to="/quote"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-signal px-6 text-sm font-medium text-white"
+              className="btn-tactile group inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
             >
               <span>Request a Quotation</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
             </Link>
             <a
               href={SITE_INFO.phoneHref}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-hairline bg-white px-6 font-mono text-sm font-medium text-ink"
+              className="btn-tactile inline-flex h-11 items-center justify-center gap-2 rounded-full border border-hairline bg-white px-6 font-mono text-sm font-medium text-ink"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               <span>Call {SITE_INFO.phoneDisplay}</span>

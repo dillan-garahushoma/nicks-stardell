@@ -10,7 +10,7 @@ export function QuotePage() {
       <section className="bg-limestone pt-24 pb-16 sm:pt-28 sm:pb-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="max-w-2xl mb-8">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
               Guided Quotation Flow
             </p>
             <h1 className="mt-2 font-display text-[clamp(1.9rem,3.3vw,2.75rem)] font-medium leading-[1.08] text-ink">

@@ -79,7 +79,7 @@ export function CustomerIntentSection() {
                     aria-checked={active}
                     onClick={() => setSelectedId(service.id)}
                     className={cn(
-                      'group flex w-full items-center justify-between gap-4 py-4 sm:py-5 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
+                      'group flex w-full items-center justify-between gap-4 py-4 sm:py-5 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-text',
                       active ? 'text-ink' : 'text-ink-muted hover:text-ink'
                     )}
                   >
@@ -88,8 +88,8 @@ export function CustomerIntentSection() {
                         className={cn(
                           'flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-colors',
                           active
-                            ? 'border-signal bg-signal text-white'
-                            : 'border-hairline bg-white/60 text-ink-muted group-hover:border-ink/35'
+                            ? 'border-gold bg-gold text-navy'
+                            : 'border-hairline bg-white/60 text-ink-muted group-hover:border-ink/40'
                         )}
                       >
                         <Icon className="h-4 w-4" aria-hidden="true" />
@@ -111,7 +111,7 @@ export function CustomerIntentSection() {
                       className={cn(
                         'h-4 w-4 shrink-0 transition-transform duration-200',
                         active
-                          ? 'translate-x-0 text-signal'
+                          ? 'translate-x-0 text-gold-text'
                           : '-translate-x-1 text-ink-muted/40 group-hover:translate-x-0 group-hover:text-ink'
                       )}
                     />
@@ -135,7 +135,7 @@ export function CustomerIntentSection() {
               </div>
 
               <div className="mt-6 lg:pl-1">
-                <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
+                <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
                   {activeService.title}
                 </p>
                 <h3 className="mt-1.5 font-display text-xl sm:text-2xl font-medium leading-tight text-ink">
@@ -146,7 +146,7 @@ export function CustomerIntentSection() {
                 </p>
 
                 {activeService.id === 'solar-backup' && (
-                  <p className="mt-3.5 border-l-2 border-signal pl-3.5 text-sm font-medium text-ink">
+                  <p className="mt-3.5 border-l-2 border-gold pl-3.5 text-sm font-medium text-ink">
                     {SITE_INFO.solarPolicy}
                   </p>
                 )}
@@ -156,31 +156,31 @@ export function CustomerIntentSection() {
                     <>
                       <a
                         href={SITE_INFO.phoneHref}
-                        className="inline-flex h-11 items-center gap-2.5 rounded-full bg-signal px-6 text-sm font-medium text-white hover:bg-signal-hover transition-colors"
+                        className="btn-tactile inline-flex h-11 items-center gap-2.5 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
                       >
                         <Phone className="h-4 w-4" aria-hidden="true" />
                         <span>Call {SITE_INFO.phoneDisplay}</span>
                       </a>
                       <Link
                         to={activeService.route}
-                        className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/70 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
+                        className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white"
                       >
                         <span>Maintenance &amp; Fault Finding</span>
-                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                        <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                       </Link>
                     </>
                   ) : (
                     <>
                       <Link
                         to={activeService.route}
-                        className="inline-flex h-11 items-center gap-2 rounded-full bg-signal px-6 text-sm font-medium text-white hover:bg-signal-hover transition-colors"
+                        className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
                       >
                         <span>Explore {activeService.shortTitle}</span>
-                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                        <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                       </Link>
                       <Link
                         to={`/quote?service=${activeService.directQuotePreset}`}
-                        className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/70 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
+                        className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white"
                       >
                         <span>Scope a Quotation</span>
                       </Link>
