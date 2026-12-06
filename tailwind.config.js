@@ -23,6 +23,12 @@ export default {
           DEFAULT: '#0F4C81',
           hover: '#0A365C',
         },
+        signal: {
+          DEFAULT: '#C84E17',
+          hover: '#A83E0E',
+          bright: '#F27830',
+          'bright-hover': '#FF8942',
+        },
         cobalt: '#002EE6',
         hairline: '#D6D2C7',
       },

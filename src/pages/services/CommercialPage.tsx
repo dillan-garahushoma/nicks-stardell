@@ -26,25 +26,25 @@ export function CommercialPage() {
       heroTone="dark"
     >
       {/* Architectural Navy Commercial Hero */}
-      <section className="dark-surface relative overflow-hidden bg-navy pt-32 pb-20 text-limestone sm:pt-36 sm:pb-24">
+      <section className="dark-surface relative overflow-hidden bg-navy pt-24 pb-14 text-limestone sm:pt-28 sm:pb-16">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-limestone/65">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal-bright">
                 Commercial &amp; Light Industrial
               </p>
-              <h1 className="mt-3 font-display text-[clamp(2.2rem,4.3vw,3.75rem)] font-medium leading-[1.06] text-limestone">
+              <h1 className="mt-2 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-limestone">
                 {service.headline}
               </h1>
             </div>
             <div className="lg:col-span-5">
-              <p className="text-base leading-relaxed text-limestone/80">
+              <p className="text-sm sm:text-base leading-relaxed text-limestone/80">
                 {service.editorialIntro}
               </p>
             </div>
           </div>
 
-          <div className="mt-10 overflow-hidden mask-organic-b bg-navy-deep shadow-studio aspect-[16/9] max-h-[540px]">
+          <div className="mt-7 overflow-hidden mask-organic-b bg-navy-deep shadow-studio aspect-[16/9] max-h-[430px]">
             <ResponsivePicture
               asset={service.heroImage}
               priority
@@ -53,19 +53,19 @@ export function CommercialPage() {
             />
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3.5">
+          <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
               to="/quote?service=commercial"
-              className="glass-pill-solid inline-flex h-12 items-center gap-2 rounded-full px-7 text-sm font-medium"
+              className="inline-flex h-11 items-center gap-2 rounded-full bg-signal-bright px-6 text-sm font-medium text-navy hover:bg-signal-bright-hover transition-colors"
             >
               <span>Request Site Assessment</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <a
               href={SITE_INFO.phoneHref}
-              className="glass-pill inline-flex h-12 items-center gap-2 rounded-full px-6 font-mono text-sm font-medium"
+              className="glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-sm font-medium"
             >
-              <Phone className="h-4 w-4" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-signal-bright" aria-hidden="true" />
               <span>{SITE_INFO.phoneDisplay}</span>
             </a>
           </div>

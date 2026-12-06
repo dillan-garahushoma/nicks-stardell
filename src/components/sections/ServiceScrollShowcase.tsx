@@ -43,7 +43,7 @@ export function ServiceScrollShowcase() {
   return (
     <section
       aria-labelledby="services-showcase-heading"
-      className="dark-surface relative bg-navy text-limestone py-20 sm:py-28"
+      className="dark-surface relative bg-navy text-limestone py-16 sm:py-22"
     >
       {/* Top Organic Transition */}
       <div
@@ -60,7 +60,7 @@ export function ServiceScrollShowcase() {
           <div className="max-w-2xl">
             <h2
               id="services-showcase-heading"
-              className="font-display text-[clamp(2.1rem,4vw,3.4rem)] font-medium leading-[1.06] text-limestone"
+              className="font-display text-[clamp(1.9rem,3.3vw,2.85rem)] font-medium leading-[1.08] text-limestone"
             >
               Five electrical disciplines, treated with equal care.
             </h2>
@@ -128,7 +128,7 @@ export function ServiceScrollShowcase() {
                       ))}
                       <Link
                         to={service.route}
-                        className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-white hover:underline"
+                        className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-signal-bright hover:underline"
                       >
                         <span>View service</span>
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -176,7 +176,7 @@ export function ServiceScrollShowcase() {
                 </div>
                 <Link
                   to={activeService.route}
-                  className="glass-pill-solid inline-flex h-11 shrink-0 items-center gap-2 rounded-full px-5 text-sm font-medium"
+                  className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full bg-signal-bright px-5 text-sm font-medium text-navy hover:bg-signal-bright-hover transition-colors"
                 >
                   <span>Open Page</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

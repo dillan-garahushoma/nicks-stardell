@@ -50,8 +50,8 @@ export const WORKSHOP_MEDIA: ImageAsset = {
   webp: '/images/craftsmanship-workshop.webp',
   webpMd: '/images/craftsmanship-workshop-md.webp',
   jpg: '/images/craftsmanship-workshop.jpg',
-  alt: 'Architectural technical placeholder for electrical workmanship and field inspection photography',
-  isPlaceholder: true,
+  alt: 'Detailed interior view of an orderly electrical control enclosure and wiring terminals',
+  isPlaceholder: false,
 };
 
 export const SERVICE_FAMILIES: ServiceFamily[] = [
@@ -83,17 +83,16 @@ export const SERVICE_FAMILIES: ServiceFamily[] = [
         alt: 'Residential lighting and switch plate installation in warm limestone living space',
       },
       {
+        webp: '/images/detail-lighting.webp',
+        webpMd: '/images/detail-lighting-md.webp',
+        jpg: '/images/detail-lighting.jpg',
+        alt: 'Warm architectural lighting detail in a contemporary residence',
+      },
+      {
         webp: '/images/hero-hardware-desktop.webp',
         webpMd: '/images/hero-hardware-desktop-md.webp',
         jpg: '/images/hero-hardware-desktop.jpg',
         alt: 'Modern home distribution enclosure and backup hardware integration',
-      },
-      {
-        webp: '/images/service-maintenance.webp',
-        webpMd: '/images/service-maintenance-md.webp',
-        jpg: '/images/service-maintenance.jpg',
-        alt: 'Residential distribution board breaker testing placeholder',
-        isPlaceholder: true,
       },
     ],
     capabilities: [
@@ -178,22 +177,26 @@ export const SERVICE_FAMILIES: ServiceFamily[] = [
       webp: '/images/service-maintenance.webp',
       webpMd: '/images/service-maintenance-md.webp',
       jpg: '/images/service-maintenance.jpg',
-      alt: 'Architectural technical placeholder for electrical diagnostic multimeter and DIN-rail circuit breaker inspection',
-      isPlaceholder: true,
+      alt: 'Electrical fault finding and distribution panel diagnostics',
     },
     galleryScenes: [
       {
         webp: '/images/service-maintenance.webp',
         webpMd: '/images/service-maintenance-md.webp',
         jpg: '/images/service-maintenance.jpg',
-        alt: 'Diagnostic multimeter probe and circuit breaker inspection placeholder',
-        isPlaceholder: true,
+        alt: 'Electrical panel fault diagnostics and maintenance tooling',
       },
       {
-        webp: '/images/hero-hardware-desktop.webp',
-        webpMd: '/images/hero-hardware-desktop-md.webp',
-        jpg: '/images/hero-hardware-desktop.jpg',
-        alt: 'Modern distribution board enclosure and protective switchgear',
+        webp: '/images/detail-multimeter.webp',
+        webpMd: '/images/detail-multimeter-md.webp',
+        jpg: '/images/detail-multimeter.jpg',
+        alt: 'Digital multimeter circuit testing and fault isolation',
+      },
+      {
+        webp: '/images/service-solar-inverter.webp',
+        webpMd: '/images/service-solar-inverter-md.webp',
+        jpg: '/images/service-solar-inverter.jpg',
+        alt: 'DIN-rail circuit breaker panel inspection',
       },
     ],
     capabilities: [
@@ -225,23 +228,26 @@ export const SERVICE_FAMILIES: ServiceFamily[] = [
       webp: '/images/service-compliance.webp',
       webpMd: '/images/service-compliance-md.webp',
       jpg: '/images/service-compliance.jpg',
-      alt: 'Architectural technical placeholder for electrical compliance testing, copper earthing, and surge protection',
-      isPlaceholder: true,
+      alt: 'Electrical compliance inspection and safety testing',
     },
     galleryScenes: [
       {
         webp: '/images/service-compliance.webp',
         webpMd: '/images/service-compliance-md.webp',
         jpg: '/images/service-compliance.jpg',
-        alt: 'Compliance testing, earthing conductor, and surge arrestor schematic placeholder',
-        isPlaceholder: true,
+        alt: 'Electrical compliance inspection and testing verification',
+      },
+      {
+        webp: '/images/detail-multimeter.webp',
+        webpMd: '/images/detail-multimeter-md.webp',
+        jpg: '/images/detail-multimeter.jpg',
+        alt: 'Precision test instrument measuring continuity and protection',
       },
       {
         webp: '/images/craftsmanship-workshop.webp',
         webpMd: '/images/craftsmanship-workshop-md.webp',
         jpg: '/images/craftsmanship-workshop.jpg',
-        alt: 'Copper earth connection and field testing placeholder',
-        isPlaceholder: true,
+        alt: 'Orderly distribution enclosure terminals and earth conductors',
       },
     ],
     capabilities: [
@@ -270,26 +276,23 @@ export const SERVICE_FAMILIES: ServiceFamily[] = [
     intentSubtext:
       'Brand-new solar installations, inverter and battery integration, or generator changeover setups.',
     heroImage: {
-      webp: '/images/service-solar-inverter.webp',
-      webpMd: '/images/service-solar-inverter-md.webp',
-      jpg: '/images/service-solar-inverter.jpg',
-      alt: 'Architectural technical placeholder for brand-new wall-mounted hybrid solar inverter, lithium battery, and isolator conduit',
-      isPlaceholder: true,
+      webp: '/images/service-solar-rooftop.webp',
+      webpMd: '/images/service-solar-rooftop-md.webp',
+      jpg: '/images/service-solar-rooftop.jpg',
+      alt: 'Flush-mounted monocrystalline rooftop solar installation on residential property',
     },
     galleryScenes: [
-      {
-        webp: '/images/service-solar-inverter.webp',
-        webpMd: '/images/service-solar-inverter-md.webp',
-        jpg: '/images/service-solar-inverter.jpg',
-        alt: 'Brand-new wall-mounted inverter and battery hardware placeholder',
-        isPlaceholder: true,
-      },
       {
         webp: '/images/service-solar-rooftop.webp',
         webpMd: '/images/service-solar-rooftop-md.webp',
         jpg: '/images/service-solar-rooftop.jpg',
-        alt: 'Flush-mounted rooftop solar array architectural placeholder',
-        isPlaceholder: true,
+        alt: 'Flush-mounted rooftop solar array installation',
+      },
+      {
+        webp: '/images/service-solar-inverter.webp',
+        webpMd: '/images/service-solar-inverter-md.webp',
+        jpg: '/images/service-solar-inverter.jpg',
+        alt: 'DIN-rail circuit breaker and essential-circuit backup integration',
       },
       {
         webp: '/images/hero-hardware-desktop.webp',

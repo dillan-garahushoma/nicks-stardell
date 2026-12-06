@@ -405,9 +405,9 @@ export function QuotationWizard() {
                   className={cn(
                     'h-2 rounded-full transition-all',
                     idx === stageIndex
-                      ? 'w-6 bg-action'
+                      ? 'w-6 bg-signal'
                       : idx < stageIndex
-                        ? 'w-2 bg-action/50'
+                        ? 'w-2 bg-navy/60'
                         : 'w-2 bg-hairline'
                   )}
                 />
@@ -449,9 +449,9 @@ export function QuotationWizard() {
                         setScopeSelection([]);
                       }}
                       className={cn(
-                        'flex flex-col items-start gap-3 rounded-2xl border p-5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
+                        'flex flex-col items-start gap-3 rounded-2xl border p-5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal',
                         active
-                          ? 'border-action bg-limestone ring-1 ring-action'
+                          ? 'border-signal bg-limestone ring-1 ring-signal'
                           : 'border-hairline bg-white hover:border-ink/35'
                       )}
                     >
@@ -459,7 +459,7 @@ export function QuotationWizard() {
                         className={cn(
                           'flex h-10 w-10 items-center justify-center rounded-full border',
                           active
-                            ? 'border-action bg-action text-limestone'
+                            ? 'border-signal bg-signal text-white'
                             : 'border-hairline bg-limestone text-ink'
                         )}
                       >
@@ -1028,7 +1028,7 @@ export function QuotationWizard() {
                 key="wizard-continue"
                 type="button"
                 onClick={handleNext}
-                className="inline-flex h-12 items-center gap-2 rounded-full bg-action px-7 text-sm font-medium text-limestone hover:bg-action-hover transition-colors"
+                className="inline-flex h-11 items-center gap-2 rounded-full bg-signal px-7 text-sm font-medium text-white hover:bg-signal-hover transition-colors"
               >
                 <span>Continue</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -1038,7 +1038,7 @@ export function QuotationWizard() {
                 key="wizard-submit"
                 type="submit"
                 disabled={isSubmitting}
-                className="inline-flex h-12 items-center gap-2 rounded-full bg-action px-8 text-sm font-medium text-limestone hover:bg-action-hover disabled:opacity-60 transition-colors"
+                className="inline-flex h-11 items-center gap-2 rounded-full bg-signal px-8 text-sm font-medium text-white hover:bg-signal-hover disabled:opacity-60 transition-colors"
               >
                 <span>{isSubmitting ? 'Sending Enquiry…' : 'Submit Enquiry'}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

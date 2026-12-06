@@ -68,10 +68,10 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
                   'relative text-sm font-medium transition-colors py-1',
                   overDarkHero
                     ? isActive
-                      ? 'text-white'
-                      : 'text-limestone/80 hover:text-white'
+                      ? 'text-signal-bright'
+                      : 'text-limestone/82 hover:text-white'
                     : isActive
-                      ? 'text-action'
+                      ? 'text-signal'
                       : 'text-ink/80 hover:text-ink'
                 )
               }
@@ -100,8 +100,8 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
             className={cn(
               'inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium whitespace-nowrap transition-all duration-200',
               overDarkHero
-                ? 'glass-pill text-limestone hover:bg-white/20'
-                : 'bg-action text-limestone hover:bg-action-hover shadow-elevated'
+                ? 'bg-signal-bright text-navy hover:bg-signal-bright-hover shadow-elevated'
+                : 'bg-signal text-white hover:bg-signal-hover shadow-elevated'
             )}
           >
             <span>Request a Quotation</span>
@@ -189,7 +189,7 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
           <div className="mt-6 flex flex-col gap-3 border-t border-hairline pt-6">
             <Link
               to="/quote"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-signal px-6 text-sm font-medium text-white"
             >
               <span>Request a Quotation</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

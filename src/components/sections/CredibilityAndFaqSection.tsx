@@ -126,26 +126,30 @@ export function FinalEnquirySection() {
   return (
     <section
       aria-labelledby="final-enquiry-heading"
-      className="bg-stone py-20 sm:py-24"
+      className="bg-stone py-12 sm:py-16"
     >
       <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-        <div className="dark-surface relative overflow-hidden rounded-[2.5rem] bg-navy px-7 py-14 text-limestone shadow-studio sm:px-14 sm:py-20">
-          <div className="relative z-10 max-w-2xl">
-            <h2
-              id="final-enquiry-heading"
-              className="font-display text-[clamp(2rem,4vw,3.4rem)] font-medium leading-[1.06] text-limestone"
-            >
-              Let’s talk about the electrical work you need.
-            </h2>
-            <p className="mt-4 text-base sm:text-lg leading-relaxed text-limestone/78">
-              Start an online scope request in a few guided steps, or speak with our office directly
-              about a residential, commercial, compliance, or backup-power requirement.
-            </p>
+        <div className="dark-surface relative overflow-hidden rounded-[2rem] bg-navy px-7 py-9 text-limestone shadow-elevated sm:px-11 sm:py-11">
+          <div className="relative z-10 grid grid-cols-1 gap-7 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-7">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal-bright">
+                Ready when you are
+              </p>
+              <h2
+                id="final-enquiry-heading"
+                className="mt-2 font-display text-2xl sm:text-[2.125rem] font-medium leading-[1.12] text-limestone"
+              >
+                Let’s talk about the electrical work you need.
+              </h2>
+              <p className="mt-2.5 max-w-xl text-sm sm:text-[0.9375rem] leading-relaxed text-limestone/75">
+                Start an online scope request in a few guided steps, or reach our office directly.
+              </p>
+            </div>
 
-            <div className="mt-9 flex flex-wrap items-center gap-3.5">
+            <div className="lg:col-span-5 flex flex-wrap items-center gap-3 lg:justify-end">
               <Link
                 to="/quote"
-                className="glass-pill-solid inline-flex h-12 items-center gap-2.5 rounded-full px-7 text-sm sm:text-[0.9375rem] font-medium"
+                className="inline-flex h-11 items-center gap-2 rounded-full bg-signal-bright px-6 text-sm font-medium text-navy hover:bg-signal-bright-hover transition-colors"
               >
                 <span>Request a Quotation</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -153,30 +157,25 @@ export function FinalEnquirySection() {
 
               <a
                 href={SITE_INFO.phoneHref}
-                className="glass-pill inline-flex h-12 items-center gap-2.5 rounded-full px-6 font-mono text-sm font-medium"
+                className="glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-xs sm:text-sm font-medium"
               >
-                <Phone className="h-4 w-4" aria-hidden="true" />
+                <Phone className="h-3.5 w-3.5 text-signal-bright" aria-hidden="true" />
                 <span>{SITE_INFO.phoneDisplay}</span>
               </a>
 
               <a
                 href={SITE_INFO.emailHref}
-                className="inline-flex h-12 items-center gap-2 rounded-full px-5 text-sm font-medium text-limestone/85 hover:text-white transition-colors"
+                className="inline-flex h-11 items-center gap-2 rounded-full px-4 text-xs sm:text-sm font-medium text-limestone/82 hover:text-white transition-colors"
               >
-                <Mail className="h-4 w-4" aria-hidden="true" />
+                <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{SITE_INFO.email}</span>
               </a>
             </div>
           </div>
 
-          {/* Subtle architectural circle ornament */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-white/10"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-10 -bottom-28 h-64 w-64 rounded-full border border-white/8"
+            className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border border-white/10"
           />
         </div>
       </div>

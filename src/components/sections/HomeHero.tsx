@@ -7,7 +7,7 @@ export function HomeHero() {
   return (
     <section
       aria-label="Stardell Electrical Introduction"
-      className="dark-surface relative min-h-[min(92svh,860px)] overflow-hidden bg-navy-deep text-limestone flex flex-col justify-between pt-24 pb-16 sm:pt-28 sm:pb-20 lg:pt-32 lg:pb-24"
+      className="dark-surface relative min-h-[min(86svh,740px)] overflow-hidden bg-navy-deep text-limestone flex flex-col justify-between pt-24 pb-14 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-20"
     >
       {/* Desktop Studio Product Campaign Composition */}
       <div className="pointer-events-none absolute inset-0 hidden md:block">
@@ -62,20 +62,23 @@ export function HomeHero() {
 
       {/* Editorial Negative-Space Content */}
       <div className="relative z-10 mx-auto w-full max-w-[1380px] px-5 sm:px-8 my-auto">
-        <div className="max-w-[38rem] lg:max-w-[42rem]">
-          <h1 className="font-display text-[clamp(2.45rem,5.4vw,4.5rem)] font-medium leading-[1.03] tracking-[-0.03em] text-limestone">
+        <div className="max-w-[33rem] lg:max-w-[36rem]">
+          <p className="font-sans text-xs font-medium uppercase tracking-[0.18em] text-signal-bright">
+            Queensburgh &amp; KZN Electrical Contractors
+          </p>
+          <h1 className="mt-3 font-display text-[clamp(2.15rem,4.3vw,3.6rem)] font-medium leading-[1.06] tracking-[-0.025em] text-limestone">
             Electrical expertise for the places you live and work.
           </h1>
 
-          <p className="mt-6 max-w-[33rem] text-base sm:text-[1.09375rem] leading-relaxed text-limestone/82">
+          <p className="mt-5 max-w-[30rem] text-sm sm:text-base leading-relaxed text-limestone/80">
             Residential and commercial electrical installations, maintenance, compliance and
             backup-power services.
           </p>
 
-          <div className="mt-9 flex flex-wrap items-center gap-3.5">
+          <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
               to="/services"
-              className="glass-pill-solid inline-flex h-12 items-center gap-3 rounded-full px-7 text-sm sm:text-[0.9375rem] font-medium"
+              className="inline-flex h-11 items-center gap-2.5 rounded-full bg-signal-bright px-6 text-sm font-medium text-navy hover:bg-signal-bright-hover shadow-elevated transition-colors"
             >
               <span>Explore Services</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -83,22 +86,22 @@ export function HomeHero() {
 
             <Link
               to="/quote"
-              className="glass-pill inline-flex h-12 items-center gap-3 rounded-full px-7 text-sm sm:text-[0.9375rem] font-medium"
+              className="glass-pill inline-flex h-11 items-center gap-2.5 rounded-full px-6 text-sm font-medium"
             >
               <span>Request a Quotation</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
 
-          <div className="mt-10 inline-flex flex-wrap items-center gap-x-5 gap-y-2 rounded-full bg-navy-deep/65 px-4 py-2 text-xs sm:text-sm text-limestone/85 backdrop-blur-sm border border-white/10">
+          <div className="mt-8 inline-flex flex-wrap items-center gap-x-4 gap-y-1.5 rounded-full bg-navy-deep/70 px-4 py-1.5 text-xs text-limestone/82 backdrop-blur-sm border border-white/10">
             <a
               href={SITE_INFO.phoneHref}
-              className="inline-flex items-center gap-2 font-mono text-limestone hover:text-white transition-colors"
+              className="inline-flex items-center gap-2 font-mono text-limestone hover:text-signal-bright transition-colors"
             >
-              <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Direct office line: {SITE_INFO.phoneDisplay}</span>
+              <Phone className="h-3.5 w-3.5 text-signal-bright" aria-hidden="true" />
+              <span>{SITE_INFO.phoneDisplay}</span>
             </a>
-            <span aria-hidden="true" className="hidden sm:inline text-limestone/35">
+            <span aria-hidden="true" className="hidden sm:inline text-limestone/30">
               •
             </span>
             <span>{SITE_INFO.baseLocality}</span>

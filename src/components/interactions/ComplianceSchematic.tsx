@@ -69,11 +69,11 @@ export function ComplianceSchematic() {
         </text>
 
         {/* RCD / Earth Leakage Block */}
-        <rect x="240" y="114" width="112" height="54" rx="10" stroke="#93C5FD" strokeWidth="1.5" fill="rgba(15,76,129,0.28)" />
+        <rect x="240" y="114" width="112" height="54" rx="10" stroke="#F27830" strokeWidth="1.5" fill="rgba(242,120,48,0.12)" />
         <text x="296" y="139" textAnchor="middle" fill="#F6F5F1" fontSize="11" fontFamily="JetBrains Mono, monospace">
           RCD TEST
         </text>
-        <text x="296" y="155" textAnchor="middle" fill="rgba(246,245,241,0.68)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
+        <text x="296" y="155" textAnchor="middle" fill="rgba(246,245,241,0.72)" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
           TRIP / CONTINUITY
         </text>
 

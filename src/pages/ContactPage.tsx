@@ -57,24 +57,24 @@ export function ContactPage() {
       title="Contact Stardell Electrical"
       description="Contact Stardell Electrical directly on 031 464 5099 or info@stardell.co.za, or start a guided quotation enquiry."
     >
-      <section className="bg-limestone pt-32 pb-24 sm:pt-36">
+      <section className="bg-limestone pt-24 pb-16 sm:pt-28 sm:pb-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
                 Direct Contact
               </p>
-              <h1 className="mt-3 font-display text-[clamp(2.25rem,4.4vw,3.85rem)] font-medium leading-[1.05] text-ink">
+              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
                 Speak with Stardell Electrical.
               </h1>
-              <p className="mt-5 text-base leading-relaxed text-ink-muted">
+              <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-muted">
                 Call our office directly for electrical faults or straightforward enquiries, or use
                 our guided quotation experience for detailed installation scoping.
               </p>
 
-              <div className="mt-9 divide-y divide-hairline border-t border-b border-hairline">
-                <div className="py-5 flex items-start gap-4">
-                  <Phone className="mt-1 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
+              <div className="mt-7 divide-y divide-hairline border-t border-b border-hairline">
+                <div className="py-4 flex items-start gap-4">
+                  <Phone className="mt-1 h-5 w-5 shrink-0 text-signal" aria-hidden="true" />
                   <div>
                     <p className="text-xs uppercase tracking-wider text-ink-muted">Telephone</p>
                     <a

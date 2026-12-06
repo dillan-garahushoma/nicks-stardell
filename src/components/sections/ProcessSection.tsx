@@ -26,14 +26,14 @@ export function ProcessSection() {
   return (
     <section
       aria-labelledby="process-heading"
-      className="bg-stone py-20 sm:py-28"
+      className="bg-stone py-16 sm:py-20"
     >
       <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
         <RevealOnScroll>
           <div className="max-w-2xl">
             <h2
               id="process-heading"
-              className="font-display text-[clamp(2rem,3.5vw,3.1rem)] font-medium leading-[1.08] text-ink"
+              className="font-display text-[clamp(1.85rem,3.1vw,2.7rem)] font-medium leading-[1.08] text-ink"
             >
               Know how the work progresses before anything begins.
             </h2>

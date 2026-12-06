@@ -56,40 +56,40 @@ export function MaintenancePage() {
       description="Electrical fault finding, tripping circuit diagnosis, distribution board upgrades and repairs, and safe component replacements."
     >
       {/* Direct Problem-Resolution Header */}
-      <section className="bg-limestone pt-32 pb-16 sm:pt-36 sm:pb-24">
+      <section className="bg-limestone pt-24 pb-12 sm:pt-28 sm:pb-16">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div className="lg:col-span-6">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
                 Maintenance &amp; Fault Finding
               </p>
-              <h1 className="mt-3 font-display text-[clamp(2.2rem,4.3vw,3.75rem)] font-medium leading-[1.06] text-ink">
+              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
                 {service.headline}
               </h1>
-              <p className="mt-5 text-base sm:text-[1.0625rem] leading-relaxed text-ink-muted">
+              <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-muted">
                 {service.editorialIntro}
               </p>
 
               {/* Safety First Callout */}
-              <div className="mt-6 flex items-start gap-3.5 rounded-2xl border border-hairline bg-stone/80 p-4 text-sm text-ink">
-                <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
+              <div className="mt-5 flex items-start gap-3.5 rounded-2xl border border-signal/25 bg-white/80 p-4 text-sm text-ink">
+                <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-signal" aria-hidden="true" />
                 <div>
                   <p className="font-medium">Safety guidance</p>
                   <p className="mt-1 text-ink-muted">{SITE_INFO.safetyNote}</p>
                 </div>
               </div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3.5">
+              <div className="mt-7 flex flex-wrap items-center gap-3">
                 <a
                   href={SITE_INFO.phoneHref}
-                  className="inline-flex h-12 items-center gap-2.5 rounded-full bg-action px-7 font-mono text-sm font-medium text-limestone hover:bg-action-hover transition-colors"
+                  className="inline-flex h-11 items-center gap-2.5 rounded-full bg-signal px-6 font-mono text-sm font-medium text-white hover:bg-signal-hover transition-colors"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   <span>Call {SITE_INFO.phoneDisplay}</span>
                 </a>
                 <Link
                   to="/quote?service=maintenance"
-                  className="inline-flex h-12 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
+                  className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
                 >
                   <span>Log a Fault Enquiry</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

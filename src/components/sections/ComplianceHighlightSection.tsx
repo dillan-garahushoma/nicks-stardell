@@ -7,17 +7,17 @@ export function ComplianceHighlightSection() {
   return (
     <section
       aria-labelledby="compliance-home-heading"
-      className="dark-surface relative bg-navy text-limestone py-20 sm:py-28"
+      className="dark-surface relative bg-navy text-limestone py-16 sm:py-20"
     >
       <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-        <RevealOnScroll className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
+        <RevealOnScroll className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="lg:col-span-5">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-limestone/65">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal-bright">
               Compliance &amp; Protection
             </p>
             <h2
               id="compliance-home-heading"
-              className="mt-3 font-display text-[clamp(2rem,3.5vw,3.1rem)] font-medium leading-[1.08] text-limestone"
+              className="mt-2.5 font-display text-[clamp(1.85rem,3.1vw,2.7rem)] font-medium leading-[1.08] text-limestone"
             >
               Inspection, testing, earthing, and lightning protection.
             </h2>

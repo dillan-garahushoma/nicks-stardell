@@ -30,45 +30,33 @@ export function ServicesOverviewPage() {
       title="Electrical Services | Stardell Electrical"
       description="Explore Stardell Electrical's five core disciplines: Residential, Commercial & Light Industrial, Maintenance & Fault Finding, Compliance & Electrical Protection, and Solar & Backup Power."
     >
-      {/* Editorial Header */}
-      <section className="bg-limestone pt-32 pb-16 sm:pt-36 sm:pb-20">
+      {/* Compact Editorial Hero + Immediate Interactive Morph Stage */}
+      <section className="bg-limestone pt-24 pb-10 sm:pt-28 sm:pb-12">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-8">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
-                Service Capabilities
-              </p>
-              <h1 className="mt-3 font-display text-[clamp(2.35rem,4.8vw,4.15rem)] font-medium leading-[1.04] text-ink">
-                Five electrical disciplines built around how properties actually run.
-              </h1>
-            </div>
-            <div className="lg:col-span-4">
-              <p className="text-base leading-relaxed text-ink-muted">
-                From everyday residential wiring and nuisance fault diagnostics to three-phase
-                business maintenance, CoC compliance, and brand-new solar integration.
-              </p>
-            </div>
+          <div className="max-w-3xl">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
+              Service Capabilities
+            </p>
+            <h1 className="mt-2 font-display text-[clamp(1.95rem,3.3vw,2.85rem)] font-medium leading-[1.08] text-ink">
+              Five electrical disciplines built around how properties actually run.
+            </h1>
+            <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed text-ink-muted">
+              Select any discipline below, then hover, focus, or tap the visual stage to inspect
+              service scope and project scenes.
+            </p>
           </div>
         </div>
       </section>
 
       {/* Interactive Morphing Stage (Adapted ReadingMorphCard) */}
-      <section aria-label="Interactive Service Explorer" className="bg-stone py-16 sm:py-24">
+      <section aria-label="Interactive Service Explorer" className="bg-stone py-10 sm:py-14">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div className="lg:col-span-5">
-              <h2 className="font-display text-2xl sm:text-3xl font-medium leading-tight text-ink">
-                Select a discipline to inspect its scope and visual scenes.
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-                Hover, focus, or tap the stage to switch between full-bleed atmospheric view and
-                detailed inspection mode with scene controls.
-              </p>
-
               <div
                 role="tablist"
                 aria-label="Service disciplines"
-                className="mt-7 flex flex-col divide-y divide-hairline border-t border-b border-hairline"
+                className="flex flex-col divide-y divide-hairline border-t border-b border-hairline"
               >
                 {SERVICE_FAMILIES.map((service) => {
                   const selected = service.id === selectedId;
@@ -80,14 +68,14 @@ export function ServicesOverviewPage() {
                       aria-selected={selected}
                       onClick={() => setSelectedId(service.id)}
                       className={cn(
-                        'flex items-center justify-between gap-4 py-4 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
+                        'flex items-center justify-between gap-4 py-3.5 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal',
                         selected ? 'text-ink' : 'text-ink-muted hover:text-ink'
                       )}
                     >
                       <span
                         className={cn(
-                          'font-display text-lg sm:text-xl transition-colors',
-                          selected ? 'font-medium text-action' : 'font-normal'
+                          'font-display text-base sm:text-lg transition-colors',
+                          selected ? 'font-medium text-signal' : 'font-normal'
                         )}
                       >
                         {service.title}
@@ -95,7 +83,7 @@ export function ServicesOverviewPage() {
                       <span
                         className={cn(
                           'h-2.5 w-2.5 rounded-full transition-colors',
-                          selected ? 'bg-action' : 'bg-hairline'
+                          selected ? 'bg-signal' : 'bg-hairline'
                         )}
                         aria-hidden="true"
                       />
@@ -104,10 +92,10 @@ export function ServicesOverviewPage() {
                 })}
               </div>
 
-              <div className="mt-7 flex flex-wrap gap-3">
+              <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   to={activeService.route}
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover transition-colors"
+                  className="inline-flex h-11 items-center gap-2 rounded-full bg-signal px-6 text-sm font-medium text-white hover:bg-signal-hover transition-colors"
                 >
                   <span>Open {activeService.shortTitle} Page</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -131,7 +119,7 @@ export function ServicesOverviewPage() {
                 actionLabel={`View ${activeService.shortTitle}`}
                 onAction={() => navigate(activeService.route)}
                 width="100%"
-                height="clamp(470px, 60vh, 550px)"
+                height="clamp(430px, 56vh, 510px)"
               />
             </div>
           </div>
@@ -139,7 +127,7 @@ export function ServicesOverviewPage() {
       </section>
 
       {/* Complete Architectural Service Directory (Hairline Editorial Rows, No Card Grid) */}
-      <section aria-labelledby="directory-heading" className="bg-limestone py-20 sm:py-28">
+      <section aria-labelledby="directory-heading" className="bg-limestone py-14 sm:py-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="max-w-2xl">
             <h2

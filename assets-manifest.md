@@ -1,11 +1,8 @@
-# Stardell Electrical — Asset Generation & Provenance Manifest
+# Stardell Electrical — Asset Generation, Existing Assets & Next-Session Handoff Manifest
 
 **Last Updated:** 2026-12-06  
 **Branch:** `redesign/stardell-brand-experience`  
-**Brand & Imagery Rules:**
-- Every asset in `public/brand/` and `public/images/` is self-hosted locally (zero external third-party hotlinks).
-- Completed Gemini assets are illustrative/representative studio visuals and must **not** be represented as completed Stardell projects or actual Stardell staff.
-- Assets that hit the Gemini image-generation quota limit (`RESOURCE_EXHAUSTED` HTTP 429) have structured, aspect-ratio-matched architectural schematic placeholders in `public/images/` using the exact production filenames so final assets can be dropped in directly without code edits.
+**Important Rule:** Every asset in `public/brand/` and `public/images/` is self-hosted locally (zero external third-party hotlinks). Both Gemini-generated studio visuals and existing licensed repository stock photographs (`design-research/prototypes/assets/images/`) are representative service imagery only and must **not** be labelled as completed Stardell projects or real employees.
 
 ---
 
@@ -17,23 +14,63 @@
 | Primary Horizontal Logo (Dark surface) | `public/brand/stardell-logo-primary-dark.svg` | Clean vector reconstruction of top-left exploration mark + typeset `STARDELL` / `ELECTRICAL` | Complete |
 | Primary Horizontal Logo (Light surface) | `public/brand/stardell-logo-primary-light.svg` | Clean vector reconstruction + typeset wordmark in `#0B1B2B` / `#4A5563` | Complete |
 | Primary Horizontal Logo (Monochrome) | `public/brand/stardell-logo-mono.svg` | Monochrome `#000000` vector reconstruction | Complete |
-| Standalone Emblem (Light ink) | `public/brand/stardell-emblem-light.svg` | Standalone `#F6F5F1` vector symbol (`100x100` viewBox) | Complete |
-| Standalone Emblem (Dark ink) | `public/brand/stardell-emblem-dark.svg` | Standalone `#0B1B2B` vector symbol (`100x100` viewBox) | Complete |
-| Standalone Emblem (Monochrome) | `public/brand/stardell-emblem-mono.svg` | Standalone `#000000` vector symbol (`100x100` viewBox) | Complete |
+| Standalone Emblem (Light / Dark / Mono) | `public/brand/stardell-emblem-{light,dark,mono}.svg` | Standalone vector symbol (`100x100` viewBox) | Complete |
 | Favicon | `public/favicon.svg` | Dark `#0B1B2B` rounded badge housing light vector emblem (`64x64`) | Complete |
 
 ---
 
-## 2. Website Visual Assets (`public/images/`)
+## 2. Completed Bespoke Gemini Visuals (`public/images/`)
 
-| Key / Intended Location | Filenames & Dimensions | Aspect Ratio | Status | Generation Prompt / Replacement Notes |
-|---|---|---|---|---|
-| **Homepage Hero (Desktop)** | `hero-hardware-desktop.webp` (`1600x900`), `hero-hardware-desktop-md.webp` (`960x540`), `hero-hardware-desktop.jpg` | `16:9` | **Complete (Gemini)** | *"Studio-quality architectural electrical hardware campaign photograph (wide 16:9): matte-white and brushed-anodized hybrid solar inverter, compact modular lithium backup battery unit, and flush-mounted modern electrical distribution board with dark steel conduit runs mounted right-center on a dark architectural charcoal-navy slate wall (#0B1B2B tone), leaving clean dark negative space left/upper-left for typography. Warm tungsten right rim light, no text, logos, watermarks, or people."* |
-| **Homepage Hero (Mobile)** | `hero-hardware-mobile.webp` (`900x1200`), `hero-hardware-mobile.jpg` | `3:4` | **Complete (Gemini)** | *"Vertical portrait studio architectural photograph of a sculptural wall-mounted hybrid inverter, stacked modular backup battery, and brushed steel distribution enclosure with tidy steel conduit mounted in the lower two-thirds against a calm #0B1B2B navy-slate wall, leaving clean uncluttered upper third for white headline typography. Warm architectural rim lighting, no text, logos, or watermarks."* |
-| **Residential Electrical** (Homepage & `/services/residential`) | `service-residential.webp` (`1400x1050`), `service-residential-md.webp` (`800x600`), `service-residential.jpg` | `4:3` | **Complete (Gemini)** | *"Warm 4:3 editorial architectural photograph of a contemporary South African residence at dusk: warm limestone plaster walls, timber accents, 3000K recessed LED downlights, cove illumination, and a brushed-metal 4-gang wall switch plate in sharp foreground-right focus; twilight garden through sliding glass doors. No text, logos, watermarks, or people."* |
-| **Commercial & Light-Industrial** (Homepage & `/services/commercial`) | `service-commercial.webp` (`1400x1050`), `service-commercial-md.webp` (`800x600`), `service-commercial.jpg` | `4:3` | **Complete (Gemini)** | *"Crisp 4:3 editorial photograph inside a modern commercial workshop with clerestory daylight and linear LED bay lighting: clean three-phase electrical distribution board, rotary isolator switch, metal trunking, and laser-straight galvanized steel conduit runs. No text, logos, brand names, or watermarks."* |
-| **Maintenance & Fault Finding** (Homepage & `/services/maintenance`) | `service-maintenance.webp` (`1200x900`), `service-maintenance-md.webp` (`800x600`), `service-maintenance.jpg` | `4:3` | **Awaiting Replacement (Placeholder)** — Gemini HTTP 429 quota exhausted | *"Close-up editorial diagnostic photograph (4:3 horizontal): calibrated digital multimeter test probe contacting a brass terminal inside a tidy modern DIN-rail electrical distribution board with clean colour-coded conductors and miniature circuit breakers. Shallow depth of field isolating probe tip and copper wiring, warm-neutral studio lighting, photorealistic commercial photography, no text, brand names, logos, or watermarks."* |
-| **Compliance & Electrical Protection** (Homepage & `/services/compliance`) | `service-compliance.webp` (`1200x900`), `service-compliance-md.webp` (`800x600`), `service-compliance.jpg` | `4:3` | **Awaiting Replacement (Placeholder)** — Gemini HTTP 429 quota exhausted | *"Technical editorial macro photograph (4:3 horizontal): professional electrical compliance testing and earthing protection detail showing clean copper earth bar conductors, DIN-rail surge protection module, and test leads inside an orderly modern distribution enclosure. Studio directional light, zero fabricated seals, certificates, logos, or text."* |
-| **Solar & Backup Power — Hardware** (Homepage, Services & `/services/solar-backup`) | `service-solar-inverter.webp` (`1200x900`), `service-solar-inverter-md.webp` (`800x600`), `service-solar-inverter.jpg` | `4:3` | **Awaiting Replacement (Placeholder)** — Gemini HTTP 429 quota exhausted | *"Clean studio architectural photograph (4:3 horizontal) of a brand-new modern wall-mounted hybrid solar inverter, sleek stacked lithium battery module, and tidy galvanized steel AC/DC isolator conduit mounted on a smooth matte warm stone wall (#EAE7DF tone). Diffused architectural daylight from upper left casting soft grounded shadows, minimalist industrial hardware aesthetic, strictly no text, logos, or manufacturer markings."* |
-| **Solar & Backup Power — Rooftop PV** (`/services/solar-backup` & Service Morph Carousel) | `service-solar-rooftop.webp` (`1200x900`), `service-solar-rooftop-md.webp` (`800x600`), `service-solar-rooftop.jpg` | `4:3` | **Awaiting Replacement (Placeholder)** — Gemini HTTP 429 quota exhausted | *"Architectural daylight photograph (4:3 horizontal) of a contemporary South African suburban home with warm plastered limestone walls, dark charcoal tiled roof, and flush-mounted brand-new monocrystalline solar PV array cleanly integrated into the roofline at golden hour. Natural foliage and realistic architectural proportion, zero text, logos, or watermarks."* |
-| **About & Contact — Craftsmanship** (`/about`, `/contact`, `/service-areas`) | `craftsmanship-workshop.webp` (`1200x900`), `craftsmanship-workshop-md.webp` (`800x600`), `craftsmanship-workshop.jpg` | `4:3` | **Awaiting Replacement (Placeholder)** — Gemini HTTP 429 quota exhausted | *"Over-the-shoulder documentary installation photograph (4:3 horizontal) of an unbranded electrical technician in clean navy workwear inspecting a copper earthing clamp and orderly galvanized conduit beside a masonry wall using calibrated hand tools in soft natural daylight. Candid focus on hands and precision workmanship, no posed portrait, no logos or text."* |
+| Visual Role | Production Files & Sizes | Aspect Ratio | Status |
+|---|---|---|---|
+| **Homepage Hero (Desktop)** | `public/images/hero-hardware-desktop.webp` (`1600×900`), `hero-hardware-desktop-md.webp` (`960×540`), `hero-hardware-desktop.jpg` | `16:9` | **Complete (Gemini)** |
+| **Homepage Hero (Mobile)** | `public/images/hero-hardware-mobile.webp` (`900×1200`), `hero-hardware-mobile.jpg` | `3:4` | **Complete (Gemini)** |
+| **Residential Electrical** (`/`, `/services`, `/services/residential`) | `public/images/service-residential.webp` (`1400×1050`), `service-residential-md.webp` (`800×600`), `service-residential.jpg` | `4:3` | **Complete (Gemini)** |
+| **Commercial & Light-Industrial** (`/`, `/services`, `/services/commercial`) | `public/images/service-commercial.webp` (`1400×1050`), `service-commercial-md.webp` (`800×600`), `service-commercial.jpg` | `4:3` | **Complete (Gemini)** |
+
+---
+
+## 3. Next-Session Handoff: Visuals Currently Bridged by Existing Repository Photos (Awaiting Custom Gemini Generation)
+
+Because the image-generation model quota returned `HTTP 429 RESOURCE_EXHAUSTED` mid-session, the 5 remaining bespoke visual slots (plus 2 supporting gallery detail shots) are currently powered by the **existing licensed electrical photographs in `design-research/prototypes/assets/images/`**, optimized into `public/images/`.
+
+**To complete the custom Gemini visual library in the next session:** generate each visual below using its prompt, convert/save over the exact target filenames in `public/images/` (`1200×900` `.webp`, `800×600` `-md.webp`, and `1200×900` `.jpg`), and zero code edits will be needed.
+
+### Slot 1 — Maintenance & Fault Finding (`service-maintenance`)
+- **Current Fallback Source:** `design-research/prototypes/assets/images/service-maintenance.jpg` (Pexels `11679114`)
+- **Target Files to Overwrite:** `public/images/service-maintenance.webp` (`1200×900`), `service-maintenance-md.webp` (`800×600`), `service-maintenance.jpg` (`1200×900`)
+- **Used On:** Homepage Customer Intent & Service Showcase, `/services`, `/services/maintenance`, `/quote`
+- **Gemini Generation Prompt:**
+  > *"Close-up editorial diagnostic photograph (4:3 horizontal) for electrical maintenance and fault finding: calibrated digital multimeter test probe making contact with a brass terminal inside a tidy modern DIN-rail electrical distribution board with clean colour-coded conductors and miniature circuit breakers. Shallow depth of field isolating the probe tip and neat copper wiring, warm-neutral studio lighting, photorealistic commercial photography. Strictly no text, no brand names, no logos, no watermarks."*
+
+### Slot 2 — Compliance & Electrical Protection (`service-compliance`)
+- **Current Fallback Source:** `design-research/prototypes/assets/images/service-compliance.jpg` (Pexels `5767595`)
+- **Target Files to Overwrite:** `public/images/service-compliance.webp` (`1200×900`), `service-compliance-md.webp` (`800×600`), `service-compliance.jpg` (`1200×900`)
+- **Used On:** Homepage Customer Intent & Service Showcase, `/services`, `/services/compliance`, `/quote`
+- **Gemini Generation Prompt:**
+  > *"Technical editorial macro photograph (4:3 horizontal) of professional electrical compliance testing and earthing protection detail: clean copper earth bar conductors, DIN-rail surge protection module, and test leads inside an orderly modern distribution enclosure. Studio directional light, photorealistic depth of field, zero fabricated seals, certificates, logos, or text."*
+
+### Slot 3 — Solar & Backup Power Hardware (`service-solar-inverter`)
+- **Current Fallback Source:** `design-research/prototypes/assets/images/hero-breakers.jpg` (Pexels `38171184`)
+- **Target Files to Overwrite:** `public/images/service-solar-inverter.webp` (`1200×900`), `service-solar-inverter-md.webp` (`800×600`), `service-solar-inverter.jpg` (`1200×900`)
+- **Used On:** `/services/solar-backup` morph carousel, `/services` morph carousel, `/services/maintenance` gallery
+- **Gemini Generation Prompt:**
+  > *"Clean studio architectural photograph (4:3 horizontal) of a brand-new modern wall-mounted hybrid solar inverter, sleek stacked lithium battery module, and tidy galvanized steel AC/DC isolator conduit mounted on a smooth matte warm stone wall (#EAE7DF tone). Diffused architectural daylight from upper left casting soft grounded shadows, minimalist industrial hardware aesthetic, strictly no text, brand logos, manufacturer markings, or watermarks."*
+
+### Slot 4 — Rooftop Solar Installation (`service-solar-rooftop`)
+- **Current Fallback Source:** `design-research/prototypes/assets/images/service-solar.jpg` (Pexels `17762230`)
+- **Target Files to Overwrite:** `public/images/service-solar-rooftop.webp` (`1200×900`), `service-solar-rooftop-md.webp` (`800×600`), `service-solar-rooftop.jpg` (`1200×900`)
+- **Used On:** Homepage Customer Intent & Service Showcase, `/services`, `/services/solar-backup`, `/quote`
+- **Gemini Generation Prompt:**
+  > *"Architectural daylight photograph (4:3 horizontal) of a contemporary South African suburban home with warm plastered limestone walls, dark charcoal tiled roof, and flush-mounted brand-new monocrystalline solar PV array cleanly integrated into the roofline at golden hour. Natural foliage and realistic architectural proportion, zero text, logos, or watermarks."*
+
+### Slot 5 — Workmanship & Field Inspection (`craftsmanship-workshop`)
+- **Current Fallback Source:** `design-research/prototypes/assets/images/hero-panel-macro.jpg` (Pexels `28942196`)
+- **Target Files to Overwrite:** `public/images/craftsmanship-workshop.webp` (`1200×900`), `craftsmanship-workshop-md.webp` (`800×600`), `craftsmanship-workshop.jpg` (`1200×900`)
+- **Used On:** `/about`, `/services` commercial/compliance galleries
+- **Gemini Generation Prompt:**
+  > *"Over-the-shoulder documentary installation photograph (4:3 horizontal) of an unbranded electrical technician in clean navy workwear inspecting a copper earthing clamp and orderly galvanized conduit beside a masonry wall using calibrated hand tools in soft natural daylight. Candid focus on hands and precision workmanship, no posed portrait, no logos, no text, and not depicting an identifiable actual employee."*
+
+### Supporting Existing Repo Gallery Assets (Already Active)
+- `public/images/detail-multimeter.{webp,jpg}` ← `design-research/prototypes/assets/images/detail-multimeter.jpg` (Pexels `5806812`)
+- `public/images/detail-lighting.{webp,jpg}` ← `design-research/prototypes/assets/images/detail-lighting.jpg` (Pexels `1253128`)

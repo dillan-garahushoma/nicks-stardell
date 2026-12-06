@@ -11,13 +11,13 @@ export function ContextSpreadSection() {
   return (
     <section
       aria-labelledby="environments-heading"
-      className="bg-limestone py-20 sm:py-28"
+      className="bg-limestone py-16 sm:py-20"
     >
       <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
         <div className="max-w-2xl">
           <h2
             id="environments-heading"
-            className="font-display text-[clamp(2rem,3.6vw,3.2rem)] font-medium leading-[1.08] text-ink"
+            className="font-display text-[clamp(1.85rem,3.1vw,2.75rem)] font-medium leading-[1.08] text-ink"
           >
             Built for lived-in homes and working commercial spaces.
           </h2>

@@ -23,16 +23,16 @@ export function FaqsPage() {
       title="Frequently Asked Questions | Stardell Electrical"
       description="Answers to common questions about residential wiring, commercial work, fault finding, CoC compliance, brand-new solar installations, and requesting quotations."
     >
-      <section className="bg-limestone pt-32 pb-24 sm:pt-36">
+      <section className="bg-limestone pt-24 pb-16 sm:pt-28 sm:pb-20">
         <div className="mx-auto max-w-[1160px] px-5 sm:px-8">
           <div className="max-w-2xl">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
               Frequently Asked Questions
             </p>
-            <h1 className="mt-3 font-display text-[clamp(2.25rem,4.4vw,3.85rem)] font-medium leading-[1.05] text-ink">
+            <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
               Straightforward answers before you book.
             </h1>
-            <p className="mt-4 text-base leading-relaxed text-ink-muted">
+            <p className="mt-3 text-sm sm:text-base leading-relaxed text-ink-muted">
               Browse by electrical topic to see how Stardell approaches installations, compliance,
               fault diagnostics, and solar backup work.
             </p>
@@ -41,7 +41,7 @@ export function FaqsPage() {
           <div
             role="tablist"
             aria-label="Filter FAQs by category"
-            className="mt-9 flex flex-wrap gap-2"
+            className="mt-7 flex flex-wrap gap-2"
           >
             {(['All', ...FAQ_CATEGORIES] as const).map((cat) => {
               const active = selectedCategory === cat;
@@ -53,9 +53,9 @@ export function FaqsPage() {
                   aria-selected={active}
                   onClick={() => setSelectedCategory(cat)}
                   className={cn(
-                    'rounded-full border px-4 py-2 text-xs sm:text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
+                    'rounded-full border px-4 py-2 text-xs sm:text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal',
                     active
-                      ? 'border-action bg-action text-limestone'
+                      ? 'border-signal bg-signal text-white'
                       : 'border-hairline bg-white/80 text-ink hover:bg-white'
                   )}
                 >

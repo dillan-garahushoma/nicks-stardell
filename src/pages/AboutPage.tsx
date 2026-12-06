@@ -12,37 +12,37 @@ export function AboutPage() {
       title="About Stardell Electrical"
       description="Learn about Stardell Electrical's residential, commercial, maintenance, compliance, and brand-new solar & backup-power capabilities."
     >
-      <section className="bg-limestone pt-32 pb-20 sm:pt-36 sm:pb-24">
+      <section className="bg-limestone pt-24 pb-14 sm:pt-28 sm:pb-16">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
             <div className="lg:col-span-6">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-signal">
                 About Stardell Electrical
               </p>
-              <h1 className="mt-3 font-display text-[clamp(2.25rem,4.4vw,3.85rem)] font-medium leading-[1.05] text-ink">
+              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
                 Practical electrical contracting grounded in clean workmanship.
               </h1>
-              <p className="mt-5 text-base sm:text-[1.0625rem] leading-relaxed text-ink-muted">
+              <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-muted">
                 Operating from {SITE_INFO.baseLocality}, Stardell Electrical works with homeowners,
                 property buyers and sellers, landlords, and local commercial or light-industrial
                 premises.
               </p>
-              <p className="mt-4 text-base leading-relaxed text-ink-muted">
+              <p className="mt-3 text-sm sm:text-base leading-relaxed text-ink-muted">
                 Whether tracing an intermittent earth-leakage fault, rewiring a kitchen, inspecting
                 circuits for compliance, or integrating brand-new solar and backup-power hardware,
                 our focus stays on tidy installation, clear scope communication, and safe testing.
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/services"
-                  className="inline-flex h-12 items-center gap-2 rounded-full bg-action px-7 text-sm font-medium text-limestone hover:bg-action-hover transition-colors"
+                  className="inline-flex h-11 items-center gap-2 rounded-full bg-signal px-6 text-sm font-medium text-white hover:bg-signal-hover transition-colors"
                 >
                   <span>Explore Services</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link
                   to="/contact"
-                  className="inline-flex h-12 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
+                  className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white transition-colors"
                 >
                   <span>Contact Stardell</span>
                 </Link>
