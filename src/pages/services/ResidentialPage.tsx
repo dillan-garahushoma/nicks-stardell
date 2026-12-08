@@ -47,48 +47,38 @@ export function ResidentialPage() {
       title="Residential Electrical | Stardell Electrical"
       description="Home wiring and rewiring, plug points, dedicated appliance circuits, indoor and exterior security lighting, and protection upgrades."
     >
-      {/* Warm Editorial Residential Split Hero */}
-      <section className="surface-light bg-surface pt-24 pb-12 sm:pt-28 sm:pb-16">
-        <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
-            <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
-                Residential Electrical
-              </p>
-              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-navy">
-                {service.headline}
-              </h1>
-              <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-light">
-                {service.editorialIntro}
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link
-                  to="/quote?service=residential"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"
-                >
-                  <span>Request Residential Quote</span>
-                  <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
-                </Link>
-                <a
-                  href={SITE_INFO.phoneHref}
-                  className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-5 font-sans tabular-nums text-sm font-semibold text-navy hover:bg-stone"
-                >
-                  <Phone className="h-4 w-4 text-navy" aria-hidden="true" />
-                  <span>{SITE_INFO.phoneDisplay}</span>
-                </a>
-              </div>
+      <section className="surface-light bg-surface">
+        <div className="mx-auto grid max-w-[1380px] grid-cols-1 gap-8 px-5 pb-14 pt-28 sm:px-8 sm:pb-16 sm:pt-32 lg:grid-cols-12 lg:items-center lg:gap-12">
+          <div className="lg:col-span-5">
+            <p className="inline-flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
+              <span className="h-px w-7 bg-amber" /> Residential Electrical
+            </p>
+            <h1 className="mt-4 max-w-[13ch] font-display text-[clamp(2.15rem,4vw,3.5rem)] font-bold leading-[1.03] tracking-[-0.025em] text-navy">
+              {service.headline}
+            </h1>
+            <p className="mt-5 max-w-xl text-base leading-[1.7] text-muted-on-light sm:text-lg">
+              {service.editorialIntro}
+            </p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link to="/quote?service=residential" className="btn-tactile group inline-flex min-h-12 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover">
+                <span>Request Residential Quote</span><ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
+              </Link>
+              <a href={SITE_INFO.phoneHref} className="btn-tactile inline-flex min-h-12 items-center gap-2 rounded-full border border-control-border-light bg-white px-5 font-sans tabular-nums text-sm font-semibold text-navy hover:bg-stone">
+                <Phone className="h-4 w-4" aria-hidden="true" /><span>{SITE_INFO.phoneDisplay}</span>
+              </a>
             </div>
+            <p className="mt-6 border-t border-surface-divider pt-4 text-xs font-semibold uppercase tracking-[0.12em] text-muted-on-light">Homes · Renovations · Extensions</p>
+          </div>
 
-            <div className="lg:col-span-7">
-              <div className="overflow-hidden mask-organic-a bg-stone shadow-studio aspect-[4/3]">
-                <ResponsivePicture
-                  asset={service.heroImage}
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 56vw"
-                  className="h-full w-full"
-                />
-              </div>
-            </div>
+          <div className="lg:col-span-7">
+            <figure className="relative isolate overflow-hidden rounded-[1.75rem] bg-stone shadow-studio aspect-[5/4] sm:aspect-[16/11] lg:aspect-[5/4]">
+              <ResponsivePicture asset={service.heroImage} priority sizes="(max-width: 1024px) 100vw, 58vw" className="absolute inset-0 h-full w-full" />
+              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-navy/75 via-transparent to-transparent" />
+              <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-7">
+                <span className="max-w-[22ch] font-display text-lg font-semibold leading-snug text-paper sm:text-xl">Thoughtful electrical work for the way a home is used.</span>
+                <span className="shrink-0 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-paper/85">Residential</span>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>

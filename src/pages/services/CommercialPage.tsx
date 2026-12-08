@@ -25,49 +25,37 @@ export function CommercialPage() {
       description="Commercial electrical installations, office and retail lighting, distribution boards, three-phase workshop circuits, and preventative maintenance."
       heroTone="dark"
     >
-      {/* Architectural Navy Commercial Hero */}
-      <section className="surface-dark relative overflow-hidden bg-surface pt-24 pb-14 text-surface-text sm:pt-28 sm:pb-16">
-        <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-7">
-              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-dark">
-                Commercial &amp; Light Industrial
-              </p>
-              <h1 className="mt-2 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-paper">
-                {service.headline}
-              </h1>
-            </div>
-            <div className="lg:col-span-5">
-              <p className="text-[1.0625rem] leading-[1.55] text-muted-on-dark">
-                {service.editorialIntro}
-              </p>
+      <section className="surface-dark relative overflow-hidden bg-surface text-surface-text">
+        <div className="mx-auto grid max-w-[1380px] grid-cols-1 gap-8 px-5 pb-12 pt-28 sm:px-8 sm:pb-16 sm:pt-32 lg:grid-cols-12 lg:items-center lg:gap-12">
+          <div className="lg:col-span-5">
+            <p className="inline-flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-dark">
+              <span className="h-px w-7 bg-amber" /> Commercial &amp; Light Industrial
+            </p>
+            <h1 className="mt-4 max-w-[13ch] font-display text-[clamp(2.15rem,4vw,3.5rem)] font-bold leading-[1.03] tracking-[-0.025em] text-paper">
+              {service.headline}
+            </h1>
+            <p className="mt-5 max-w-xl text-base leading-[1.7] text-muted-on-dark sm:text-lg">
+              {service.editorialIntro}
+            </p>
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <Link to="/quote?service=commercial" className="btn-tactile group inline-flex min-h-12 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover">
+                <span>Request Site Assessment</span><ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
+              </Link>
+              <a href={SITE_INFO.phoneHref} className="btn-tactile inline-flex min-h-12 items-center gap-2 rounded-full border border-control-border-dark px-5 font-sans tabular-nums text-sm font-semibold text-paper hover:bg-navy-raised">
+                <Phone className="h-4 w-4" aria-hidden="true" /><span>{SITE_INFO.phoneDisplay}</span>
+              </a>
             </div>
           </div>
 
-          <div className="mt-7 overflow-hidden mask-organic-b bg-navy-raised shadow-studio aspect-[16/9] max-h-[430px]">
-            <ResponsivePicture
-              asset={service.heroImage}
-              priority
-              sizes="100vw"
-              className="h-full w-full"
-            />
-          </div>
-
-          <div className="mt-7 flex flex-wrap items-center gap-3">
-            <Link
-              to="/quote?service=commercial"
-              className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"
-            >
-              <span>Request Site Assessment</span>
-              <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
-            </Link>
-            <a
-              href={SITE_INFO.phoneHref}
-              className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-control-border-dark px-5 font-sans tabular-nums text-sm font-semibold text-paper hover:bg-navy-raised"
-            >
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              <span>{SITE_INFO.phoneDisplay}</span>
-            </a>
+          <div className="lg:col-span-7">
+            <figure className="relative isolate overflow-hidden rounded-[1.75rem] bg-navy-raised shadow-studio aspect-[5/4] sm:aspect-[16/11] lg:aspect-[5/4]">
+              <ResponsivePicture asset={service.heroImage} priority sizes="(max-width: 1024px) 100vw, 58vw" className="absolute inset-0 h-full w-full" />
+              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-navy/75 via-transparent to-transparent" />
+              <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-7">
+                <span className="max-w-[22ch] font-display text-lg font-semibold leading-snug text-paper sm:text-xl">Power, lighting and distribution for working premises.</span>
+                <span className="shrink-0 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-paper/75">Commercial</span>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
