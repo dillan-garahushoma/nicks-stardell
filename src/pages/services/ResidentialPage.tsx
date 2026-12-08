@@ -170,6 +170,23 @@ export function ResidentialPage() {
         </div>
       </section>
 
+      <section className="surface-stone bg-surface py-16 sm:py-20" aria-labelledby="residential-process-heading">
+        <div className="mx-auto grid max-w-[1380px] grid-cols-1 gap-8 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14">
+          <div className="lg:col-span-4">
+            <h2 id="residential-process-heading" className="font-display text-2xl font-semibold text-navy sm:text-3xl">A clear plan for work at home</h2>
+            <p className="mt-3 text-base leading-relaxed text-muted-on-light">A few practical details help us understand the rooms, circuits and changes involved.</p>
+          </div>
+          <ol className="divide-y divide-surface-divider border-y border-surface-divider lg:col-span-8">
+            {[
+              ['Describe the home project', 'Share the property type, suburb, rooms involved and the work you have in mind.'],
+              ['Identify affected circuits', 'Note appliances, lighting or sockets involved and any recent tripping concerns.'],
+              ['Clarify the scope', 'Photos of the work area or distribution board can help with an initial review.'],
+              ['Review the quote', 'Discuss the proposed work and access before agreeing a time for installation.'],
+            ].map(([title, detail], index) => <li key={title} className="grid grid-cols-[2rem_1fr] gap-4 py-5 sm:grid-cols-[3rem_1fr_1.4fr] sm:gap-6"><span className="font-sans text-sm font-semibold text-navy">0{index + 1}</span><h3 className="font-display text-lg font-semibold text-navy">{title}</h3><p className="col-start-2 text-sm leading-relaxed text-muted-on-light sm:col-start-auto">{detail}</p></li>)}
+          </ol>
+        </div>
+      </section>
+
       <FinalEnquirySection />
     </SiteLayout>
   );

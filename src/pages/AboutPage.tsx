@@ -64,19 +64,15 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Confirmed Capabilities Section */}
-      <section className="surface-stone bg-surface py-16 sm:py-20">
+      <section aria-labelledby="about-capabilities-heading" className="surface-stone bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="mx-auto max-w-2xl text-center mb-10">
-            <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
-              Verified Scope
-            </p>
-            <h2 className="mt-2 font-display text-2xl sm:text-3xl font-semibold tracking-tight text-navy">
-              Confirmed capabilities
-            </h2>
-            <p className="mt-3 text-[1.0625rem] leading-[1.55] text-muted-on-light">
-              We publish only what accurately reflects the services Stardell Electrical offers—no
-              inflated statistics, invented awards, or placeholder portfolios.
+          <div className="mb-10 grid grid-cols-1 gap-4 border-b border-surface-divider pb-7 sm:grid-cols-[1fr_1.2fr] sm:items-end">
+            <div>
+              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">Our work</p>
+              <h2 id="about-capabilities-heading" className="mt-2 font-display text-2xl font-semibold tracking-tight text-navy sm:text-3xl">Confirmed capabilities</h2>
+            </div>
+            <p className="max-w-xl text-base leading-relaxed text-muted-on-light">
+              Explore the residential, commercial, maintenance, compliance and solar-backup work Stardell offers.
             </p>
           </div>
 

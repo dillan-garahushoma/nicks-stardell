@@ -52,9 +52,10 @@ const CAPABILITY_SLIDES: CapabilitySlide[] = [
  * and clean reduced-motion degradation.
  */
 export function CapabilitiesCoverflow() {
-  const [activeIndex, setActiveIndex] = React.useState(0);
+  const [activeIndex, setActiveIndex] = React.useState(2);
   const [reducedMotion, setReducedMotion] = React.useState(false);
   const total = CAPABILITY_SLIDES.length;
+  const stageRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -77,10 +78,12 @@ export function CapabilitiesCoverflow() {
 
   return (
     <div
-      className="relative select-none"
+      ref={stageRef}
+      className="capability-carousel relative select-none outline-none focus-visible:rounded-2xl focus-visible:ring-2 focus-visible:ring-[#F2A33A] focus-visible:ring-offset-4"
       role="region"
       aria-roledescription="carousel"
       aria-label="Confirmed electrical capabilities"
+      tabIndex={0}
       onKeyDown={(e) => {
         if (e.key === 'ArrowRight') {
           e.preventDefault();
@@ -93,7 +96,7 @@ export function CapabilitiesCoverflow() {
     >
       {/* 3D Perspective Stage */}
       <div
-        className="relative mx-auto h-[460px] sm:h-[490px] w-full overflow-hidden"
+        className="relative mx-auto h-[460px] sm:h-[490px] w-full overflow-visible"
         style={{ perspective: '1250px' }}
       >
         {CAPABILITY_SLIDES.map((slide, idx) => {
@@ -102,10 +105,10 @@ export function CapabilitiesCoverflow() {
           const isCenter = offset === 0;
           const isVisible = abs <= 2;
 
-          const translateX = offset * 56; // % shift
-          const scale = isCenter ? 1 : abs === 1 ? 0.86 : 0.74;
+          const translateX = offset * 62;
+          const scale = isCenter ? 1 : abs === 1 ? 0.82 : 0.68;
           const rotateY = reducedMotion ? 0 : offset === 0 ? 0 : offset < 0 ? 18 : -18;
-          const opacity = !isVisible ? 0 : isCenter ? 1 : abs === 1 ? 0.72 : 0.38;
+          const opacity = !isVisible ? 0 : isCenter ? 1 : abs === 1 ? 0.52 : 0.24;
           const zIndex = 30 - abs * 10;
 
           return (
@@ -119,12 +122,14 @@ export function CapabilitiesCoverflow() {
                 zIndex,
                 opacity,
                 transform: `translate(-50%, -50%) translateX(${translateX}%) scale(${scale}) rotateY(${rotateY}deg)`,
+                filter: isCenter ? 'none' : abs === 1 ? 'blur(1.5px)' : 'blur(3px)',
+                pointerEvents: isVisible ? 'auto' : 'none',
                 transition: reducedMotion
-                  ? 'opacity 180ms linear'
-                  : 'transform 460ms cubic-bezier(0.22, 1, 0.36, 1), opacity 380ms ease',
+                  ? 'none'
+                  : 'transform 460ms cubic-bezier(0.22, 1, 0.36, 1), opacity 380ms ease, filter 380ms ease',
               }}
               className={cn(
-                'absolute left-1/2 top-1/2 w-[min(90vw,360px)] sm:w-[390px] rounded-[1.75rem] border bg-white overflow-hidden',
+                'absolute left-1/2 top-1/2 w-[min(88vw,360px)] sm:w-[390px] rounded-[1.75rem] border bg-white overflow-hidden',
                 isCenter
                   ? 'border-navy shadow-studio'
                   : 'border-control-border-light shadow-elevated cursor-pointer'
@@ -193,7 +198,7 @@ export function CapabilitiesCoverflow() {
           type="button"
           onClick={() => step(-1)}
           aria-label="Previous capability"
-          className="btn-tactile absolute left-2 sm:left-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-control-border-light bg-white text-navy shadow-elevated hover:bg-stone"
+          className="capability-control absolute left-0 sm:left-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-transparent text-navy transition-[color,filter] hover:text-[#F2A33A] hover:drop-shadow-[0_0_8px_rgba(242,163,58,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2A33A]"
         >
           <ChevronLeft className="h-5 w-5" aria-hidden="true" />
         </button>
@@ -202,7 +207,7 @@ export function CapabilitiesCoverflow() {
           type="button"
           onClick={() => step(1)}
           aria-label="Next capability"
-          className="btn-tactile absolute right-2 sm:right-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-control-border-light bg-white text-navy shadow-elevated hover:bg-stone"
+          className="capability-control absolute right-0 sm:right-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-transparent text-navy transition-[color,filter] hover:text-[#F2A33A] hover:drop-shadow-[0_0_8px_rgba(242,163,58,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2A33A]"
         >
           <ChevronRight className="h-5 w-5" aria-hidden="true" />
         </button>

@@ -188,11 +188,12 @@ export function ContactPage() {
                   </div>
                 ) : (
                   <form onSubmit={handleQuickSubmit} noValidate className="space-y-5">
-                    <h2 className="font-display text-2xl font-semibold text-navy">
-                      Send a concise enquiry
-                    </h2>
+                    <div className="border-b border-surface-divider pb-5">
+                      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">Quick enquiry</p>
+                      <h2 className="mt-2 font-display text-2xl font-semibold text-navy sm:text-3xl">How can we help?</h2>
+                    </div>
                     <p className="text-base text-muted-on-light">
-                      For detailed job scoping or attaching DB board photos, use the{' '}
+                      Share a short description for a quick response. For detailed scoping or photos, use the{' '}
                       <Link to="/quote" className="font-semibold text-navy underline underline-offset-4">
                         guided quotation flow
                       </Link>
@@ -202,11 +203,13 @@ export function ContactPage() {
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                       <div>
                         <label htmlFor="contact-name" className="block text-sm font-semibold text-navy">
-                          Name
+                          Name <span aria-hidden="true">*</span>
                         </label>
                         <input
                           id="contact-name"
                           type="text"
+                          autoComplete="name"
+                          required
                           value={name}
                           onChange={(e) => setName(e.target.value)}
                           className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
@@ -214,11 +217,13 @@ export function ContactPage() {
                       </div>
                       <div>
                         <label htmlFor="contact-phone" className="block text-sm font-semibold text-navy">
-                          Telephone
+                          Telephone <span aria-hidden="true">*</span>
                         </label>
                         <input
                           id="contact-phone"
                           type="tel"
+                          autoComplete="tel"
+                          required
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
@@ -234,6 +239,7 @@ export function ContactPage() {
                         <input
                           id="contact-email"
                           type="email"
+                          autoComplete="email"
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
                           className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
@@ -241,11 +247,12 @@ export function ContactPage() {
                       </div>
                       <div>
                         <label htmlFor="contact-suburb" className="block text-sm font-semibold text-navy">
-                          Suburb
+                          Property suburb (optional)
                         </label>
                         <input
                           id="contact-suburb"
                           type="text"
+                          autoComplete="address-level2"
                           value={suburb}
                           onChange={(e) => setSuburb(e.target.value)}
                           className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
@@ -255,11 +262,13 @@ export function ContactPage() {
 
                     <div>
                       <label htmlFor="contact-message" className="block text-sm font-semibold text-navy">
-                        How can we help?
+                        What do you need help with? <span aria-hidden="true">*</span>
                       </label>
                       <textarea
                         id="contact-message"
                         rows={4}
+                        required
+                        minLength={10}
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
                         className="mt-1.5 w-full rounded-2xl border border-control-border-light bg-white p-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
@@ -269,6 +278,7 @@ export function ContactPage() {
                     <label className="flex cursor-pointer items-start gap-3 text-sm text-muted-on-light">
                       <input
                         type="checkbox"
+                        required
                         checked={consent}
                         onChange={(e) => setConsent(e.target.checked)}
                         className="mt-0.5 h-4 w-4 rounded border-control-border-light text-navy"

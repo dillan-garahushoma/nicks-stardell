@@ -125,6 +125,23 @@ export function CommercialPage() {
         </div>
       </section>
 
+      <section className="surface-stone bg-surface py-16 sm:py-20" aria-labelledby="commercial-process-heading">
+        <div className="mx-auto grid max-w-[1380px] grid-cols-1 gap-8 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14">
+          <div className="lg:col-span-4">
+            <h2 id="commercial-process-heading" className="font-display text-2xl font-semibold text-navy sm:text-3xl">From first enquiry to agreed scope</h2>
+            <p className="mt-3 text-base leading-relaxed text-muted-on-light">Commercial requirements depend on the premises, supply and access. These details help shape the next step.</p>
+          </div>
+          <ol className="divide-y divide-surface-divider border-y border-surface-divider lg:col-span-8">
+            {[
+              ['Share the premises details', 'Tell us the site type, suburb, work required and any access constraints.'],
+              ['Clarify the installation', 'Where known, include supply phase, equipment requirements and photographs of the distribution board.'],
+              ['Assess and plan', 'A site assessment may be needed to confirm the existing installation and work scope.'],
+              ['Agree the quotation', 'Review the proposed work and timing before installation or maintenance is scheduled.'],
+            ].map(([title, detail], index) => <li key={title} className="grid grid-cols-[2rem_1fr] gap-4 py-5 sm:grid-cols-[3rem_1fr_1.4fr] sm:gap-6"><span className="font-sans text-sm font-semibold text-navy">0{index + 1}</span><h3 className="font-display text-lg font-semibold text-navy">{title}</h3><p className="col-start-2 text-sm leading-relaxed text-muted-on-light sm:col-start-auto">{detail}</p></li>)}
+          </ol>
+        </div>
+      </section>
+
       <FinalEnquirySection />
     </SiteLayout>
   );
