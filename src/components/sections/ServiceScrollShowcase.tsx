@@ -58,7 +58,7 @@ export function ServiceScrollShowcase() {
         {/* Clean Editorial Header */}
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between pb-10 border-b border-white/15">
           <div className="max-w-2xl">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.18em] text-gold">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.18em] text-limestone/70">
               Core Disciplines
             </p>
             <h2
@@ -97,14 +97,14 @@ export function ServiceScrollShowcase() {
                   className={cn(
                     'rounded-2xl border p-6 transition-all duration-300',
                     isActive
-                      ? 'border-gold/50 bg-white/5 shadow-elevated'
+                      ? 'border-white/30 bg-white/5 shadow-elevated'
                       : 'border-white/10 bg-transparent hover:border-white/20'
                   )}
                 >
                   <button
                     type="button"
                     onClick={() => setActiveId(service.id)}
-                    className="w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-lg"
+                    className="w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limestone/70 rounded-lg"
                   >
                     <div className="flex items-center justify-between gap-3">
                       <h3
@@ -119,7 +119,7 @@ export function ServiceScrollShowcase() {
                         aria-hidden="true"
                         className={cn(
                           'h-2 w-2 rounded-full transition-colors',
-                          isActive ? 'bg-gold' : 'bg-white/20'
+                          isActive ? 'bg-limestone' : 'bg-white/20'
                         )}
                       />
                     </div>
@@ -147,7 +147,7 @@ export function ServiceScrollShowcase() {
                       </div>
                       <Link
                         to={service.route}
-                        className="btn-tactile group inline-flex h-9 items-center gap-1.5 rounded-full bg-gold px-4 text-xs font-medium text-navy hover:bg-gold-hover"
+                        className="btn-tactile glass-pill-solid group inline-flex h-9 items-center gap-1.5 rounded-full px-4 text-xs font-medium"
                       >
                         <span>Explore</span>
                         <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
@@ -197,7 +197,7 @@ export function ServiceScrollShowcase() {
                 </div>
                 <Link
                   to={activeService.route}
-                  className="btn-tactile group inline-flex h-10 shrink-0 items-center gap-2 rounded-full bg-gold px-5 text-sm font-medium text-navy hover:bg-gold-hover"
+                  className="btn-tactile glass-pill-solid group inline-flex h-10 shrink-0 items-center gap-2 rounded-full px-5 text-sm font-medium"
                 >
                   <span>Open Page</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -238,7 +238,7 @@ export function ServiceScrollShowcase() {
               <div className="mt-5">
                 <Link
                   to={service.route}
-                  className="btn-tactile group inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-sm font-medium text-navy hover:bg-gold-hover"
+                  className="btn-tactile glass-pill-solid group inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-medium"
                 >
                   <span>Explore {service.shortTitle}</span>
                   <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />

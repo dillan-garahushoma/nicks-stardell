@@ -56,12 +56,12 @@ export function SiteLayout({
             href={SITE_INFO.phoneHref}
             className="btn-tactile inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full border border-hairline bg-white px-4 font-mono text-xs font-medium text-ink"
           >
-            <Phone className="h-3.5 w-3.5 text-gold-text" aria-hidden="true" />
+            <Phone className="h-3.5 w-3.5 text-action" aria-hidden="true" />
             <span>{SITE_INFO.phoneDisplay}</span>
           </a>
           <Link
             to="/quote"
-            className="btn-tactile group inline-flex h-11 flex-[1.2] items-center justify-center gap-2 rounded-full bg-gold px-4 text-xs font-medium text-navy hover:bg-gold-hover"
+            className="btn-tactile group inline-flex h-11 flex-[1.2] items-center justify-center gap-2 rounded-full bg-action px-4 text-xs font-medium text-limestone hover:bg-action-hover"
           >
             <span>Request Quote</span>
             <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />

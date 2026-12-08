@@ -61,7 +61,7 @@ export function ContactPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
                 Direct Contact
               </p>
               <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
@@ -74,7 +74,7 @@ export function ContactPage() {
 
               <div className="mt-7 divide-y divide-hairline border-t border-b border-hairline">
                 <div className="py-4 flex items-start gap-4">
-                  <Phone className="mt-1 h-5 w-5 shrink-0 text-gold-text" aria-hidden="true" />
+                  <Phone className="mt-1 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
                   <div>
                     <p className="text-xs uppercase tracking-wider text-ink-muted">Telephone</p>
                     <a
@@ -115,7 +115,7 @@ export function ContactPage() {
               <div className="mt-8">
                 <Link
                   to="/quote"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-7 text-sm font-medium text-navy hover:bg-gold-hover"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-7 text-sm font-medium text-limestone hover:bg-action-hover"
                 >
                   <span>Open Guided Quotation Flow</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />

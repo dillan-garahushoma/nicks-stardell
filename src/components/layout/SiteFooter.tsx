@@ -76,7 +76,7 @@ export function SiteFooter() {
                   href={SITE_INFO.phoneHref}
                   className="inline-flex items-center gap-2 font-mono text-[0.8125rem] hover:text-white transition-colors"
                 >
-                  <Phone className="h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+                  <Phone className="h-3.5 w-3.5 shrink-0 text-limestone/60" aria-hidden="true" />
                   <span>{SITE_INFO.phoneDisplay}</span>
                 </a>
               </li>
@@ -85,18 +85,18 @@ export function SiteFooter() {
                   href={SITE_INFO.emailHref}
                   className="inline-flex items-center gap-2 break-all hover:text-white transition-colors"
                 >
-                  <Mail className="h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+                  <Mail className="h-3.5 w-3.5 shrink-0 text-limestone/60" aria-hidden="true" />
                   <span>{SITE_INFO.email}</span>
                 </a>
               </li>
               <li className="flex items-start gap-2 text-limestone/70">
-                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
+                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-limestone/60" aria-hidden="true" />
                 <span>{SITE_INFO.baseLocality}</span>
               </li>
             </ul>
             <Link
               to="/quote"
-              className="btn-tactile mt-6 inline-flex items-center gap-2 rounded-full border border-gold/50 bg-gold/15 px-4 py-2 text-xs font-medium text-gold hover:bg-gold hover:text-navy"
+              className="btn-tactile mt-6 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-medium text-limestone hover:bg-white/20"
             >
               <span>Start Enquiry</span>
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />

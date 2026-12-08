@@ -41,12 +41,12 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--gold-text);
+    outline: 2px solid var(--action-primary);
     outline-offset: 3px;
   }
 
   .dark-surface :focus-visible {
-    outline-color: var(--gold-accent);
+    outline-color: #93c5fd;
   }
 }
 

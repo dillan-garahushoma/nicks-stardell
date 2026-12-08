@@ -73,7 +73,7 @@ export function HomeHero() {
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <Link
               to="/services"
-              className="btn-tactile group inline-flex h-12 items-center gap-2.5 rounded-full bg-gold px-7 text-sm font-medium text-navy hover:bg-gold-hover shadow-[0_12px_30px_-10px_rgba(240,180,24,0.55)]"
+              className="btn-tactile glass-pill-solid group inline-flex h-12 items-center gap-2.5 rounded-full px-7 text-sm font-medium shadow-elevated"
             >
               <span>Explore Services</span>
               <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />

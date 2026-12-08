@@ -50,7 +50,7 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
         <Link
           to="/"
           aria-label="Stardell Electrical — Home"
-          className="rounded-full py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          className="rounded-full py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action"
         >
           <StardellLogo
             variant={overDarkHero ? 'light' : 'dark'}
@@ -68,10 +68,10 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
                   'relative text-sm font-medium transition-colors py-1.5',
                   overDarkHero
                     ? isActive
-                      ? 'text-gold'
+                      ? 'text-white'
                       : 'text-limestone/80 hover:text-white'
                     : isActive
-                      ? 'text-gold-text'
+                      ? 'text-action'
                       : 'text-ink/80 hover:text-ink'
                 )
               }
@@ -84,7 +84,7 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
                       aria-hidden="true"
                       className={cn(
                         'absolute inset-x-0 -bottom-0.5 h-[2px] rounded-full',
-                        overDarkHero ? 'bg-gold' : 'bg-gold'
+                        overDarkHero ? 'bg-limestone' : 'bg-action'
                       )}
                     />
                   )}
@@ -97,7 +97,12 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
         <div className="hidden lg:flex items-center">
           <Link
             to="/quote"
-            className="btn-tactile group inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-sm font-medium text-navy hover:bg-gold-hover shadow-[0_8px_22px_-8px_rgba(240,180,24,0.5)] whitespace-nowrap"
+            className={cn(
+              'btn-tactile group inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-medium shadow-elevated whitespace-nowrap',
+              overDarkHero
+                ? 'bg-limestone text-navy hover:bg-white'
+                : 'bg-action text-limestone hover:bg-action-hover'
+            )}
           >
             <span>Request a Quotation</span>
             <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
@@ -171,7 +176,7 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
           <div className="mt-6 flex flex-col gap-3 border-t border-hairline pt-6">
             <Link
               to="/quote"
-              className="btn-tactile group inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
+              className="btn-tactile group inline-flex h-12 items-center justify-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover"
             >
               <span>Request a Quotation</span>
               <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />

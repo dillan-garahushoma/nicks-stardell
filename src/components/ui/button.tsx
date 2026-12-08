@@ -3,14 +3,12 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/lib/utils';
 
 export const buttonVariants = cva(
-  'btn-tactile inline-flex items-center justify-center gap-2.5 rounded-full font-sans text-sm font-medium whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-text focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50',
+  'btn-tactile inline-flex items-center justify-center gap-2.5 rounded-full font-sans text-sm font-medium whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50',
   {
     variants: {
       variant: {
-        gold:
-          'bg-gold text-navy hover:bg-gold-hover shadow-[0_10px_28px_-10px_rgba(240,180,24,0.5)]',
         solidNavy:
-          'bg-navy text-limestone hover:bg-navy-slate shadow-elevated',
+          'bg-action text-limestone hover:bg-action-hover shadow-elevated',
         solidLight:
           'bg-limestone text-navy hover:bg-white shadow-elevated',
         glassDark:
@@ -24,7 +22,7 @@ export const buttonVariants = cva(
         ghost:
           'bg-transparent text-ink hover:bg-stone/60',
         link:
-          'bg-transparent text-gold-text underline-offset-4 hover:underline px-0',
+          'bg-transparent text-action underline-offset-4 hover:underline px-0',
       },
       size: {
         sm: 'h-9 px-4 text-xs',

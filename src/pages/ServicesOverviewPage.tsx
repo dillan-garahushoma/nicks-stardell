@@ -34,7 +34,7 @@ export function ServicesOverviewPage() {
       <section className="bg-limestone pt-24 pb-10 sm:pt-28 sm:pb-12">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="max-w-3xl">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
               Service Capabilities
             </p>
             <h1 className="mt-2 font-display text-[clamp(1.95rem,3.3vw,2.85rem)] font-medium leading-[1.08] text-ink">
@@ -68,14 +68,14 @@ export function ServicesOverviewPage() {
                       aria-selected={selected}
                       onClick={() => setSelectedId(service.id)}
                       className={cn(
-                        'flex items-center justify-between gap-4 py-3.5 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-text',
+                        'flex items-center justify-between gap-4 py-3.5 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
                         selected ? 'text-ink' : 'text-ink-muted hover:text-ink'
                       )}
                     >
                       <span
                         className={cn(
                           'font-display text-base sm:text-lg transition-colors',
-                          selected ? 'font-medium text-gold-text' : 'font-normal'
+                          selected ? 'font-medium text-action' : 'font-normal'
                         )}
                       >
                         {service.title}
@@ -83,7 +83,7 @@ export function ServicesOverviewPage() {
                       <span
                         className={cn(
                           'h-2.5 w-2.5 rounded-full transition-colors',
-                          selected ? 'bg-gold' : 'bg-hairline'
+                          selected ? 'bg-action' : 'bg-hairline'
                         )}
                         aria-hidden="true"
                       />
@@ -95,7 +95,7 @@ export function ServicesOverviewPage() {
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   to={activeService.route}
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover"
                 >
                   <span>Open {activeService.shortTitle} Page</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -173,7 +173,7 @@ export function ServicesOverviewPage() {
                 <div className="lg:col-span-3 flex flex-wrap lg:justify-end gap-2.5">
                   <Link
                     to={service.route}
-                    className="btn-tactile group inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-xs sm:text-sm font-medium text-navy hover:bg-gold-hover"
+                    className="btn-tactile group inline-flex h-10 items-center gap-2 rounded-full bg-action px-5 text-xs sm:text-sm font-medium text-limestone hover:bg-action-hover"
                   >
                     <span>Explore Service</span>
                     <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
