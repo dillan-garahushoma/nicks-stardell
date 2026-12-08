@@ -64,7 +64,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Rebuilt Confirmed Capabilities Section with 21st.dev-inspired Coverflow Carousel */}
+      {/* Confirmed capabilities — focused coverflow carousel */}
       <section className="bg-stone py-16 sm:py-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="mx-auto max-w-2xl text-center mb-10">
