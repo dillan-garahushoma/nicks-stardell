@@ -12,7 +12,7 @@ export function ComplianceHighlightSection() {
       <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
         <RevealOnScroll className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="lg:col-span-5">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-limestone/70">
               Compliance &amp; Protection
             </p>
             <h2
@@ -59,7 +59,7 @@ export function ComplianceHighlightSection() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 to="/services/compliance"
-                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
+                className="btn-tactile glass-pill-solid group inline-flex h-11 items-center gap-2 rounded-full px-6 text-sm font-medium"
               >
                 <span>Compliance &amp; Protection</span>
                 <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />

@@ -26,7 +26,7 @@ export function FaqsPage() {
       <section className="bg-limestone pt-24 pb-16 sm:pt-28 sm:pb-20">
         <div className="mx-auto max-w-[1160px] px-5 sm:px-8">
           <div className="max-w-2xl">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
               Frequently Asked Questions
             </p>
             <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
@@ -53,9 +53,9 @@ export function FaqsPage() {
                   aria-selected={active}
                   onClick={() => setSelectedCategory(cat)}
                   className={cn(
-                    'btn-tactile rounded-full border px-4 py-2 text-xs sm:text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-text',
+                    'btn-tactile rounded-full border px-4 py-2 text-xs sm:text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
                     active
-                      ? 'border-gold bg-gold text-navy'
+                      ? 'border-action bg-action text-limestone'
                       : 'border-hairline bg-white/80 text-ink hover:bg-white'
                   )}
                 >

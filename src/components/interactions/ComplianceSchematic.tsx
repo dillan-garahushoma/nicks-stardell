@@ -69,7 +69,7 @@ export function ComplianceSchematic() {
         </text>
 
         {/* RCD / Earth Leakage Block */}
-        <rect x="240" y="114" width="112" height="54" rx="10" stroke="#F0B418" strokeWidth="1.5" fill="rgba(240,180,24,0.12)" />
+        <rect x="240" y="114" width="112" height="54" rx="10" stroke="#93C5FD" strokeWidth="1.5" fill="rgba(15,76,129,0.28)" />
         <text x="296" y="139" textAnchor="middle" fill="#F6F5F1" fontSize="11" fontFamily="JetBrains Mono, monospace">
           RCD TEST
         </text>
@@ -98,7 +98,7 @@ export function ComplianceSchematic() {
 
         <path
           d="M 194 106 V 176 M 194 222 V 256"
-          stroke="#F0B418"
+          stroke="#93C5FD"
           strokeWidth="1.75"
           strokeLinecap="round"
           className="schematic-draw"
@@ -107,7 +107,7 @@ export function ComplianceSchematic() {
         />
 
         {/* IEC Earth Symbol */}
-        <g stroke="#F0B418" strokeWidth="1.75" strokeLinecap="round">
+        <g stroke="#93C5FD" strokeWidth="1.75" strokeLinecap="round">
           <line x1="168" y1="256" x2="220" y2="256" />
           <line x1="177" y1="266" x2="211" y2="266" />
           <line x1="186" y1="276" x2="202" y2="276" />
@@ -123,7 +123,7 @@ export function ComplianceSchematic() {
         <text x="502" y="204" fill="rgba(246,245,241,0.8)" fontSize="10" fontFamily="JetBrains Mono, monospace">
           PROTECTED
         </text>
-        <text x="234" y="270" fill="#F0B418" fontSize="10" fontFamily="JetBrains Mono, monospace">
+        <text x="234" y="270" fill="#93C5FD" fontSize="10" fontFamily="JetBrains Mono, monospace">
           EARTHING PATH
         </text>
       </svg>

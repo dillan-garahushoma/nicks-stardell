@@ -22,7 +22,7 @@ export function CredibilityAndFaqSection() {
         {/* Verified Business Context (No invented trust claims or numbers) */}
         <RevealOnScroll className="grid grid-cols-1 gap-10 border-b border-hairline pb-16 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-5">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
               Operating Context
             </p>
             <h2
@@ -132,7 +132,7 @@ export function FinalEnquirySection() {
         <div className="dark-surface relative overflow-hidden rounded-[2rem] bg-navy px-7 py-9 text-limestone shadow-elevated sm:px-11 sm:py-11">
           <div className="relative z-10 grid grid-cols-1 gap-7 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-limestone/70">
                 Ready when you are
               </p>
               <h2
@@ -149,7 +149,7 @@ export function FinalEnquirySection() {
             <div className="lg:col-span-5 flex flex-wrap items-center gap-3 lg:justify-end">
               <Link
                 to="/quote"
-                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
+                className="btn-tactile glass-pill-solid group inline-flex h-11 items-center gap-2 rounded-full px-6 text-sm font-medium"
               >
                 <span>Request a Quotation</span>
                 <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -159,7 +159,7 @@ export function FinalEnquirySection() {
                 href={SITE_INFO.phoneHref}
                 className="btn-tactile glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-xs sm:text-sm font-medium"
               >
-                <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
+                <Phone className="h-3.5 w-3.5 text-limestone/75" aria-hidden="true" />
                 <span>{SITE_INFO.phoneDisplay}</span>
               </a>
 

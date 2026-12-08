@@ -54,13 +54,13 @@ const timelineConnectorVariants = cva('transition-colors duration-200', {
   },
   compoundVariants: [
     { surface: 'light', status: 'default', class: 'bg-hairline' },
-    { surface: 'light', status: 'completed', class: 'bg-navy' },
-    { surface: 'light', status: 'active', class: 'bg-gold' },
+    { surface: 'light', status: 'completed', class: 'bg-action' },
+    { surface: 'light', status: 'active', class: 'bg-action/50' },
     { surface: 'light', status: 'pending', class: 'bg-hairline' },
     { surface: 'light', status: 'error', class: 'bg-red-600/60' },
     { surface: 'dark', status: 'default', class: 'bg-white/15' },
     { surface: 'dark', status: 'completed', class: 'bg-limestone/80' },
-    { surface: 'dark', status: 'active', class: 'bg-gold/70' },
+    { surface: 'dark', status: 'active', class: 'bg-limestone/50' },
     { surface: 'dark', status: 'pending', class: 'bg-white/15' },
     { surface: 'dark', status: 'error', class: 'bg-red-400/70' },
   ],
@@ -101,7 +101,7 @@ const timelineIconVariants = cva(
       {
         surface: 'light',
         status: 'active',
-        class: 'border-gold bg-gold text-navy ring-4 ring-gold/20',
+        class: 'border-action bg-white text-action ring-4 ring-action/10',
       },
       {
         surface: 'light',

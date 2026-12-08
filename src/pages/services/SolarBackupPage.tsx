@@ -30,7 +30,7 @@ export function SolarBackupPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
                 Solar &amp; Backup Power
               </p>
               <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
@@ -41,8 +41,8 @@ export function SolarBackupPage() {
               </p>
 
               {/* Mandatory Brand-New Solar Policy Notice */}
-              <div className="mt-5 flex items-start gap-3.5 rounded-2xl border border-gold/50 bg-white p-4 sm:p-5 text-sm text-ink shadow-sm">
-                <Info className="mt-0.5 h-5 w-5 shrink-0 text-gold-text" aria-hidden="true" />
+              <div className="mt-5 flex items-start gap-3.5 rounded-2xl border border-action/30 bg-white p-4 sm:p-5 text-sm text-ink shadow-sm">
+                <Info className="mt-0.5 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
                 <div>
                   <p className="font-display font-medium text-ink">
                     New solar equipment policy
@@ -54,7 +54,7 @@ export function SolarBackupPage() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/quote?service=solar-backup"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover"
                 >
                   <span>Scope Backup Power</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />

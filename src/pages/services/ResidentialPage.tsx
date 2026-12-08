@@ -52,7 +52,7 @@ export function ResidentialPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
                 Residential Electrical
               </p>
               <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
@@ -64,7 +64,7 @@ export function ResidentialPage() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/quote?service=residential"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover"
                 >
                   <span>Request Residential Quote</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -73,7 +73,7 @@ export function ResidentialPage() {
                   href={SITE_INFO.phoneHref}
                   className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-5 font-mono text-sm font-medium text-ink hover:bg-white"
                 >
-                  <Phone className="h-4 w-4 text-gold-text" aria-hidden="true" />
+                  <Phone className="h-4 w-4 text-action" aria-hidden="true" />
                   <span>{SITE_INFO.phoneDisplay}</span>
                 </a>
               </div>

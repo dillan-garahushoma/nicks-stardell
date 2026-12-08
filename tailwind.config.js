@@ -23,12 +23,6 @@ export default {
           DEFAULT: '#0F4C81',
           hover: '#0A365C',
         },
-        gold: {
-          DEFAULT: '#F0B418',
-          hover: '#E2A60C',
-          text: '#925806',
-          soft: '#FDF6E2',
-        },
         cobalt: '#002EE6',
         hairline: '#D6D2C7',
       },

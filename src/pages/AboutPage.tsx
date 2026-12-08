@@ -17,7 +17,7 @@ export function AboutPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
             <div className="lg:col-span-6">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
                 About Stardell Electrical
               </p>
               <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
@@ -36,7 +36,7 @@ export function AboutPage() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/services"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-gold px-6 text-sm font-medium text-navy hover:bg-gold-hover"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover"
                 >
                   <span>Explore Services</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -68,7 +68,7 @@ export function AboutPage() {
       <section className="bg-stone py-16 sm:py-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="mx-auto max-w-2xl text-center mb-10">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-gold-text">
+            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
               Verified Scope
             </p>
             <h2 className="mt-2 font-sans text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
