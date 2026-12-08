@@ -13,54 +13,33 @@ export function AboutPage() {
       title="About Stardell Electrical"
       description="Learn about Stardell Electrical's residential, commercial, maintenance, compliance, and brand-new solar & backup-power capabilities."
     >
-      <section className="surface-light bg-surface pt-24 pb-14 sm:pt-28 sm:pb-16">
+      <section className="surface-light bg-surface pb-12 pt-28 sm:pb-16 sm:pt-32">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
-            <div className="lg:col-span-6">
-              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
-                About Stardell Electrical
-              </p>
-              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-navy">
-                Practical electrical contracting grounded in clean workmanship.
+          <div className="mb-7 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end lg:gap-12">
+            <div className="lg:col-span-7">
+              <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light"><span className="h-px w-7 bg-amber" />About Stardell Electrical</p>
+              <h1 className="mt-4 max-w-[17ch] font-display text-[clamp(2.2rem,4.5vw,3.8rem)] font-bold leading-[1.02] tracking-[-0.03em] text-navy">
+                Practical electrical work, clearly planned and carefully finished.
               </h1>
-              <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-light">
-                Operating from {SITE_INFO.baseLocality}, Stardell Electrical works with homeowners,
-                property buyers and sellers, landlords, and local commercial or light-industrial
-                premises.
-              </p>
-              <p className="mt-3 text-[1.0625rem] leading-[1.55] text-muted-on-light">
-                Whether tracing an intermittent earth-leakage fault, rewiring a kitchen, inspecting
-                circuits for compliance, or integrating brand-new solar and backup-power hardware,
-                our focus stays on tidy installation, clear scope communication, and safe testing.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link
-                  to="/services"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"
-                >
-                  <span>Explore Services</span>
-                  <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link
-                  to="/contact"
-                  className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone"
-                >
-                  <span>Contact Stardell</span>
-                </Link>
-              </div>
             </div>
-
-            <div className="lg:col-span-6">
-              <div className="overflow-hidden mask-organic-a bg-stone shadow-studio aspect-[4/3]">
-                <ResponsivePicture
-                  asset={WORKSHOP_MEDIA}
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 48vw"
-                  className="h-full w-full"
-                />
+            <div className="lg:col-span-5">
+              <p className="text-base leading-[1.65] text-muted-on-light">
+                Operating from {SITE_INFO.baseLocality}, Stardell works with homeowners, property buyers and sellers, landlords, and local commercial or light-industrial premises.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link to="/services" className="btn-tactile group inline-flex min-h-11 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"><span>Explore Services</span><ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" /></Link>
+                <Link to="/contact" className="btn-tactile inline-flex min-h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone">Contact Stardell</Link>
               </div>
             </div>
           </div>
+          <figure className="relative isolate overflow-hidden rounded-[1.75rem] bg-navy shadow-studio aspect-[16/8] sm:aspect-[21/8]">
+            <ResponsivePicture asset={WORKSHOP_MEDIA} priority sizes="(max-width: 1024px) 100vw, 92vw" className="absolute inset-0 h-full w-full" />
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent" />
+            <figcaption className="absolute inset-x-0 bottom-0 flex flex-col justify-end gap-2 p-5 sm:flex-row sm:items-end sm:justify-between sm:p-7">
+              <span className="max-w-2xl font-display text-lg font-semibold leading-snug text-paper sm:text-xl">Tidy installation, clear scope communication and safe testing.</span>
+              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-paper/80">How we work</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 

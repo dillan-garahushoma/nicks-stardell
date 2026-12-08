@@ -60,54 +60,37 @@ export function ContactPage() {
     <SiteLayout
       title="Contact Stardell Electrical"
       description="Contact Stardell Electrical directly on 031 464 5099 or info@stardell.co.za, or start a guided quotation enquiry."
+      heroTone="dark"
     >
-      <section className="surface-light bg-surface pt-24 pb-16 sm:pt-28 sm:pb-20">
+      <section className="surface-dark bg-navy text-paper">
+        <div className="mx-auto grid max-w-[1380px] grid-cols-1 gap-8 px-5 pb-10 pt-28 sm:px-8 sm:pb-12 sm:pt-32 lg:grid-cols-12 lg:items-end lg:gap-14">
+          <div className="lg:col-span-5">
+            <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-dark"><span className="h-px w-7 bg-amber" />Contact Stardell</p>
+            <h1 className="mt-4 max-w-[12ch] font-display text-[clamp(2.2rem,4.5vw,3.7rem)] font-bold leading-[1.03] tracking-[-0.03em]">Talk through the work you need.</h1>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-muted-on-dark">Call for a straightforward enquiry, or send a short message below. For detailed project scoping, use the guided quotation.</p>
+          </div>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:col-span-7">
+            <a href={SITE_INFO.phoneHref} className="group min-h-28 rounded-2xl border border-white/15 p-5 transition-colors hover:border-amber/70 hover:bg-navy-raised">
+              <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.13em] text-muted-on-dark"><Phone className="h-4 w-4 text-amber" aria-hidden="true" />Telephone</span>
+              <span className="mt-4 block font-display text-xl font-semibold text-paper group-hover:text-amber sm:text-2xl">{SITE_INFO.phoneDisplay}</span>
+            </a>
+            <a href={SITE_INFO.emailHref} className="group min-h-28 rounded-2xl border border-white/15 p-5 transition-colors hover:border-amber/70 hover:bg-navy-raised">
+              <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.13em] text-muted-on-dark"><Mail className="h-4 w-4 text-amber" aria-hidden="true" />Email</span>
+              <span className="mt-4 block break-all font-display text-lg font-semibold text-paper group-hover:text-amber sm:text-xl">{SITE_INFO.email}</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="surface-light bg-surface py-12 sm:py-16">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
-            <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
-                Direct Contact
-              </p>
-              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-navy">
-                Speak with Stardell Electrical.
-              </h1>
-              <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-light">
-                Call our office directly for electrical faults or straightforward enquiries, or use
-                our guided quotation experience for detailed installation scoping.
-              </p>
-
-              <div className="mt-7 divide-y divide-surface-divider border-t border-b border-surface-divider">
-                <div className="py-4 flex items-start gap-4">
-                  <Phone className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
-                  <div>
-                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Telephone</p>
-                    <a
-                      href={SITE_INFO.phoneHref}
-                      className="mt-1 block font-sans tabular-nums text-xl font-semibold text-navy underline decoration-control-border-light underline-offset-4 hover:decoration-navy"
-                    >
-                      {SITE_INFO.phoneDisplay}
-                    </a>
-                    <p className="mt-1 text-xs text-muted-on-light">{SITE_INFO.hoursPendingNote}</p>
-                  </div>
-                </div>
-
-                <div className="py-5 flex items-start gap-4">
-                  <Mail className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
-                  <div>
-                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Email</p>
-                    <a
-                      href={SITE_INFO.emailHref}
-                      className="mt-1 block text-lg font-semibold text-navy underline decoration-control-border-light underline-offset-4 hover:decoration-navy"
-                    >
-                      {SITE_INFO.email}
-                    </a>
-                  </div>
-                </div>
-
-                <div className="py-5 flex items-start gap-4">
+            <div className="order-last lg:order-first lg:col-span-5">
+              <div className="border-t border-surface-divider py-5">
+                <div className="flex items-start gap-4">
                   <MapPin className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Base Area</p>
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Operating base</p>
                     <p className="mt-1 text-base font-semibold text-navy">{SITE_INFO.baseLocality}</p>
                     <p className="mt-1 text-xs text-muted-on-light">
                       The map shows the surrounding area; contact us to confirm the exact workshop
@@ -117,12 +100,12 @@ export function ContactPage() {
                 </div>
               </div>
 
-              <div className="mt-8">
+              <div className="mb-8">
                 <Link
                   to="/quote"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-7 text-sm font-semibold text-navy hover:bg-stone"
+                  className="btn-tactile group inline-flex min-h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone"
                 >
-                  <span>Open Guided Quotation Flow</span>
+                  <span>Detailed project? Start a quotation</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
@@ -159,7 +142,7 @@ export function ContactPage() {
               </section>
             </div>
 
-            <div className="lg:col-span-7">
+            <div className="order-first lg:order-last lg:col-span-7">
               <div className="rounded-[2.25rem] border border-control-border-light bg-white p-7 sm:p-11 shadow-elevated">
                 {result ? (
                   <div role="status" aria-live="polite" className="space-y-4">
@@ -190,7 +173,7 @@ export function ContactPage() {
                   <form onSubmit={handleQuickSubmit} noValidate className="space-y-5">
                     <div className="border-b border-surface-divider pb-5">
                       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">Quick enquiry</p>
-                      <h2 className="mt-2 font-display text-2xl font-semibold text-navy sm:text-3xl">How can we help?</h2>
+                      <h2 className="mt-2 font-display text-2xl font-semibold text-navy sm:text-3xl">Send a quick enquiry</h2>
                     </div>
                     <p className="text-base text-muted-on-light">
                       Share a short description for a quick response. For detailed scoping or photos, use the{' '}
