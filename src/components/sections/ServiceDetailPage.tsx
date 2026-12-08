@@ -28,7 +28,24 @@ interface ServiceDetailPageProps {
   serviceId: Extract<ServiceId, 'commercial' | 'residential'>;
 }
 
-const SERVICE_CONTENT = {
+interface ServicePageContent {
+  eyebrow: string;
+  introLabel: string;
+  audienceTitle: string;
+  audiences: { title: string; detail: string }[];
+  scopeTitle: string;
+  scopeIntro: string;
+  scopeGroups: { title: string; detail: string }[];
+  assessmentTitle: string;
+  assessmentIntro: string;
+  assessmentItems: string[];
+  faqTitle: string;
+  faqIds: string[];
+  cta: string;
+  imageCaption: string;
+}
+
+const SERVICE_CONTENT: Record<ServiceDetailPageProps['serviceId'], ServicePageContent> = {
   commercial: {
     eyebrow: 'Commercial & light industrial',
     introLabel: 'Built around business operations',
