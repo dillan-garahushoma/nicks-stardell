@@ -296,17 +296,17 @@ export function QuotationWizard() {
       <div
         role="status"
         aria-live="polite"
-        className="mx-auto max-w-3xl rounded-[2.25rem] border border-hairline bg-white p-8 sm:p-12 shadow-elevated"
+        className="mx-auto max-w-3xl rounded-[2.25rem] border border-control-border-light bg-white p-8 sm:p-12 shadow-elevated"
       >
         <div className="flex items-start gap-4">
           <span
             className={cn(
               'flex h-12 w-12 shrink-0 items-center justify-center rounded-full',
               isLiveDelivered
-                ? 'bg-emerald-50 text-emerald-700'
+                ? 'bg-success-bg text-success'
                 : isPrototype
-                  ? 'bg-stone text-action'
-                  : 'bg-red-50 text-red-700'
+                  ? 'bg-stone text-navy'
+                  : 'bg-error-bg text-error'
             )}
           >
             {isLiveDelivered ? (
@@ -317,34 +317,34 @@ export function QuotationWizard() {
           </span>
 
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.14em] text-ink-muted">
+            <p className="font-sans tabular-nums text-xs uppercase tracking-[0.14em] text-muted-on-light">
               Reference {submissionResult.referenceCode}
             </p>
-            <h2 className="mt-2 font-display text-2xl sm:text-3xl font-medium text-ink">
+            <h2 className="mt-2 font-display text-2xl sm:text-3xl font-semibold text-navy">
               {isLiveDelivered
                 ? 'Enquiry received by Stardell Electrical'
                 : isPrototype
                   ? 'Validation complete — live delivery endpoint not yet connected'
                   : 'Enquiry could not be submitted'}
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-ink-muted">
+            <p className="mt-3 text-base leading-relaxed text-muted-on-light">
               {submissionResult.message}
             </p>
           </div>
         </div>
 
-        <div className="mt-8 rounded-2xl border border-hairline bg-limestone/80 p-5 text-sm">
-          <p className="font-display font-medium text-ink">Summary captured</p>
-          <dl className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 text-ink-muted">
+        <div className="mt-8 rounded-2xl border border-control-border-light bg-paper p-5 text-sm">
+          <p className="font-display font-semibold text-navy">Summary captured</p>
+          <dl className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 text-muted-on-light">
             <div>
               <dt className="text-xs uppercase tracking-wider">Discipline</dt>
-              <dd className="text-ink font-medium">
+              <dd className="text-navy font-semibold">
                 {selectedServiceObj ? selectedServiceObj.title : 'General / Unsure'}
               </dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-wider">Property &amp; Suburb</dt>
-              <dd className="text-ink font-medium">
+              <dd className="text-navy font-semibold">
                 {propertyType} — {suburb}
               </dd>
             </div>
@@ -354,14 +354,14 @@ export function QuotationWizard() {
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <a
             href={SITE_INFO.phoneHref}
-            className="inline-flex h-12 items-center gap-2 rounded-full bg-action px-7 font-mono text-sm font-medium text-limestone hover:bg-action-hover transition-colors"
+            className="btn-tactile inline-flex h-12 items-center gap-2 rounded-full bg-amber px-7 font-sans tabular-nums text-sm font-semibold text-navy hover:bg-amber-hover"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
             <span>Call {SITE_INFO.phoneDisplay}</span>
           </a>
           <a
             href={SITE_INFO.emailHref}
-            className="inline-flex h-12 items-center gap-2 rounded-full border border-hairline bg-white px-6 text-sm font-medium text-ink hover:bg-stone/60 transition-colors"
+            className="btn-tactile inline-flex h-12 items-center gap-2 rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone"
           >
             <Mail className="h-4 w-4" aria-hidden="true" />
             <span>Email {SITE_INFO.email}</span>
@@ -370,7 +370,7 @@ export function QuotationWizard() {
             <button
               type="button"
               onClick={() => setSubmissionResult(null)}
-              className="inline-flex h-12 items-center rounded-full px-5 text-sm font-medium text-action hover:underline"
+              className="inline-flex h-12 items-center rounded-full px-5 text-sm font-semibold text-navy underline underline-offset-4"
             >
               Return to Review &amp; Retry
             </button>
@@ -383,7 +383,7 @@ export function QuotationWizard() {
   return (
     <form onSubmit={handleSubmit} noValidate className="space-y-10">
       {/* Visual Non-Numeric Progress Timeline */}
-      <div className="rounded-[2rem] border border-hairline bg-white/80 p-5 sm:p-7">
+      <div className="rounded-[2rem] border border-control-border-light bg-white p-5 sm:p-7">
         <div className="hidden md:block">
           <Timeline
             items={timelineItems}
@@ -395,7 +395,7 @@ export function QuotationWizard() {
         </div>
         <div className="md:hidden">
           <div className="flex items-center justify-between gap-3">
-            <span className="font-display text-sm font-medium text-ink">
+            <span className="font-display text-sm font-semibold text-navy">
               {currentStage.title}
             </span>
             <div className="flex items-center gap-1.5" aria-hidden="true">
@@ -405,10 +405,10 @@ export function QuotationWizard() {
                   className={cn(
                     'h-2 rounded-full transition-all',
                     idx === stageIndex
-                      ? 'w-6 bg-action'
+                      ? 'w-6 bg-navy'
                       : idx < stageIndex
-                        ? 'w-2 bg-navy/60'
-                        : 'w-2 bg-hairline'
+                        ? 'w-2 bg-navy'
+                        : 'w-2 bg-control-border-light'
                   )}
                 />
               ))}
@@ -419,11 +419,11 @@ export function QuotationWizard() {
 
       {/* Main Guided Stage + Live Visual Context */}
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
-        <div className="lg:col-span-8 rounded-[2.25rem] border border-hairline bg-white p-6 sm:p-10 shadow-elevated">
+        <div className="lg:col-span-8 rounded-[2.25rem] border border-control-border-light bg-white p-6 sm:p-10 shadow-elevated">
           <h2
             ref={headingRef}
             tabIndex={-1}
-            className="font-display text-2xl sm:text-3xl font-medium text-ink focus:outline-none"
+            className="font-display text-2xl sm:text-3xl font-semibold text-navy focus:outline-none"
           >
             {currentStage.title}
           </h2>
@@ -431,7 +431,7 @@ export function QuotationWizard() {
           {/* STAGE: SERVICE */}
           {currentStage.key === 'service' && (
             <div className="mt-6 space-y-6">
-              <p className="text-sm sm:text-base text-ink-muted">
+              <p className="text-base text-muted-on-light">
                 Choose the service area closest to your requirement, or choose “I am not sure yet” if
                 you would like guidance.
               </p>
@@ -449,27 +449,27 @@ export function QuotationWizard() {
                         setScopeSelection([]);
                       }}
                       className={cn(
-                        'flex flex-col items-start gap-3 rounded-2xl border p-5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
+                        'flex flex-col items-start gap-3 rounded-2xl border p-5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
                         active
-                          ? 'border-action bg-limestone ring-1 ring-action'
-                          : 'border-hairline bg-white hover:border-ink/40'
+                          ? 'border-navy bg-stone ring-1 ring-navy'
+                          : 'border-control-border-light bg-white hover:border-navy'
                       )}
                     >
                       <span
                         className={cn(
                           'flex h-10 w-10 items-center justify-center rounded-full border',
                           active
-                            ? 'border-action bg-action text-limestone'
-                            : 'border-hairline bg-limestone text-ink'
+                            ? 'border-navy bg-navy text-paper'
+                            : 'border-control-border-light bg-paper text-navy'
                         )}
                       >
                         <Icon className="h-4 w-4" aria-hidden="true" />
                       </span>
                       <div>
-                        <span className="block font-display text-lg font-medium text-ink">
+                        <span className="block font-display text-lg font-semibold text-navy">
                           {service.title}
                         </span>
-                        <span className="mt-1 block text-xs sm:text-sm leading-relaxed text-ink-muted">
+                        <span className="mt-1 block text-sm leading-relaxed text-muted-on-light">
                           {service.shortTitle === 'Solar & Backup'
                             ? 'Brand-new solar equipment, inverters & generators.'
                             : service.summary}
@@ -486,27 +486,27 @@ export function QuotationWizard() {
                     setScopeSelection([]);
                   }}
                   className={cn(
-                    'flex flex-col items-start gap-3 rounded-2xl border p-5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
+                    'flex flex-col items-start gap-3 rounded-2xl border p-5 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
                     serviceId === 'unsure'
-                      ? 'border-action bg-limestone ring-1 ring-action'
-                      : 'border-hairline bg-white hover:border-ink/35'
+                      ? 'border-navy bg-stone ring-1 ring-navy'
+                      : 'border-control-border-light bg-white hover:border-navy'
                   )}
                 >
                   <span
                     className={cn(
                       'flex h-10 w-10 items-center justify-center rounded-full border',
                       serviceId === 'unsure'
-                        ? 'border-action bg-action text-limestone'
-                        : 'border-hairline bg-limestone text-ink'
+                        ? 'border-navy bg-navy text-paper'
+                        : 'border-control-border-light bg-paper text-navy'
                     )}
                   >
                     <HelpCircle className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <div>
-                    <span className="block font-display text-lg font-medium text-ink">
+                    <span className="block font-display text-lg font-semibold text-navy">
                       I am not sure yet
                     </span>
-                    <span className="mt-1 block text-xs sm:text-sm leading-relaxed text-ink-muted">
+                    <span className="mt-1 block text-sm leading-relaxed text-muted-on-light">
                       Describe the issue or property plan and we will help route the requirement.
                     </span>
                   </div>
@@ -514,13 +514,13 @@ export function QuotationWizard() {
               </div>
 
               {serviceId === 'maintenance' && (
-                <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-hairline bg-stone/70 p-4 text-sm">
-                  <p className="text-ink">
+                <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-control-border-light bg-stone p-4 text-sm">
+                  <p className="text-navy">
                     Need to speak with an electrician about an active fault? Call us directly.
                   </p>
                   <a
                     href={SITE_INFO.phoneHref}
-                    className="inline-flex h-10 items-center gap-2 rounded-full bg-action px-5 font-mono text-xs font-medium text-limestone"
+                    className="btn-tactile inline-flex h-10 items-center gap-2 rounded-full bg-amber px-5 font-sans tabular-nums text-xs font-semibold text-navy hover:bg-amber-hover"
                   >
                     <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                     <span>{SITE_INFO.phoneDisplay}</span>
@@ -534,7 +534,7 @@ export function QuotationWizard() {
           {currentStage.key === 'property' && (
             <div className="mt-6 space-y-6">
               <div>
-                <p className="text-sm font-medium text-ink">Property or premises type</p>
+                <p className="text-sm font-semibold text-navy">Property or premises type</p>
                 <div className="mt-3 flex flex-wrap gap-2.5">
                   {PROPERTY_OPTIONS.map((opt) => {
                     const selected = propertyType === opt;
@@ -547,10 +547,10 @@ export function QuotationWizard() {
                           setStepErrors((e) => ({ ...e, propertyType: '' }));
                         }}
                         className={cn(
-                          'rounded-full border px-5 py-2.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action',
+                          'rounded-full border px-5 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
                           selected
-                            ? 'border-action bg-action text-limestone'
-                            : 'border-hairline bg-limestone text-ink hover:border-ink/40'
+                            ? 'border-navy bg-navy text-paper'
+                            : 'border-control-border-light bg-white text-navy hover:bg-stone'
                         )}
                       >
                         {opt}
@@ -559,14 +559,14 @@ export function QuotationWizard() {
                   })}
                 </div>
                 {stepErrors.propertyType && (
-                  <p className="mt-2 text-xs text-red-700" role="alert">
+                  <p className="mt-2 text-sm font-semibold text-error" role="alert">
                     {stepErrors.propertyType}
                   </p>
                 )}
               </div>
 
               <div>
-                <label htmlFor="quote-suburb" className="block text-sm font-medium text-ink">
+                <label htmlFor="quote-suburb" className="block text-sm font-semibold text-navy">
                   Suburb or area
                 </label>
                 <input
@@ -578,10 +578,10 @@ export function QuotationWizard() {
                     setStepErrors((err) => ({ ...err, suburb: '' }));
                   }}
                   placeholder="e.g. Queensburgh, Malvern, Pinetown, Westville"
-                  className="mt-2 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink placeholder:text-ink-muted/60 focus:border-action focus:bg-white focus:outline-none"
+                  className="mt-2 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                 />
                 {stepErrors.suburb && (
-                  <p className="mt-2 text-xs text-red-700" role="alert">
+                  <p className="mt-2 text-sm font-semibold text-error" role="alert">
                     {stepErrors.suburb}
                   </p>
                 )}
@@ -589,7 +589,7 @@ export function QuotationWizard() {
 
               {serviceId === 'compliance' && (
                 <div>
-                  <p className="text-sm font-medium text-ink">Reason for inspection (optional)</p>
+                  <p className="text-sm font-semibold text-navy">Reason for inspection (optional)</p>
                   <div className="mt-2.5 flex flex-wrap gap-2.5">
                     {[
                       'Property sale / transfer',
@@ -602,10 +602,10 @@ export function QuotationWizard() {
                         type="button"
                         onClick={() => setCocContext(ctx)}
                         className={cn(
-                          'rounded-full border px-4 py-2 text-xs sm:text-sm transition-colors',
+                          'rounded-full border px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
                           cocContext === ctx
-                            ? 'border-action bg-action text-limestone'
-                            : 'border-hairline bg-white text-ink'
+                            ? 'border-navy bg-navy text-paper'
+                            : 'border-control-border-light bg-white text-navy hover:bg-stone'
                         )}
                       >
                         {ctx}
@@ -617,7 +617,7 @@ export function QuotationWizard() {
 
               {serviceId === 'commercial' && (
                 <div>
-                  <p className="text-sm font-medium text-ink">Electrical supply if known (optional)</p>
+                  <p className="text-sm font-semibold text-navy">Electrical supply if known (optional)</p>
                   <div className="mt-2.5 flex flex-wrap gap-2.5">
                     {['Single-phase', 'Three-phase', 'Not sure'].map((sup) => (
                       <button
@@ -625,10 +625,10 @@ export function QuotationWizard() {
                         type="button"
                         onClick={() => setCommercialSupply(sup)}
                         className={cn(
-                          'rounded-full border px-4 py-2 text-xs sm:text-sm transition-colors',
+                          'rounded-full border px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
                           commercialSupply === sup
-                            ? 'border-action bg-action text-limestone'
-                            : 'border-hairline bg-white text-ink'
+                            ? 'border-navy bg-navy text-paper'
+                            : 'border-control-border-light bg-white text-navy hover:bg-stone'
                         )}
                       >
                         {sup}
@@ -639,9 +639,9 @@ export function QuotationWizard() {
               )}
 
               {serviceId === 'solar-backup' && (
-                <div className="rounded-2xl border border-action/30 bg-limestone p-5">
-                  <p className="text-sm font-medium text-ink">{SITE_INFO.solarPolicy}</p>
-                  <label className="mt-3 flex cursor-pointer items-start gap-3 text-sm text-ink-muted">
+                <div className="rounded-2xl border border-control-border-light bg-stone p-5">
+                  <p className="text-sm font-semibold text-navy">{SITE_INFO.solarPolicy}</p>
+                  <label className="mt-3 flex cursor-pointer items-start gap-3 text-sm text-muted-on-light">
                     <input
                       type="checkbox"
                       checked={solarNewEquipmentConfirmed}
@@ -649,7 +649,7 @@ export function QuotationWizard() {
                         setSolarNewEquipmentConfirmed(e.target.checked);
                         setStepErrors((err) => ({ ...err, solarNewEquipmentConfirmed: '' }));
                       }}
-                      className="mt-1 h-4 w-4 rounded border-hairline text-action focus:ring-action"
+                      className="mt-1 h-4 w-4 rounded border-control-border-light text-navy"
                     />
                     <span>
                       I confirm my enquiry involves brand-new solar equipment (or inverter/generator
@@ -657,7 +657,7 @@ export function QuotationWizard() {
                     </span>
                   </label>
                   {stepErrors.solarNewEquipmentConfirmed && (
-                    <p className="mt-2 text-xs text-red-700" role="alert">
+                    <p className="mt-2 text-sm font-semibold text-error" role="alert">
                       {stepErrors.solarNewEquipmentConfirmed}
                     </p>
                   )}
@@ -670,7 +670,7 @@ export function QuotationWizard() {
           {currentStage.key === 'work' && (
             <div className="mt-6 space-y-6">
               <div>
-                <p className="text-sm font-medium text-ink">
+                <p className="text-sm font-semibold text-navy">
                   Select any items that apply (optional)
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2.5">
@@ -682,10 +682,10 @@ export function QuotationWizard() {
                         type="button"
                         onClick={() => toggleScopeChip(chip)}
                         className={cn(
-                          'inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs sm:text-sm transition-colors',
+                          'inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
                           active
-                            ? 'border-action bg-action text-limestone'
-                            : 'border-hairline bg-limestone text-ink hover:border-ink/40'
+                            ? 'border-navy bg-navy text-paper'
+                            : 'border-control-border-light bg-white text-navy hover:bg-stone'
                         )}
                       >
                         {active && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
@@ -697,7 +697,7 @@ export function QuotationWizard() {
               </div>
 
               <div>
-                <label htmlFor="quote-desc" className="block text-sm font-medium text-ink">
+                <label htmlFor="quote-desc" className="block text-sm font-semibold text-navy">
                   Describe what needs attention
                 </label>
                 <textarea
@@ -709,10 +709,10 @@ export function QuotationWizard() {
                     setStepErrors((err) => ({ ...err, description: '' }));
                   }}
                   placeholder="Share helpful context such as rooms affected, tripping symptoms, lighting requirements, or backup-power goals..."
-                  className="mt-2 w-full rounded-2xl border border-hairline bg-limestone/60 p-4 text-sm text-ink placeholder:text-ink-muted/60 focus:border-action focus:bg-white focus:outline-none"
+                  className="mt-2 w-full rounded-2xl border border-control-border-light bg-white p-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                 />
                 {stepErrors.description && (
-                  <p className="mt-2 text-xs text-red-700" role="alert">
+                  <p className="mt-2 text-sm font-semibold text-error" role="alert">
                     {stepErrors.description}
                   </p>
                 )}
@@ -723,18 +723,18 @@ export function QuotationWizard() {
           {/* STAGE: ATTACHMENTS */}
           {currentStage.key === 'attachments' && (
             <div className="mt-6 space-y-6">
-              <p className="text-sm sm:text-base leading-relaxed text-ink-muted">
+              <p className="text-base leading-relaxed text-muted-on-light">
                 If helpful, attach up to 3 photographs or a PDF (for example, a distribution board
                 view or site sketch). Attachments are completely optional—please avoid including
                 unnecessary personal or financial documents.
               </p>
 
-              <label className="flex cursor-pointer flex-col items-center justify-center rounded-[1.75rem] border border-dashed border-ink/30 bg-limestone/70 px-6 py-10 text-center transition-colors hover:border-action hover:bg-stone/50">
-                <FileUp className="h-7 w-7 text-action" aria-hidden="true" />
-                <span className="mt-3 font-display text-base font-medium text-ink">
+              <label className="flex cursor-pointer flex-col items-center justify-center rounded-[1.75rem] border border-dashed border-control-border-light bg-paper px-6 py-10 text-center transition-colors hover:border-navy hover:bg-stone">
+                <FileUp className="h-7 w-7 text-navy" aria-hidden="true" />
+                <span className="mt-3 font-display text-base font-semibold text-navy">
                   Choose photos or PDF
                 </span>
-                <span className="mt-1 text-xs text-ink-muted">
+                <span className="mt-1 text-sm text-muted-on-light">
                   JPG, PNG, WebP, or PDF • Max 5 MB per file • Up to 3 files
                 </span>
                 <input
@@ -747,7 +747,7 @@ export function QuotationWizard() {
               </label>
 
               {fileErrors.length > 0 && (
-                <div className="rounded-2xl border border-red-200 bg-red-50 p-4 text-xs text-red-700" role="alert">
+                <div className="rounded-2xl border border-error-border bg-error-bg p-4 text-sm font-semibold text-error" role="alert">
                   {fileErrors.map((err) => (
                     <p key={err}>{err}</p>
                   ))}
@@ -759,11 +759,11 @@ export function QuotationWizard() {
                   {files.map((file, idx) => (
                     <li
                       key={`${file.name}-${idx}`}
-                      className="flex items-center justify-between gap-3 rounded-2xl border border-hairline bg-limestone/60 px-4 py-3 text-sm"
+                      className="flex items-center justify-between gap-3 rounded-2xl border border-control-border-light bg-paper px-4 py-3 text-sm"
                     >
-                      <span className="truncate font-medium text-ink">
+                      <span className="truncate font-semibold text-navy">
                         {file.name}{' '}
-                        <span className="font-mono text-xs text-ink-muted">
+                        <span className="font-sans tabular-nums text-xs text-muted-on-light">
                           ({Math.round(file.size / 1024)} KB)
                         </span>
                       </span>
@@ -771,7 +771,7 @@ export function QuotationWizard() {
                         type="button"
                         aria-label={`Remove ${file.name}`}
                         onClick={() => removeFile(idx)}
-                        className="inline-flex h-8 w-8 items-center justify-center rounded-full text-ink-muted hover:bg-white hover:text-red-700"
+                        className="inline-flex h-8 w-8 items-center justify-center rounded-full text-muted-on-light hover:bg-white hover:text-error"
                       >
                         <Trash2 className="h-4 w-4" aria-hidden="true" />
                       </button>
@@ -800,7 +800,7 @@ export function QuotationWizard() {
 
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="quote-name" className="block text-sm font-medium text-ink">
+                  <label htmlFor="quote-name" className="block text-sm font-semibold text-navy">
                     Your name
                   </label>
                   <input
@@ -812,17 +812,17 @@ export function QuotationWizard() {
                       setFullName(e.target.value);
                       setStepErrors((err) => ({ ...err, fullName: '' }));
                     }}
-                    className="mt-2 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                    className="mt-2 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                   />
                   {stepErrors.fullName && (
-                    <p className="mt-1.5 text-xs text-red-700" role="alert">
+                    <p className="mt-1.5 text-sm font-semibold text-error" role="alert">
                       {stepErrors.fullName}
                     </p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="quote-phone" className="block text-sm font-medium text-ink">
+                  <label htmlFor="quote-phone" className="block text-sm font-semibold text-navy">
                     Telephone number
                   </label>
                   <input
@@ -835,10 +835,10 @@ export function QuotationWizard() {
                       setStepErrors((err) => ({ ...err, phone: '' }));
                     }}
                     placeholder="e.g. 082 000 0000"
-                    className="mt-2 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                    className="mt-2 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                   />
                   {stepErrors.phone && (
-                    <p className="mt-1.5 text-xs text-red-700" role="alert">
+                    <p className="mt-1.5 text-sm font-semibold text-error" role="alert">
                       {stepErrors.phone}
                     </p>
                   )}
@@ -846,7 +846,7 @@ export function QuotationWizard() {
               </div>
 
               <div>
-                <label htmlFor="quote-email" className="block text-sm font-medium text-ink">
+                <label htmlFor="quote-email" className="block text-sm font-semibold text-navy">
                   Email address {preferredContact === 'phone' ? '(optional)' : '(required for email reply)'}
                 </label>
                 <input
@@ -858,17 +858,17 @@ export function QuotationWizard() {
                     setEmail(e.target.value);
                     setStepErrors((err) => ({ ...err, email: '' }));
                   }}
-                  className="mt-2 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                  className="mt-2 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                 />
                 {stepErrors.email && (
-                  <p className="mt-1.5 text-xs text-red-700" role="alert">
+                  <p className="mt-1.5 text-sm font-semibold text-error" role="alert">
                     {stepErrors.email}
                   </p>
                 )}
               </div>
 
               <div>
-                <p className="text-sm font-medium text-ink">Preferred reply channel</p>
+                <p className="text-sm font-semibold text-navy">Preferred reply channel</p>
                 <div className="mt-2.5 flex flex-wrap gap-3">
                   {[
                     { id: 'phone' as const, label: 'Phone Call' },
@@ -879,10 +879,10 @@ export function QuotationWizard() {
                       type="button"
                       onClick={() => setPreferredContact(channel.id)}
                       className={cn(
-                        'rounded-full border px-5 py-2.5 text-sm transition-colors',
+                        'rounded-full border px-5 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
                         preferredContact === channel.id
-                          ? 'border-action bg-action text-limestone'
-                          : 'border-hairline bg-white text-ink'
+                          ? 'border-navy bg-navy text-paper'
+                          : 'border-control-border-light bg-white text-navy hover:bg-stone'
                       )}
                     >
                       {channel.label}
@@ -892,7 +892,7 @@ export function QuotationWizard() {
               </div>
 
               <div>
-                <label className="flex cursor-pointer items-start gap-3 rounded-2xl border border-hairline bg-limestone/60 p-4 text-sm text-ink-muted">
+                <label className="flex cursor-pointer items-start gap-3 rounded-2xl border border-control-border-light bg-paper p-4 text-sm text-muted-on-light">
                   <input
                     type="checkbox"
                     checked={privacyConsent}
@@ -900,7 +900,7 @@ export function QuotationWizard() {
                       setPrivacyConsent(e.target.checked);
                       setStepErrors((err) => ({ ...err, privacyConsent: '' }));
                     }}
-                    className="mt-0.5 h-4 w-4 rounded border-hairline text-action focus:ring-action"
+                    className="mt-0.5 h-4 w-4 rounded border-control-border-light text-navy"
                   />
                   <span>
                     I consent to Stardell Electrical using these details solely to review and respond
@@ -908,7 +908,7 @@ export function QuotationWizard() {
                   </span>
                 </label>
                 {stepErrors.privacyConsent && (
-                  <p className="mt-1.5 text-xs text-red-700" role="alert">
+                  <p className="mt-1.5 text-sm font-semibold text-error" role="alert">
                     {stepErrors.privacyConsent}
                   </p>
                 )}
@@ -919,23 +919,23 @@ export function QuotationWizard() {
           {/* STAGE: REVIEW */}
           {currentStage.key === 'review' && (
             <div className="mt-6 space-y-5">
-              <p className="text-sm text-ink-muted">
+              <p className="text-base text-muted-on-light">
                 Review your details below before submitting. You can edit any section without losing
                 what you have entered.
               </p>
 
-              <div className="divide-y divide-hairline rounded-2xl border border-hairline bg-limestone/60 px-5">
+              <div className="divide-y divide-surface-divider rounded-2xl border border-control-border-light bg-paper px-5">
                 <div className="flex items-start justify-between gap-4 py-4">
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-ink-muted">Service</p>
-                    <p className="mt-1 font-display text-base font-medium text-ink">
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Service</p>
+                    <p className="mt-1 font-display text-base font-semibold text-navy">
                       {selectedServiceObj ? selectedServiceObj.title : 'Not sure yet'}
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => jumpToStage(0)}
-                    className="text-xs font-medium text-action hover:underline"
+                    className="text-sm font-semibold text-navy underline underline-offset-4"
                   >
                     Edit
                   </button>
@@ -943,19 +943,19 @@ export function QuotationWizard() {
 
                 <div className="flex items-start justify-between gap-4 py-4">
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-ink-muted">Property &amp; Area</p>
-                    <p className="mt-1 text-sm font-medium text-ink">
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Property &amp; Area</p>
+                    <p className="mt-1 text-sm font-semibold text-navy">
                       {propertyType} — {suburb}
                     </p>
-                    {cocContext && <p className="mt-1 text-xs text-ink-muted">Context: {cocContext}</p>}
+                    {cocContext && <p className="mt-1 text-xs text-muted-on-light">Context: {cocContext}</p>}
                     {commercialSupply && (
-                      <p className="mt-1 text-xs text-ink-muted">Supply: {commercialSupply}</p>
+                      <p className="mt-1 text-xs text-muted-on-light">Supply: {commercialSupply}</p>
                     )}
                   </div>
                   <button
                     type="button"
                     onClick={() => jumpToStage(1)}
-                    className="text-xs font-medium text-action hover:underline"
+                    className="text-sm font-semibold text-navy underline underline-offset-4"
                   >
                     Edit
                   </button>
@@ -963,18 +963,18 @@ export function QuotationWizard() {
 
                 <div className="flex items-start justify-between gap-4 py-4">
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-ink-muted">Scope Description</p>
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Scope Description</p>
                     {scopeSelection.length > 0 && (
-                      <p className="mt-1 text-xs font-medium text-action">
+                      <p className="mt-1 text-xs font-semibold text-navy">
                         {scopeSelection.join(' • ')}
                       </p>
                     )}
-                    <p className="mt-1 text-sm leading-relaxed text-ink">{description}</p>
+                    <p className="mt-1 text-sm leading-relaxed text-navy">{description}</p>
                   </div>
                   <button
                     type="button"
                     onClick={() => jumpToStage(2)}
-                    className="text-xs font-medium text-action hover:underline"
+                    className="text-sm font-semibold text-navy underline underline-offset-4"
                   >
                     Edit
                   </button>
@@ -982,16 +982,16 @@ export function QuotationWizard() {
 
                 <div className="flex items-start justify-between gap-4 py-4">
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-ink-muted">Contact</p>
-                    <p className="mt-1 text-sm font-medium text-ink">
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Contact</p>
+                    <p className="mt-1 text-sm font-semibold text-navy">
                       {fullName} • {phone}
                     </p>
-                    <p className="mt-0.5 text-xs text-ink-muted">
+                    <p className="mt-0.5 text-xs text-muted-on-light">
                       Preferred reply: {preferredContact === 'phone' ? 'Phone Call' : 'Email'}
                       {email ? ` (${email})` : ''}
                     </p>
                     {files.length > 0 && (
-                      <p className="mt-1 text-xs text-ink-muted">
+                      <p className="mt-1 text-xs text-muted-on-light">
                         Attachments: {files.map((f) => f.name).join(', ')}
                       </p>
                     )}
@@ -999,7 +999,7 @@ export function QuotationWizard() {
                   <button
                     type="button"
                     onClick={() => jumpToStage(4)}
-                    className="text-xs font-medium text-action hover:underline"
+                    className="text-sm font-semibold text-navy underline underline-offset-4"
                   >
                     Edit
                   </button>
@@ -1009,12 +1009,12 @@ export function QuotationWizard() {
           )}
 
           {/* Navigation Buttons */}
-          <div className="mt-9 flex flex-wrap items-center justify-between gap-3 border-t border-hairline pt-6">
+          <div className="mt-9 flex flex-wrap items-center justify-between gap-3 border-t border-surface-divider pt-6">
             {stageIndex > 0 ? (
               <button
                 type="button"
                 onClick={handleBack}
-                className="inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white px-6 text-sm font-medium text-ink hover:bg-stone/60 transition-colors"
+                className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone"
               >
                 <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                 <span>Back</span>
@@ -1028,7 +1028,7 @@ export function QuotationWizard() {
                 key="wizard-continue"
                 type="button"
                 onClick={handleNext}
-                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-7 text-sm font-medium text-limestone hover:bg-action-hover"
+                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-amber px-7 text-sm font-semibold text-navy hover:bg-amber-hover"
               >
                 <span>Continue</span>
                 <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -1038,7 +1038,7 @@ export function QuotationWizard() {
                 key="wizard-submit"
                 type="submit"
                 disabled={isSubmitting}
-                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-8 text-sm font-medium text-limestone hover:bg-action-hover disabled:opacity-60"
+                className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-amber px-8 text-sm font-semibold text-navy hover:bg-amber-hover disabled:bg-control-border-light disabled:text-white"
               >
                 <span>{isSubmitting ? 'Sending Enquiry…' : 'Submit Enquiry'}</span>
                 <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -1059,33 +1059,33 @@ export function QuotationWizard() {
             </div>
           )}
 
-          <div className="rounded-[2rem] border border-hairline bg-stone/75 p-6">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-action">
+          <div className="rounded-[2rem] border border-control-border-light bg-stone p-6">
+            <p className="font-sans text-xs font-semibold uppercase tracking-[0.15em] text-muted-on-light">
               Live Enquiry Scope
             </p>
-            <h3 className="mt-2 font-display text-xl font-medium text-ink">
+            <h3 className="mt-2 font-display text-xl font-semibold text-navy">
               {selectedServiceObj ? selectedServiceObj.title : 'General Electrical Enquiry'}
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+            <p className="mt-2 text-sm leading-relaxed text-muted-on-light">
               {selectedServiceObj
                 ? selectedServiceObj.guidanceNote
                 : 'Share your location and electrical requirement and we will advise the right next step.'}
             </p>
 
             {(propertyType || suburb) && (
-              <div className="mt-4 border-t border-hairline pt-4 text-sm">
-                <p className="text-xs text-ink-muted">Property</p>
-                <p className="font-medium text-ink">
+              <div className="mt-4 border-t border-surface-divider pt-4 text-sm">
+                <p className="text-xs text-muted-on-light">Property</p>
+                <p className="font-semibold text-navy">
                   {[propertyType, suburb].filter(Boolean).join(' — ')}
                 </p>
               </div>
             )}
 
-            <div className="mt-5 border-t border-hairline pt-4 text-xs text-ink-muted">
+            <div className="mt-5 border-t border-surface-divider pt-4 text-sm text-muted-on-light">
               Prefer to speak directly? Call{' '}
               <a
                 href={SITE_INFO.phoneHref}
-                className="font-mono font-medium text-ink underline underline-offset-4"
+                className="font-sans tabular-nums font-semibold text-navy underline underline-offset-4"
               >
                 {SITE_INFO.phoneDisplay}
               </a>

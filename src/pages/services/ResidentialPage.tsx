@@ -48,32 +48,32 @@ export function ResidentialPage() {
       description="Home wiring and rewiring, plug points, dedicated appliance circuits, indoor and exterior security lighting, and protection upgrades."
     >
       {/* Warm Editorial Residential Split Hero */}
-      <section className="bg-limestone pt-24 pb-12 sm:pt-28 sm:pb-16">
+      <section className="surface-light bg-surface pt-24 pb-12 sm:pt-28 sm:pb-16">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
                 Residential Electrical
               </p>
-              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
+              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-navy">
                 {service.headline}
               </h1>
-              <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-muted">
+              <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-light">
                 {service.editorialIntro}
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link
                   to="/quote?service=residential"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"
                 >
                   <span>Request Residential Quote</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                 </Link>
                 <a
                   href={SITE_INFO.phoneHref}
-                  className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-5 font-mono text-sm font-medium text-ink hover:bg-white"
+                  className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-5 font-sans tabular-nums text-sm font-semibold text-navy hover:bg-stone"
                 >
-                  <Phone className="h-4 w-4 text-action" aria-hidden="true" />
+                  <Phone className="h-4 w-4 text-navy" aria-hidden="true" />
                   <span>{SITE_INFO.phoneDisplay}</span>
                 </a>
               </div>
@@ -94,29 +94,29 @@ export function ResidentialPage() {
       </section>
 
       {/* Hairline Scope Breakdown */}
-      <section aria-labelledby="res-scope-heading" className="bg-stone py-20 sm:py-24">
+      <section aria-labelledby="res-scope-heading" className="surface-stone bg-surface py-20 sm:py-24">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             <div className="lg:col-span-4">
               <h2
                 id="res-scope-heading"
-                className="font-display text-2xl sm:text-3xl font-medium leading-tight text-ink"
+                className="font-display text-2xl sm:text-3xl font-semibold leading-tight text-navy"
               >
                 What we handle inside and around the home
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-muted">
+              <p className="mt-4 text-base leading-[1.55] text-muted-on-light">
                 Whether updating a single room or planning wiring for an extension, every circuit is
                 laid out neatly and safely.
               </p>
             </div>
 
-            <div className="lg:col-span-8 divide-y divide-hairline border-t border-b border-hairline">
+            <div className="lg:col-span-8 divide-y divide-surface-divider border-t border-b border-surface-divider">
               {scopes.map((item) => (
                 <div key={item.title} className="grid grid-cols-1 gap-3 py-6 sm:grid-cols-12 sm:gap-6">
-                  <h3 className="sm:col-span-5 font-display text-lg font-medium text-ink">
+                  <h3 className="sm:col-span-5 font-display text-lg font-semibold text-navy">
                     {item.title}
                   </h3>
-                  <p className="sm:col-span-7 text-[0.9375rem] leading-relaxed text-ink-muted">
+                  <p className="sm:col-span-7 text-base leading-[1.55] text-muted-on-light">
                     {item.detail}
                   </p>
                 </div>
@@ -127,15 +127,15 @@ export function ResidentialPage() {
       </section>
 
       {/* What Helps Scope the Job + FAQs */}
-      <section className="bg-limestone py-20 sm:py-24">
+      <section className="surface-light bg-surface py-20 sm:py-24">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-14 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <div className="rounded-[2rem] border border-hairline bg-white/75 p-7 sm:p-9">
-                <h2 className="font-display text-2xl font-medium text-ink">
+              <div className="rounded-[2rem] border border-control-border-light bg-white p-7 sm:p-9">
+                <h2 className="font-display text-2xl font-semibold text-navy">
                   What helps scope a residential job
                 </h2>
-                <ul className="mt-5 space-y-3 text-sm leading-relaxed text-ink-muted">
+                <ul className="mt-5 space-y-3 text-base leading-relaxed text-muted-on-light">
                   <li>Property type (free-standing house, townhouse, or apartment) and suburb.</li>
                   <li>Rooms or exterior areas involved, plus approximate number of points or lights.</li>
                   <li>Whether existing wiring is staying in place or being replaced.</li>
@@ -144,7 +144,7 @@ export function ResidentialPage() {
                 <div className="mt-7">
                   <Link
                     to="/quote?service=residential"
-                    className="inline-flex h-11 items-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover transition-colors"
+                    className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"
                   >
                     <span>Start Residential Scope</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -154,10 +154,10 @@ export function ResidentialPage() {
             </div>
 
             <div className="lg:col-span-7">
-              <h2 className="font-display text-2xl sm:text-3xl font-medium text-ink">
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold text-navy">
                 Residential questions
               </h2>
-              <Accordion type="single" collapsible className="mt-6 border-t border-hairline">
+              <Accordion type="single" collapsible className="mt-6 border-t border-surface-divider">
                 {faqs.map((faq) => (
                   <AccordionItem key={faq.id} value={faq.id}>
                     <AccordionTrigger>{faq.question}</AccordionTrigger>

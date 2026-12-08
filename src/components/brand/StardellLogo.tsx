@@ -1,4 +1,3 @@
-import * as React from 'react';
 import { cn } from '@/lib/utils';
 
 interface StardellEmblemProps {
@@ -6,11 +5,10 @@ interface StardellEmblemProps {
   strokeColor?: string;
 }
 
-/**
- * Reconstructed vector geometry of the Stardell architectural star/spark mark.
- * Uses an open angular 5-point silhouette bisected by a diagonal spark channel.
- */
-export function StardellEmblem({ className = 'h-9 w-9', strokeColor = 'currentColor' }: StardellEmblemProps) {
+export function StardellEmblem({
+  className = 'h-9 w-9',
+  strokeColor = 'currentColor',
+}: StardellEmblemProps) {
   return (
     <svg
       viewBox="0 0 100 100"
@@ -40,39 +38,35 @@ interface StardellLogoProps {
   emblemClassName?: string;
 }
 
-/**
- * Official Stardell Electrical lockup: reconstructed vector emblem paired
- * with properly typeset Space Grotesk & Instrument Sans wordmark.
- */
 export function StardellLogo({
   variant = 'dark',
   showWordmark = true,
   className,
   emblemClassName = 'h-9 w-9 sm:h-10 sm:w-10',
 }: StardellLogoProps) {
-  const isLightInk = variant === 'light';
-  const primaryColor = variant === 'mono' ? 'text-black' : isLightInk ? 'text-limestone' : 'text-navy';
-  const descriptorColor =
-    variant === 'mono' ? 'text-black/80' : isLightInk ? 'text-limestone/70' : 'text-ink-muted';
+  const lockupSrc =
+    variant === 'light'
+      ? '/brand/stardell-lightning-logo-on-dark.png'
+      : '/brand/stardell-lightning-logo.png';
+
+  if (showWordmark) {
+    return (
+      <img
+        src={lockupSrc}
+        alt="Stardell Electrical"
+        className={cn('block h-auto w-40 object-contain sm:w-48', className)}
+        draggable={false}
+      />
+    );
+  }
 
   return (
-    <span className={cn('inline-flex items-center gap-3 select-none', primaryColor, className)}>
-      <StardellEmblem className={cn('shrink-0', emblemClassName)} />
-      {showWordmark && (
-        <span className="flex flex-col leading-none">
-          <span className="font-display text-[1.125rem] sm:text-[1.25rem] font-semibold tracking-[0.18em] uppercase">
-            STARDELL
-          </span>
-          <span
-            className={cn(
-              'mt-0.5 font-sans text-[0.625rem] sm:text-[0.6875rem] font-medium tracking-[0.34em] uppercase',
-              descriptorColor
-            )}
-          >
-            ELECTRICAL
-          </span>
-        </span>
-      )}
-    </span>
+    <img
+      src={variant === 'light' ? '/brand/stardell-emblem-light.svg' : '/brand/stardell-emblem-dark.svg'}
+      alt=""
+      aria-hidden="true"
+      className={cn('shrink-0 object-contain', emblemClassName, className)}
+      draggable={false}
+    />
   );
 }

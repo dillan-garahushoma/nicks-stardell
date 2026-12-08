@@ -34,15 +34,15 @@ export interface ServiceFamily {
 
 export const HERO_MEDIA = {
   desktop: {
-    webp: '/images/hero-hardware-desktop.webp',
-    webpMd: '/images/hero-hardware-desktop-md.webp',
-    jpg: '/images/hero-hardware-desktop.jpg',
-    alt: 'Studio architectural composition of a modern hybrid solar inverter, modular backup battery, and flush electrical distribution enclosure mounted on a dark slate wall',
+    webp: '/images/modern-solar-utility-room.png',
+    webpMd: '/images/modern-solar-utility-room.png',
+    jpg: '/images/modern-solar-utility-room.png',
+    alt: 'Modern utility room with a wall-mounted solar inverter, battery storage, electrical distribution equipment and warm architectural lighting',
   },
   mobile: {
-    webp: '/images/hero-hardware-mobile.webp',
-    jpg: '/images/hero-hardware-mobile.jpg',
-    alt: 'Vertical studio composition of a wall-mounted inverter, modular backup battery, and steel distribution enclosure on dark navy slate',
+    webp: '/images/modern-solar-utility-room.png',
+    jpg: '/images/modern-solar-utility-room.png',
+    alt: 'Modern solar and backup-power installation in a warm, dark utility room',
   },
 } as const;
 

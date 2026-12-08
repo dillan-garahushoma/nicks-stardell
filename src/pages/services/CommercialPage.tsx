@@ -26,25 +26,25 @@ export function CommercialPage() {
       heroTone="dark"
     >
       {/* Architectural Navy Commercial Hero */}
-      <section className="dark-surface relative overflow-hidden bg-navy pt-24 pb-14 text-limestone sm:pt-28 sm:pb-16">
+      <section className="surface-dark relative overflow-hidden bg-surface pt-24 pb-14 text-surface-text sm:pt-28 sm:pb-16">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-limestone/70">
+              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-dark">
                 Commercial &amp; Light Industrial
               </p>
-              <h1 className="mt-2 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-limestone">
+              <h1 className="mt-2 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-paper">
                 {service.headline}
               </h1>
             </div>
             <div className="lg:col-span-5">
-              <p className="text-sm sm:text-base leading-relaxed text-limestone/80">
+              <p className="text-[1.0625rem] leading-[1.55] text-muted-on-dark">
                 {service.editorialIntro}
               </p>
             </div>
           </div>
 
-          <div className="mt-7 overflow-hidden mask-organic-b bg-navy-deep shadow-studio aspect-[16/9] max-h-[430px]">
+          <div className="mt-7 overflow-hidden mask-organic-b bg-navy-raised shadow-studio aspect-[16/9] max-h-[430px]">
             <ResponsivePicture
               asset={service.heroImage}
               priority
@@ -56,16 +56,16 @@ export function CommercialPage() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
               to="/quote?service=commercial"
-              className="btn-tactile glass-pill-solid group inline-flex h-11 items-center gap-2 rounded-full px-6 text-sm font-medium"
+              className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"
             >
               <span>Request Site Assessment</span>
               <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
             </Link>
             <a
               href={SITE_INFO.phoneHref}
-              className="btn-tactile glass-pill inline-flex h-11 items-center gap-2 rounded-full px-5 font-mono text-sm font-medium"
+              className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full border border-control-border-dark px-5 font-sans tabular-nums text-sm font-semibold text-paper hover:bg-navy-raised"
             >
-              <Phone className="h-4 w-4 text-limestone/80" aria-hidden="true" />
+              <Phone className="h-4 w-4" aria-hidden="true" />
               <span>{SITE_INFO.phoneDisplay}</span>
             </a>
           </div>
@@ -73,21 +73,21 @@ export function CommercialPage() {
       </section>
 
       {/* Premises & Distribution Capabilities */}
-      <section className="bg-limestone py-20 sm:py-24">
+      <section className="surface-light bg-surface py-20 sm:py-24">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <h2 className="font-display text-2xl sm:text-3xl font-medium text-ink">
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold text-navy">
                 Premises and work handled
               </h2>
-              <p className="mt-4 text-base leading-relaxed text-ink-muted">
+              <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-light">
                 Practical electrical support tailored to shops, offices, commercial tenancies, and
                 light-industrial workshops.
               </p>
-              <ul className="mt-7 space-y-3 text-sm text-ink">
+              <ul className="mt-7 space-y-3 text-base text-navy">
                 {service.capabilities.map((item) => (
                   <li key={item} className="flex items-start gap-2.5">
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-action" aria-hidden="true" />
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-navy" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -95,11 +95,11 @@ export function CommercialPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-8">
-              <div className="rounded-[2rem] border border-hairline bg-stone/70 p-7 sm:p-9">
-                <h3 className="font-display text-xl font-medium text-ink">
+              <div className="rounded-[2rem] border border-control-border-light bg-stone p-7 sm:p-9">
+                <h3 className="font-display text-xl font-semibold text-navy">
                   Commercial scope &amp; assessment notes
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+                <p className="mt-3 text-base leading-[1.55] text-muted-on-light">
                   Commercial and light-industrial scopes frequently depend on existing supply
                   capacity, three-phase distribution layout, and operating access windows. When
                   submitting an enquiry, sharing your premises type, suburb, and whether supply is
@@ -108,10 +108,10 @@ export function CommercialPage() {
               </div>
 
               <div>
-                <h2 className="font-display text-2xl font-medium text-ink">
+                <h2 className="font-display text-2xl font-semibold text-navy">
                   Commercial questions
                 </h2>
-                <Accordion type="single" collapsible className="mt-4 border-t border-hairline">
+                <Accordion type="single" collapsible className="mt-4 border-t border-surface-divider">
                   {faqs.map((faq) => (
                     <AccordionItem key={faq.id} value={faq.id}>
                       <AccordionTrigger>{faq.question}</AccordionTrigger>

@@ -3,36 +3,26 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/lib/utils';
 
 export const buttonVariants = cva(
-  'btn-tactile inline-flex items-center justify-center gap-2.5 rounded-full font-sans text-sm font-medium whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50',
+  'btn-tactile inline-flex items-center justify-center gap-2 rounded-full font-sans font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus focus-visible:ring-offset-2 focus-visible:ring-offset-surface disabled:pointer-events-none disabled:bg-surface-border disabled:text-surface',
   {
     variants: {
       variant: {
-        solidNavy:
-          'bg-action text-limestone hover:bg-action-hover shadow-elevated',
-        solidLight:
-          'bg-limestone text-navy hover:bg-white shadow-elevated',
-        glassDark:
-          'glass-pill text-limestone',
-        glassLight:
-          'glass-pill-light text-ink hover:bg-white',
-        outlineDark:
-          'border border-hairline bg-transparent text-ink hover:bg-stone/70',
-        outlineLight:
-          'border border-limestone/30 bg-transparent text-limestone hover:bg-white/10 hover:border-limestone/50',
-        ghost:
-          'bg-transparent text-ink hover:bg-stone/60',
-        link:
-          'bg-transparent text-action underline-offset-4 hover:underline px-0',
+        primary:
+          'bg-[rgb(var(--btn-primary-bg))] text-[rgb(var(--btn-primary-text))] hover:bg-[rgb(var(--btn-primary-bg-hover))] shadow-elevated',
+        secondary:
+          'border border-[rgb(var(--btn-secondary-border))] bg-[rgb(var(--btn-secondary-bg))] text-[rgb(var(--btn-secondary-text))] hover:bg-[rgb(var(--btn-secondary-bg-hover))]',
+        quiet:
+          'bg-transparent text-[rgb(var(--btn-quiet-text))] hover:bg-[rgb(var(--btn-quiet-bg-hover))] underline-offset-4 hover:underline',
       },
       size: {
-        sm: 'h-9 px-4 text-xs',
-        md: 'h-11 px-6 text-sm',
-        lg: 'h-12 px-7 text-sm sm:text-[0.9375rem]',
+        sm: 'h-9 px-4 text-sm',
+        md: 'h-11 px-6 text-[0.9375rem]',
+        lg: 'h-12 px-7 text-base',
         icon: 'h-10 w-10 p-0',
       },
     },
     defaultVariants: {
-      variant: 'solidNavy',
+      variant: 'primary',
       size: 'md',
     },
   }

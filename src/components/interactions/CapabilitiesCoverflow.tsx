@@ -126,18 +126,10 @@ export function CapabilitiesCoverflow() {
               className={cn(
                 'absolute left-1/2 top-1/2 w-[min(90vw,360px)] sm:w-[390px] rounded-[1.75rem] border bg-white overflow-hidden',
                 isCenter
-                  ? 'border-action/60 shadow-studio'
-                  : 'border-hairline shadow-elevated cursor-pointer'
+                  ? 'border-navy shadow-studio'
+                  : 'border-control-border-light shadow-elevated cursor-pointer'
               )}
             >
-              {/* Soft subtle glow inside focused card */}
-              {isCenter && (
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute -right-14 -bottom-14 h-44 w-44 rounded-full bg-action/10 blur-2xl"
-                />
-              )}
-
               {/* Top Image Header */}
               <div className="relative h-40 w-full overflow-hidden bg-navy">
                 {slide.image && (
@@ -150,9 +142,9 @@ export function CapabilitiesCoverflow() {
                 )}
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-navy-deep/20 to-transparent"
+                  className="absolute inset-0 bg-[linear-gradient(to_top,rgb(var(--c-navy)/0.85),rgb(var(--c-navy)/0.25),transparent)]"
                 />
-                <span className="absolute left-4 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-navy-deep/80 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.12em] text-limestone backdrop-blur-sm">
+                <span className="absolute left-4 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-navy/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-paper">
                   {slide.isPolicy && <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />}
                   <span>{slide.subtitle}</span>
                 </span>
@@ -160,20 +152,20 @@ export function CapabilitiesCoverflow() {
 
               {/* Card Body */}
               <div className="relative p-6">
-                <h3 className="font-sans text-xl font-semibold text-ink leading-snug">
+                <h3 className="font-display text-xl font-semibold text-navy leading-snug">
                   {slide.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-muted line-clamp-2">
+                <p className="mt-2 text-sm leading-relaxed text-muted-on-light line-clamp-2">
                   {slide.summary}
                 </p>
 
-                <div className="my-4 h-px w-full bg-hairline" aria-hidden="true" />
+                <div className="my-4 h-px w-full bg-surface-divider" aria-hidden="true" />
 
-                <ul className="space-y-2 text-xs sm:text-[13px] text-ink/90">
+                <ul className="space-y-2 text-xs sm:text-[13px] text-navy">
                   {slide.highlights.map((pt) => (
                     <li key={pt} className="flex items-start gap-2">
                       <Check
-                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-action"
+                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-navy"
                         aria-hidden="true"
                       />
                       <span className="line-clamp-1">{pt}</span>
@@ -185,7 +177,7 @@ export function CapabilitiesCoverflow() {
                   <Link
                     to={slide.route}
                     tabIndex={isCenter ? 0 : -1}
-                    className="btn-tactile group inline-flex h-10 w-full items-center justify-center gap-2 rounded-full bg-action px-5 text-xs sm:text-sm font-semibold text-limestone hover:bg-action-hover"
+                    className="btn-tactile group inline-flex h-10 w-full items-center justify-center gap-2 rounded-full bg-amber px-5 text-xs sm:text-sm font-semibold text-navy hover:bg-amber-hover"
                   >
                     <span>{slide.ctaLabel}</span>
                     <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
@@ -201,7 +193,7 @@ export function CapabilitiesCoverflow() {
           type="button"
           onClick={() => step(-1)}
           aria-label="Previous capability"
-          className="btn-tactile absolute left-2 sm:left-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-hairline bg-white/95 text-ink shadow-elevated hover:border-action hover:bg-white"
+          className="btn-tactile absolute left-2 sm:left-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-control-border-light bg-white text-navy shadow-elevated hover:bg-stone"
         >
           <ChevronLeft className="h-5 w-5" aria-hidden="true" />
         </button>
@@ -210,7 +202,7 @@ export function CapabilitiesCoverflow() {
           type="button"
           onClick={() => step(1)}
           aria-label="Next capability"
-          className="btn-tactile absolute right-2 sm:right-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-hairline bg-white/95 text-ink shadow-elevated hover:border-action hover:bg-white"
+          className="btn-tactile absolute right-2 sm:right-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border border-control-border-light bg-white text-navy shadow-elevated hover:bg-stone"
         >
           <ChevronRight className="h-5 w-5" aria-hidden="true" />
         </button>
@@ -229,7 +221,7 @@ export function CapabilitiesCoverflow() {
               aria-current={active ? 'true' : 'false'}
               className={cn(
                 'h-2.5 rounded-full transition-all duration-200',
-                active ? 'w-7 bg-action' : 'w-2.5 bg-hairline hover:bg-ink/40'
+                active ? 'w-7 bg-navy' : 'w-2.5 bg-control-border-light hover:bg-navy'
               )}
             />
           );

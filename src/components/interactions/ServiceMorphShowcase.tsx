@@ -157,7 +157,7 @@ export function ServiceMorphShowcase({
       frameRef.current.style.borderRadius = `${lerp(R_OUT + 1, R_IN, mf)}px`;
     }
     if (scrimRef.current) {
-      scrimRef.current.style.opacity = String(1 - seg(m, 0, 0.55));
+      scrimRef.current.style.opacity = String(1 - seg(m, 0.65, 0.94));
     }
     const ctl = seg(m, 0.88, 1);
     if (ctlRef.current) {
@@ -176,7 +176,7 @@ export function ServiceMorphShowcase({
     if (titleRef.current) {
       place(titleRef.current, t);
       titleRef.current.style.width = `${t.w + 2}px`;
-      titleRef.current.style.fontSize = `${lerp(24, 28, mt)}px`;
+      titleRef.current.style.fontSize = `${lerp(22, 26, mt)}px`;
       ink(titleRef.current, t, fb);
     }
     const sub = at(g.subtitle, mt);
@@ -211,6 +211,7 @@ export function ServiceMorphShowcase({
       if (!el) return;
       const r = at(pair, m);
       place(el, r);
+      el.style.width = `${r.w + 2}px`;
       el.style.opacity = String(highlights[i]?.restOnly ? 1 - seg(m, 0, 0.25) : 1);
       ink(el, r, fb);
     });
@@ -447,7 +448,7 @@ export function ServiceMorphShowcase({
       <div ref={ghostA} className="sm-ghost sm-ghost-a" aria-hidden="true">
         <div className="sm-head">
           <div className="sm-headtxt">
-            <span className="sm-t" style={{ fontSize: 24 }}>
+            <span className="sm-t" style={{ fontSize: 22 }}>
               {title}
             </span>
             <span className="sm-a">{subtitle}</span>
@@ -477,7 +478,7 @@ export function ServiceMorphShowcase({
       <div ref={ghostB} className="sm-ghost sm-ghost-b" aria-hidden="true">
         <div className="sm-gframe" />
         <div className="sm-body">
-          <span className="sm-t" style={{ fontSize: 28 }}>
+          <span className="sm-t" style={{ fontSize: 26 }}>
             {title}
           </span>
           <span className="sm-a">{subtitle}</span>

@@ -5,6 +5,10 @@ import { SiteLayout } from '@/components/layout/SiteLayout';
 import { SITE_INFO } from '@/data/site';
 import { submitEnquiry, type SubmissionResult } from '@/lib/enquiryAdapter';
 
+const LOCALITY_MAP_EMBED_URL =
+  'https://www.openstreetmap.org/export/embed.html?bbox=30.87%2C-29.91%2C30.97%2C-29.82&layer=mapnik';
+const LOCALITY_MAP_URL = 'https://www.openstreetmap.org/#map=12/-29.864/30.915';
+
 export function ContactPage() {
   const [name, setName] = React.useState('');
   const [phone, setPhone] = React.useState('');
@@ -57,43 +61,43 @@ export function ContactPage() {
       title="Contact Stardell Electrical"
       description="Contact Stardell Electrical directly on 031 464 5099 or info@stardell.co.za, or start a guided quotation enquiry."
     >
-      <section className="bg-limestone pt-24 pb-16 sm:pt-28 sm:pb-20">
+      <section className="surface-light bg-surface pt-24 pb-16 sm:pt-28 sm:pb-20">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-5">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
                 Direct Contact
               </p>
-              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
+              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-navy">
                 Speak with Stardell Electrical.
               </h1>
-              <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-muted">
+              <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-light">
                 Call our office directly for electrical faults or straightforward enquiries, or use
                 our guided quotation experience for detailed installation scoping.
               </p>
 
-              <div className="mt-7 divide-y divide-hairline border-t border-b border-hairline">
+              <div className="mt-7 divide-y divide-surface-divider border-t border-b border-surface-divider">
                 <div className="py-4 flex items-start gap-4">
-                  <Phone className="mt-1 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
+                  <Phone className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-ink-muted">Telephone</p>
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Telephone</p>
                     <a
                       href={SITE_INFO.phoneHref}
-                      className="mt-1 block font-mono text-xl font-medium text-ink hover:text-action"
+                      className="mt-1 block font-sans tabular-nums text-xl font-semibold text-navy underline decoration-control-border-light underline-offset-4 hover:decoration-navy"
                     >
                       {SITE_INFO.phoneDisplay}
                     </a>
-                    <p className="mt-1 text-xs text-ink-muted">{SITE_INFO.hoursPendingNote}</p>
+                    <p className="mt-1 text-xs text-muted-on-light">{SITE_INFO.hoursPendingNote}</p>
                   </div>
                 </div>
 
                 <div className="py-5 flex items-start gap-4">
-                  <Mail className="mt-1 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
+                  <Mail className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-ink-muted">Email</p>
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Email</p>
                     <a
                       href={SITE_INFO.emailHref}
-                      className="mt-1 block text-lg font-medium text-ink hover:text-action"
+                      className="mt-1 block text-lg font-semibold text-navy underline decoration-control-border-light underline-offset-4 hover:decoration-navy"
                     >
                       {SITE_INFO.email}
                     </a>
@@ -101,12 +105,13 @@ export function ContactPage() {
                 </div>
 
                 <div className="py-5 flex items-start gap-4">
-                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
+                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-ink-muted">Base Area</p>
-                    <p className="mt-1 text-base font-medium text-ink">{SITE_INFO.baseLocality}</p>
-                    <p className="mt-1 text-xs text-ink-muted">
-                      Exact street unit &amp; map coordinates are withheld pending address verification.
+                    <p className="text-xs uppercase tracking-wider text-muted-on-light">Base Area</p>
+                    <p className="mt-1 text-base font-semibold text-navy">{SITE_INFO.baseLocality}</p>
+                    <p className="mt-1 text-xs text-muted-on-light">
+                      The map shows the surrounding area; contact us to confirm the exact workshop
+                      location.
                     </p>
                   </div>
                 </div>
@@ -115,36 +120,67 @@ export function ContactPage() {
               <div className="mt-8">
                 <Link
                   to="/quote"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full bg-action px-7 text-sm font-medium text-limestone hover:bg-action-hover"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-7 text-sm font-semibold text-navy hover:bg-stone"
                 >
                   <span>Open Guided Quotation Flow</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
+
+              <section aria-labelledby="contact-map-heading" className="mt-8">
+                <h2
+                  id="contact-map-heading"
+                  className="mb-3 font-display text-xl font-semibold text-navy"
+                >
+                  Find our base area
+                </h2>
+                <figure className="overflow-hidden bg-stone">
+                  <iframe
+                    src={LOCALITY_MAP_EMBED_URL}
+                    title="OpenStreetMap centered on Stardell Electrical's Queensburgh and Malvern base area"
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
+                    className="block h-[17rem] w-full sm:h-[19rem]"
+                  />
+                  <figcaption className="flex flex-col justify-between gap-2 bg-stone px-4 py-3 text-sm text-navy sm:flex-row sm:items-center">
+                    <span>{SITE_INFO.baseLocality}</span>
+                    <a
+                      href={LOCALITY_MAP_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-11 shrink-0 items-center gap-2 font-semibold transition-colors hover:text-muted-on-light"
+                    >
+                      <span>Open map</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  </figcaption>
+                </figure>
+              </section>
             </div>
 
             <div className="lg:col-span-7">
-              <div className="rounded-[2.25rem] border border-hairline bg-white p-7 sm:p-11 shadow-elevated">
+              <div className="rounded-[2.25rem] border border-control-border-light bg-white p-7 sm:p-11 shadow-elevated">
                 {result ? (
                   <div role="status" aria-live="polite" className="space-y-4">
                     <div className="flex items-start gap-3">
                       {result.status === 'delivered' ? (
-                        <CheckCircle2 className="mt-0.5 h-6 w-6 text-emerald-700" aria-hidden="true" />
+                        <CheckCircle2 className="mt-0.5 h-6 w-6 text-success" aria-hidden="true" />
                       ) : (
-                        <Info className="mt-0.5 h-6 w-6 text-action" aria-hidden="true" />
+                        <Info className="mt-0.5 h-6 w-6 text-navy" aria-hidden="true" />
                       )}
                       <div>
-                        <p className="font-mono text-xs text-ink-muted">
+                        <p className="font-sans tabular-nums text-xs text-muted-on-light">
                           Reference {result.referenceCode}
                         </p>
-                        <h2 className="mt-1 font-display text-2xl font-medium text-ink">
+                        <h2 className="mt-1 font-display text-2xl font-semibold text-navy">
                           {result.status === 'delivered'
                             ? 'Message sent'
                             : result.status === 'prototype_unconfigured'
                               ? 'Validated — endpoint not yet connected'
                               : 'Unable to send message'}
                         </h2>
-                        <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+                        <p className="mt-2 text-base leading-[1.55] text-muted-on-light">
                           {result.message}
                         </p>
                       </div>
@@ -152,12 +188,12 @@ export function ContactPage() {
                   </div>
                 ) : (
                   <form onSubmit={handleQuickSubmit} noValidate className="space-y-5">
-                    <h2 className="font-display text-2xl font-medium text-ink">
+                    <h2 className="font-display text-2xl font-semibold text-navy">
                       Send a concise enquiry
                     </h2>
-                    <p className="text-sm text-ink-muted">
+                    <p className="text-base text-muted-on-light">
                       For detailed job scoping or attaching DB board photos, use the{' '}
-                      <Link to="/quote" className="font-medium text-action underline underline-offset-4">
+                      <Link to="/quote" className="font-semibold text-navy underline underline-offset-4">
                         guided quotation flow
                       </Link>
                       .
@@ -165,7 +201,7 @@ export function ContactPage() {
 
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                       <div>
-                        <label htmlFor="contact-name" className="block text-sm font-medium text-ink">
+                        <label htmlFor="contact-name" className="block text-sm font-semibold text-navy">
                           Name
                         </label>
                         <input
@@ -173,11 +209,11 @@ export function ContactPage() {
                           type="text"
                           value={name}
                           onChange={(e) => setName(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                         />
                       </div>
                       <div>
-                        <label htmlFor="contact-phone" className="block text-sm font-medium text-ink">
+                        <label htmlFor="contact-phone" className="block text-sm font-semibold text-navy">
                           Telephone
                         </label>
                         <input
@@ -185,14 +221,14 @@ export function ContactPage() {
                           type="tel"
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                         />
                       </div>
                     </div>
 
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                       <div>
-                        <label htmlFor="contact-email" className="block text-sm font-medium text-ink">
+                        <label htmlFor="contact-email" className="block text-sm font-semibold text-navy">
                           Email (optional)
                         </label>
                         <input
@@ -200,11 +236,11 @@ export function ContactPage() {
                           type="email"
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                         />
                       </div>
                       <div>
-                        <label htmlFor="contact-suburb" className="block text-sm font-medium text-ink">
+                        <label htmlFor="contact-suburb" className="block text-sm font-semibold text-navy">
                           Suburb
                         </label>
                         <input
@@ -212,13 +248,13 @@ export function ContactPage() {
                           type="text"
                           value={suburb}
                           onChange={(e) => setSuburb(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-hairline bg-limestone/60 px-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                         />
                       </div>
                     </div>
 
                     <div>
-                      <label htmlFor="contact-message" className="block text-sm font-medium text-ink">
+                      <label htmlFor="contact-message" className="block text-sm font-semibold text-navy">
                         How can we help?
                       </label>
                       <textarea
@@ -226,16 +262,16 @@ export function ContactPage() {
                         rows={4}
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
-                        className="mt-1.5 w-full rounded-2xl border border-hairline bg-limestone/60 p-4 text-sm text-ink focus:border-action focus:bg-white focus:outline-none"
+                        className="mt-1.5 w-full rounded-2xl border border-control-border-light bg-white p-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
                       />
                     </div>
 
-                    <label className="flex cursor-pointer items-start gap-3 text-xs sm:text-sm text-ink-muted">
+                    <label className="flex cursor-pointer items-start gap-3 text-sm text-muted-on-light">
                       <input
                         type="checkbox"
                         checked={consent}
                         onChange={(e) => setConsent(e.target.checked)}
-                        className="mt-0.5 h-4 w-4 rounded border-hairline text-action"
+                        className="mt-0.5 h-4 w-4 rounded border-control-border-light text-navy"
                       />
                       <span>
                         I consent to Stardell Electrical using these details to respond to my
@@ -244,7 +280,7 @@ export function ContactPage() {
                     </label>
 
                     {error && (
-                      <p className="text-xs text-red-700" role="alert">
+                      <p className="text-sm font-semibold text-error" role="alert">
                         {error}
                       </p>
                     )}
@@ -252,7 +288,7 @@ export function ContactPage() {
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="inline-flex h-12 items-center gap-2 rounded-full bg-action px-7 text-sm font-medium text-limestone hover:bg-action-hover disabled:opacity-60 transition-colors"
+                      className="btn-tactile inline-flex h-12 items-center gap-2 rounded-full bg-amber px-7 text-sm font-semibold text-navy hover:bg-amber-hover disabled:bg-control-border-light disabled:text-white transition-colors"
                     >
                       <span>{submitting ? 'Sending…' : 'Send Enquiry'}</span>
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
