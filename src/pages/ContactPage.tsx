@@ -86,64 +86,25 @@ export function ContactPage() {
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="order-last lg:order-first lg:col-span-5">
-              <div className="border-t border-surface-divider py-5">
+              <div className="rounded-[1.5rem] border border-[#ccc] bg-white/75 p-6 shadow-[0_20px_55px_rgba(242,163,58,0.12)] backdrop-blur-md sm:p-8">
                 <div className="flex items-start gap-4">
                   <MapPin className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
                   <div>
                     <p className="text-xs uppercase tracking-wider text-muted-on-light">Operating base</p>
                     <p className="mt-1 text-base font-semibold text-navy">{SITE_INFO.baseLocality}</p>
                     <p className="mt-1 text-xs text-muted-on-light">
-                      The map shows the surrounding area; contact us to confirm the exact workshop
-                      location.
+                      Contact us to confirm the exact workshop location.
                     </p>
                   </div>
                 </div>
-              </div>
-
-              <div className="mb-8">
-                <Link
-                  to="/quote"
-                  className="btn-tactile group inline-flex min-h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone"
-                >
-                  <span>Detailed project? Start a quotation</span>
-                  <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
+                <Link to="/quote" className="btn-tactile group mt-6 inline-flex min-h-11 items-center gap-2 rounded-full border border-control-border-light bg-white/80 px-6 text-sm font-semibold text-navy hover:bg-stone">
+                  <span>Detailed project? Start a quotation</span><ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
-
-              <section aria-labelledby="contact-map-heading" className="mt-8">
-                <h2
-                  id="contact-map-heading"
-                  className="mb-3 font-display text-xl font-semibold text-navy"
-                >
-                  Find our base area
-                </h2>
-                <figure className="overflow-hidden bg-stone">
-                  <iframe
-                    src={LOCALITY_MAP_EMBED_URL}
-                    title="OpenStreetMap centered on Stardell Electrical's Queensburgh and Malvern base area"
-                    loading="lazy"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                    allowFullScreen
-                    className="block h-[17rem] w-full sm:h-[19rem]"
-                  />
-                  <figcaption className="flex flex-col justify-between gap-2 bg-stone px-4 py-3 text-sm text-navy sm:flex-row sm:items-center">
-                    <span>{SITE_INFO.baseLocality}</span>
-                    <a
-                      href={LOCALITY_MAP_URL}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-11 shrink-0 items-center gap-2 font-semibold transition-colors hover:text-muted-on-light"
-                    >
-                      <span>Open map</span>
-                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                    </a>
-                  </figcaption>
-                </figure>
-              </section>
             </div>
 
             <div className="order-first lg:order-last lg:col-span-7">
-              <div className="rounded-[2.25rem] border border-control-border-light bg-white p-7 sm:p-11 shadow-elevated">
+              <div className="rounded-[1.5rem] border border-[#ccc] bg-white/80 p-7 shadow-[0_24px_65px_rgba(242,163,58,0.15)] backdrop-blur-md sm:p-10 lg:p-11">
                 {result ? (
                   <div role="status" aria-live="polite" className="space-y-4">
                     <div className="flex items-start gap-3">
@@ -291,6 +252,29 @@ export function ContactPage() {
               </div>
             </div>
           </div>
+
+          <section aria-labelledby="contact-map-heading" className="mt-16 sm:mt-20">
+            <div className="mx-auto mb-6 flex w-full flex-col justify-between gap-3 sm:w-[80%] sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">Visit our area</p>
+                <h2 id="contact-map-heading" className="mt-2 font-display text-2xl font-semibold text-navy sm:text-3xl">Find Stardell’s base area</h2>
+              </div>
+              <a href={LOCALITY_MAP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-navy hover:text-amber">
+                <span>Open map</span><ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </div>
+            <figure className="mx-auto w-full overflow-hidden rounded-[1.25rem] bg-stone shadow-[0_22px_65px_rgba(242,163,58,0.2)] sm:w-[80%]">
+              <iframe
+                src={LOCALITY_MAP_EMBED_URL}
+                title="OpenStreetMap centered on Stardell Electrical's Queensburgh and Malvern base area"
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                className="block h-[18rem] w-full sm:h-[25rem]"
+              />
+              <figcaption className="bg-white/80 px-5 py-4 text-sm text-muted-on-light">{SITE_INFO.baseLocality}</figcaption>
+            </figure>
+          </section>
         </div>
       </section>
     </SiteLayout>

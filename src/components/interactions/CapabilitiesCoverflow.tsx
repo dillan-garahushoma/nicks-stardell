@@ -129,10 +129,10 @@ export function CapabilitiesCoverflow() {
                   : 'transform 460ms cubic-bezier(0.22, 1, 0.36, 1), opacity 380ms ease, filter 380ms ease',
               }}
               className={cn(
-                'absolute left-1/2 top-1/2 w-[min(88vw,360px)] sm:w-[390px] rounded-[1.75rem] border bg-white overflow-hidden',
+                'absolute left-1/2 top-1/2 w-[min(88vw,360px)] sm:w-[390px] rounded-[1.75rem] bg-white overflow-hidden',
                 isCenter
-                  ? 'border-navy shadow-studio'
-                  : 'border-control-border-light shadow-elevated cursor-pointer'
+                  ? 'shadow-studio'
+                  : 'shadow-elevated cursor-pointer'
               )}
             >
               {/* Top Image Header */}
@@ -198,18 +198,18 @@ export function CapabilitiesCoverflow() {
           type="button"
           onClick={() => step(-1)}
           aria-label="Previous capability"
-          className="capability-control absolute left-0 sm:left-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-transparent text-navy transition-[color,filter] hover:text-[#F2A33A] hover:drop-shadow-[0_0_8px_rgba(242,163,58,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2A33A]"
+          className="capability-control group absolute left-0 sm:left-4 top-1/2 z-40 -translate-y-1/2 flex h-12 w-12 items-center justify-center rounded-full border border-transparent bg-transparent text-[#F2A33A] transition-[border-color,box-shadow] duration-300 hover:border-[#F2A33A] hover:shadow-[0_0_0_4px_rgba(242,163,58,0.12)] focus-visible:border-[#F2A33A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2A33A]"
         >
-          <ChevronLeft className="h-5 w-5" aria-hidden="true" />
+          <ChevronLeft className="h-5 w-5 transition-transform duration-200 group-hover:scale-125" aria-hidden="true" />
         </button>
 
         <button
           type="button"
           onClick={() => step(1)}
           aria-label="Next capability"
-          className="capability-control absolute right-0 sm:right-4 top-1/2 z-40 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-transparent text-navy transition-[color,filter] hover:text-[#F2A33A] hover:drop-shadow-[0_0_8px_rgba(242,163,58,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2A33A]"
+          className="capability-control group absolute right-0 sm:right-4 top-1/2 z-40 -translate-y-1/2 flex h-12 w-12 items-center justify-center rounded-full border border-transparent bg-transparent text-[#F2A33A] transition-[border-color,box-shadow] duration-300 hover:border-[#F2A33A] hover:shadow-[0_0_0_4px_rgba(242,163,58,0.12)] focus-visible:border-[#F2A33A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F2A33A]"
         >
-          <ChevronRight className="h-5 w-5" aria-hidden="true" />
+          <ChevronRight className="h-5 w-5 transition-transform duration-200 group-hover:scale-125" aria-hidden="true" />
         </button>
       </div>
 
