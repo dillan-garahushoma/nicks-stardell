@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, Info, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Clock3, Info, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { SiteLayout } from '@/components/layout/SiteLayout';
 import { SITE_INFO } from '@/data/site';
 import { submitEnquiry, type SubmissionResult } from '@/lib/enquiryAdapter';
@@ -8,6 +8,9 @@ import { submitEnquiry, type SubmissionResult } from '@/lib/enquiryAdapter';
 const LOCALITY_MAP_EMBED_URL =
   'https://www.openstreetmap.org/export/embed.html?bbox=30.87%2C-29.91%2C30.97%2C-29.82&layer=mapnik';
 const LOCALITY_MAP_URL = 'https://www.openstreetmap.org/#map=12/-29.864/30.915';
+const WHATSAPP_URL = 'https://wa.me/27314645099';
+const BUSINESS_ADDRESS = 'Factory 2, 59 Carrick Road, Queensburgh, Malvern, 4092 (above Toms Hardware)';
+const BUSINESS_HOURS = 'Monday–Friday, 07:30–17:00';
 
 export function ContactPage() {
   const [name, setName] = React.useState('');
@@ -78,6 +81,10 @@ export function ContactPage() {
               <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.13em] text-muted-on-dark"><Mail className="h-4 w-4 text-amber" aria-hidden="true" />Email</span>
               <span className="mt-4 block break-all font-display text-lg font-semibold text-paper group-hover:text-amber sm:text-xl">{SITE_INFO.email}</span>
             </a>
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="group flex min-h-20 items-center justify-between gap-4 rounded-2xl border border-white/15 p-5 transition-colors hover:border-amber/70 hover:bg-navy-raised sm:col-span-2">
+              <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.13em] text-muted-on-dark"><MessageCircle className="h-4 w-4 text-amber" aria-hidden="true" />WhatsApp direct</span>
+              <span className="flex items-center gap-3 font-display text-lg font-semibold text-paper group-hover:text-amber sm:text-xl">Start a chat <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
+            </a>
           </div>
         </div>
       </section>
@@ -92,10 +99,19 @@ export function ContactPage() {
                   <div>
                     <p className="text-xs uppercase tracking-wider text-muted-on-light">Operating base</p>
                     <p className="mt-1 text-base font-semibold text-navy">{SITE_INFO.baseLocality}</p>
-                    <p className="mt-1 text-xs text-muted-on-light">
-                      Contact us to confirm the exact workshop location.
-                    </p>
                   </div>
+                </div>
+                <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="mt-6 flex items-start gap-4 border-t border-[#ccc] pt-5 text-navy hover:text-amber">
+                  <MessageCircle className="mt-1 h-5 w-5 shrink-0" aria-hidden="true" />
+                  <span><span className="block text-xs uppercase tracking-wider text-muted-on-light">WhatsApp direct</span><span className="mt-1 block text-sm font-semibold">Start a WhatsApp chat</span></span>
+                </a>
+                <div className="mt-5 flex items-start gap-4 border-t border-[#ccc] pt-5 text-navy">
+                  <MapPin className="mt-1 h-5 w-5 shrink-0" aria-hidden="true" />
+                  <span><span className="block text-xs uppercase tracking-wider text-muted-on-light">Street address</span><span className="mt-1 block text-sm font-semibold leading-relaxed">{BUSINESS_ADDRESS}</span></span>
+                </div>
+                <div className="mt-5 flex items-start gap-4 border-t border-[#ccc] pt-5 text-navy">
+                  <Clock3 className="mt-1 h-5 w-5 shrink-0" aria-hidden="true" />
+                  <span><span className="block text-xs uppercase tracking-wider text-muted-on-light">Operating hours</span><span className="mt-1 block text-sm font-semibold">{BUSINESS_HOURS}</span></span>
                 </div>
                 <Link to="/quote" className="btn-tactile group mt-6 inline-flex min-h-11 items-center gap-2 rounded-full border border-control-border-light bg-white/80 px-6 text-sm font-semibold text-navy hover:bg-stone">
                   <span>Detailed project? Start a quotation</span><ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -131,7 +147,7 @@ export function ContactPage() {
                     </div>
                   </div>
                 ) : (
-                  <form onSubmit={handleQuickSubmit} noValidate className="space-y-5">
+                  <form onSubmit={handleQuickSubmit} noValidate className="space-y-6">
                     <div className="border-b border-surface-divider pb-5">
                       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">Quick enquiry</p>
                       <h2 className="mt-2 font-display text-2xl font-semibold text-navy sm:text-3xl">Send a quick enquiry</h2>
@@ -144,7 +160,7 @@ export function ContactPage() {
                       .
                     </p>
 
-                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-5">
                       <div>
                         <label htmlFor="contact-name" className="block text-sm font-semibold text-navy">
                           Name <span aria-hidden="true">*</span>
@@ -153,10 +169,11 @@ export function ContactPage() {
                           id="contact-name"
                           type="text"
                           autoComplete="name"
+                          placeholder="Your name"
                           required
                           value={name}
                           onChange={(e) => setName(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
+                          className="mt-2 h-12 w-full rounded-xl border border-[#ccc] bg-white/70 px-4 text-base text-navy placeholder:text-muted-on-light focus:border-amber focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber/35"
                         />
                       </div>
                       <div>
@@ -167,15 +184,16 @@ export function ContactPage() {
                           id="contact-phone"
                           type="tel"
                           autoComplete="tel"
+                          placeholder="031 464 5099"
                           required
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
+                          className="mt-2 h-12 w-full rounded-xl border border-[#ccc] bg-white/70 px-4 text-base text-navy placeholder:text-muted-on-light focus:border-amber focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber/35"
                         />
                       </div>
                     </div>
 
-                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-5">
                       <div>
                         <label htmlFor="contact-email" className="block text-sm font-semibold text-navy">
                           Email (optional)
@@ -184,9 +202,10 @@ export function ContactPage() {
                           id="contact-email"
                           type="email"
                           autoComplete="email"
+                          placeholder="you@example.co.za"
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
+                          className="mt-2 h-12 w-full rounded-xl border border-[#ccc] bg-white/70 px-4 text-base text-navy placeholder:text-muted-on-light focus:border-amber focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber/35"
                         />
                       </div>
                       <div>
@@ -197,9 +216,10 @@ export function ContactPage() {
                           id="contact-suburb"
                           type="text"
                           autoComplete="address-level2"
+                          placeholder="Queensburgh or nearby area"
                           value={suburb}
                           onChange={(e) => setSuburb(e.target.value)}
-                          className="mt-1.5 h-12 w-full rounded-2xl border border-control-border-light bg-white px-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
+                          className="mt-2 h-12 w-full rounded-xl border border-[#ccc] bg-white/70 px-4 text-base text-navy placeholder:text-muted-on-light focus:border-amber focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber/35"
                         />
                       </div>
                     </div>
@@ -213,9 +233,10 @@ export function ContactPage() {
                         rows={4}
                         required
                         minLength={10}
+                        placeholder="Briefly describe the electrical work or issue."
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
-                        className="mt-1.5 w-full rounded-2xl border border-control-border-light bg-white p-4 text-base text-navy placeholder:text-muted-on-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus"
+                        className="mt-2 w-full rounded-xl border border-[#ccc] bg-white/70 p-4 text-base text-navy placeholder:text-muted-on-light focus:border-amber focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber/35"
                       />
                     </div>
 
@@ -242,7 +263,7 @@ export function ContactPage() {
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="btn-tactile inline-flex h-12 items-center gap-2 rounded-full bg-amber px-7 text-sm font-semibold text-navy hover:bg-amber-hover disabled:bg-control-border-light disabled:text-white transition-colors"
+                      className="btn-tactile inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-amber px-7 text-sm font-semibold uppercase tracking-[0.08em] text-navy hover:bg-amber-hover disabled:bg-control-border-light disabled:text-white transition-colors"
                     >
                       <span>{submitting ? 'Sending…' : 'Send Enquiry'}</span>
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
