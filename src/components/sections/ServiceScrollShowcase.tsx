@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { SERVICE_FAMILIES, type ServiceId } from '@/data/services';
 import { ResponsivePicture } from '@/components/ui/ResponsivePicture';
+import { buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 
 export function ServiceScrollShowcase() {
@@ -10,30 +11,36 @@ export function ServiceScrollShowcase() {
   const itemRefs = React.useRef<Record<string, HTMLElement | null>>({});
 
   React.useEffect(() => {
-    const elements = Object.values(itemRefs.current).filter(Boolean) as HTMLElement[];
-    if (elements.length === 0) return;
+    const syncActiveOnScroll = () => {
+      const elements = Object.values(itemRefs.current).filter(Boolean) as HTMLElement[];
+      if (elements.length === 0) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleEntries = entries.filter((entry) => entry.isIntersecting);
-        if (visibleEntries.length === 0) return;
-        const center = window.innerHeight * 0.45;
-        visibleEntries.sort(
-          (a, b) =>
-            Math.abs(a.boundingClientRect.top + a.boundingClientRect.height / 2 - center) -
-            Math.abs(b.boundingClientRect.top + b.boundingClientRect.height / 2 - center)
-        );
-        const topId = visibleEntries[0].target.getAttribute('data-service-id') as ServiceId | null;
-        if (topId) setActiveId(topId);
-      },
-      {
-        rootMargin: '-25% 0px -35% 0px',
-        threshold: [0.15, 0.4, 0.7],
+      const focalY = window.innerHeight * 0.48;
+      let bestId: ServiceId | null = null;
+      let bestDist = Infinity;
+
+      for (const el of elements) {
+        if (el.getClientRects().length === 0) continue;
+        const rect = el.getBoundingClientRect();
+        if (rect.bottom < 0 || rect.top > window.innerHeight) continue;
+        const center = rect.top + rect.height / 2;
+        const dist = Math.abs(center - focalY);
+        if (dist < bestDist) {
+          bestDist = dist;
+          bestId = el.getAttribute('data-service-id') as ServiceId | null;
+        }
       }
-    );
 
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+      if (bestId) setActiveId(bestId);
+    };
+
+    syncActiveOnScroll();
+    window.addEventListener('scroll', syncActiveOnScroll, { passive: true });
+    window.addEventListener('resize', syncActiveOnScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', syncActiveOnScroll);
+      window.removeEventListener('resize', syncActiveOnScroll);
+    };
   }, []);
 
   const activeService =
@@ -42,39 +49,38 @@ export function ServiceScrollShowcase() {
   return (
     <section
       aria-labelledby="services-showcase-heading"
-      className="dark-surface relative bg-navy text-limestone py-20 sm:py-24"
+      className="surface-dark relative bg-surface text-surface-text py-20 sm:py-24"
     >
       {/* Top Organic Transition */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 -top-px h-10 sm:h-16 overflow-hidden"
       >
-        <svg viewBox="0 0 1440 72" preserveAspectRatio="none" className="h-full w-full fill-limestone">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none" className="h-full w-full fill-paper">
           <path d="M0,0 L1440,0 L1440,28 C1060,74 420,-8 0,44 Z" />
         </svg>
       </div>
 
       <div className="mx-auto max-w-[1380px] px-5 pt-4 sm:px-8">
-        {/* Clean Editorial Header */}
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between pb-10 border-b border-white/15">
+        <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between pb-10 border-b border-surface-divider">
           <div className="max-w-2xl">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.18em] text-limestone/70">
-              Core Disciplines
-            </p>
             <h2
               id="services-showcase-heading"
-              className="mt-2.5 font-display text-[clamp(1.9rem,3.1vw,2.75rem)] font-medium leading-[1.1] text-limestone"
+              className="font-display text-[clamp(1.8rem,3.1vw,2.65rem)] font-bold leading-[1.1] text-paper"
             >
               Five electrical disciplines, treated with equal care.
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-limestone/75">
+            <p className="mt-3 text-[1.0625rem] leading-[1.55] text-muted-on-dark">
               From residential circuits and commercial distribution to fault diagnostics, CoC
               protection, and brand-new solar or backup integration.
             </p>
           </div>
           <Link
             to="/services"
-            className="btn-tactile glass-pill group inline-flex h-11 shrink-0 items-center gap-2 rounded-full px-6 text-sm font-medium self-start sm:self-auto"
+            className={cn(
+              buttonVariants({ variant: 'secondary', size: 'md' }),
+              'group shrink-0 self-start sm:self-auto'
+            )}
           >
             <span>Explore All Services</span>
             <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -83,7 +89,7 @@ export function ServiceScrollShowcase() {
 
         {/* Desktop Scroll-Linked Narrative + Sticky Stage */}
         <div className="mt-10 hidden lg:grid lg:grid-cols-12 lg:gap-12 lg:items-start">
-          <div className="lg:col-span-5 space-y-3">
+          <div className="lg:col-span-5 space-y-4">
             {SERVICE_FAMILIES.map((service) => {
               const isActive = service.id === activeId;
               return (
@@ -93,40 +99,32 @@ export function ServiceScrollShowcase() {
                     itemRefs.current[service.id] = el;
                   }}
                   data-service-id={service.id}
+                  data-active={isActive}
                   onMouseEnter={() => setActiveId(service.id)}
                   className={cn(
-                    'rounded-2xl border p-6 transition-all duration-300',
+                    'service-scroll-card rounded-2xl border p-6 transition-all duration-300 ease-out motion-reduce:transition-none',
                     isActive
-                      ? 'border-white/30 bg-white/5 shadow-elevated'
-                      : 'border-white/10 bg-transparent hover:border-white/20'
+                      ? 'border-control-border-dark border-l-4 border-l-amber bg-navy-raised shadow-studio'
+                      : 'border-control-border-dark/50 bg-transparent hover:border-control-border-dark'
                   )}
                 >
                   <button
                     type="button"
                     onClick={() => setActiveId(service.id)}
-                    className="w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limestone/70 rounded-lg"
+                    className="w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus rounded-lg"
                   >
-                    <div className="flex items-center justify-between gap-3">
-                      <h3
-                        className={cn(
-                          'font-sans text-xl font-semibold tracking-tight transition-colors duration-200',
-                          isActive ? 'text-white' : 'text-limestone/60 hover:text-limestone/90'
-                        )}
-                      >
-                        {service.title}
-                      </h3>
-                      <span
-                        aria-hidden="true"
-                        className={cn(
-                          'h-2 w-2 rounded-full transition-colors',
-                          isActive ? 'bg-limestone' : 'bg-white/20'
-                        )}
-                      />
-                    </div>
+                    <h3
+                      className={cn(
+                        'font-display text-xl font-semibold tracking-tight transition-colors',
+                        isActive ? 'text-paper' : 'text-muted-on-dark'
+                      )}
+                    >
+                      {service.title}
+                    </h3>
                     <p
                       className={cn(
-                        'mt-2.5 text-sm leading-relaxed transition-colors duration-200',
-                        isActive ? 'text-limestone/80' : 'text-limestone/50'
+                        'mt-2.5 text-[0.96875rem] leading-[1.55] transition-colors',
+                        isActive ? 'text-paper' : 'text-muted-on-dark'
                       )}
                     >
                       {service.summary}
@@ -134,20 +132,16 @@ export function ServiceScrollShowcase() {
                   </button>
 
                   {isActive && (
-                    <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
-                      <div className="flex flex-wrap gap-1.5">
-                        {service.scopeHighlights.map((highlight) => (
-                          <span
-                            key={highlight}
-                            className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs text-limestone/90"
-                          >
-                            {highlight}
-                          </span>
-                        ))}
-                      </div>
+                    <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-surface-divider pt-4">
+                      <p className="text-sm font-semibold text-muted-on-dark">
+                        {service.scopeHighlights.join(' · ')}
+                      </p>
                       <Link
                         to={service.route}
-                        className="btn-tactile glass-pill-solid group inline-flex h-9 items-center gap-1.5 rounded-full px-4 text-xs font-medium"
+                        className={cn(
+                          buttonVariants({ variant: 'secondary', size: 'sm' }),
+                          'group'
+                        )}
                       >
                         <span>Explore</span>
                         <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
@@ -160,7 +154,7 @@ export function ServiceScrollShowcase() {
           </div>
 
           <div className="lg:col-span-7 lg:sticky lg:top-24">
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-navy-deep shadow-studio aspect-[4/3]">
+            <div className="relative overflow-hidden rounded-[2rem] border border-control-border-dark bg-navy-raised shadow-studio aspect-[16/11] max-h-[calc(100vh-7.5rem)] w-full">
               {SERVICE_FAMILIES.map((service) => (
                 <div
                   key={service.id}
@@ -180,24 +174,27 @@ export function ServiceScrollShowcase() {
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-navy-deep/90 via-navy-deep/20 to-transparent"
+                    className="absolute inset-0 bg-[linear-gradient(to_top,rgb(var(--c-navy)/0.88),rgb(var(--c-navy)/0.2),transparent)]"
                   />
                 </div>
               ))}
 
-              {/* Glass caption overlay at bottom of sticky stage */}
-              <div className="absolute inset-x-5 bottom-5 z-20 flex flex-col gap-4 rounded-2xl border border-white/15 bg-navy-deep/90 p-5 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
+              {/* Restored frosted dark glass caption overlay over the image */}
+              <div className="glass-caption-dark absolute inset-x-5 bottom-5 z-20 flex flex-col gap-4 rounded-2xl p-5 sm:flex-row sm:items-center sm:justify-between">
                 <div className="max-w-md">
-                  <p className="font-sans text-lg font-semibold text-white">
+                  <p className="font-display text-lg font-semibold text-paper">
                     {activeService.title}
                   </p>
-                  <p className="mt-1 text-sm leading-relaxed text-limestone/80">
+                  <p className="mt-1 text-sm leading-relaxed text-muted-on-dark">
                     {activeService.guidanceNote}
                   </p>
                 </div>
                 <Link
                   to={activeService.route}
-                  className="btn-tactile glass-pill-solid group inline-flex h-10 shrink-0 items-center gap-2 rounded-full px-5 text-sm font-medium"
+                  className={cn(
+                    buttonVariants({ variant: 'primary', size: 'md' }),
+                    'group shrink-0'
+                  )}
                 >
                   <span>Open Page</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -210,8 +207,8 @@ export function ServiceScrollShowcase() {
         {/* Mobile Natural Editorial Sequence */}
         <div className="mt-10 space-y-10 lg:hidden">
           {SERVICE_FAMILIES.map((service) => (
-            <article key={service.id} className="border-b border-white/15 pb-9 last:border-b-0">
-              <div className="overflow-hidden rounded-3xl border border-white/15 aspect-[4/3] bg-navy-deep">
+            <article key={service.id} className="border-b border-surface-divider pb-9 last:border-b-0">
+              <div className="overflow-hidden rounded-3xl border border-control-border-dark aspect-[4/3] bg-navy-raised">
                 <ResponsivePicture
                   asset={service.heroImage}
                   priority
@@ -219,26 +216,22 @@ export function ServiceScrollShowcase() {
                   className="h-full w-full"
                 />
               </div>
-              <h3 className="mt-5 font-sans text-xl font-semibold text-white">
+              <h3 className="mt-5 font-display text-xl font-semibold text-paper">
                 {service.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-limestone/80">
+              <p className="mt-2 text-base leading-[1.55] text-muted-on-dark">
                 {service.summary}
               </p>
-              <div className="mt-4 flex flex-wrap items-center gap-2">
-                {service.scopeHighlights.map((item) => (
-                  <span
-                    key={item}
-                    className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs text-limestone/90"
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
+              <p className="mt-3 text-sm font-semibold text-muted-on-dark">
+                {service.scopeHighlights.join(' · ')}
+              </p>
               <div className="mt-5">
                 <Link
                   to={service.route}
-                  className="btn-tactile glass-pill-solid group inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-medium"
+                  className={cn(
+                    buttonVariants({ variant: 'secondary', size: 'md' }),
+                    'group'
+                  )}
                 >
                   <span>Explore {service.shortTitle}</span>
                   <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
@@ -254,7 +247,7 @@ export function ServiceScrollShowcase() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 -bottom-px h-10 sm:h-16 overflow-hidden"
       >
-        <svg viewBox="0 0 1440 72" preserveAspectRatio="none" className="h-full w-full fill-limestone">
+        <svg viewBox="0 0 1440 72" preserveAspectRatio="none" className="h-full w-full fill-paper">
           <path d="M0,72 L0,28 C420,76 1060,-8 1440,38 L1440,72 Z" />
         </svg>
       </div>

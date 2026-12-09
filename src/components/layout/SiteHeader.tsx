@@ -1,8 +1,9 @@
 import * as React from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { ArrowRight, Menu, Phone, X } from 'lucide-react';
+import { ArrowRight, Menu, MessageCircle, X } from 'lucide-react';
 import { StardellLogo } from '@/components/brand/StardellLogo';
-import { PRIMARY_NAV, SITE_INFO } from '@/data/site';
+import { buttonVariants } from '@/components/ui/button';
+import { getConfirmedWhatsAppHref, PRIMARY_NAV } from '@/data/site';
 import { SERVICE_FAMILIES } from '@/data/services';
 import { cn } from '@/lib/utils';
 
@@ -10,10 +11,13 @@ interface SiteHeaderProps {
   heroTone?: 'dark' | 'light';
 }
 
+const HEADER_NAV = [{ label: 'Home', to: '/' }, ...PRIMARY_NAV];
+
 export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
   const [scrolled, setScrolled] = React.useState(false);
   const [drawerOpen, setDrawerOpen] = React.useState(false);
   const location = useLocation();
+  const whatsAppHref = getConfirmedWhatsAppHref();
 
   React.useEffect(() => {
     setDrawerOpen(false);
@@ -40,39 +44,36 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-50',
+        'fixed inset-x-0 top-0 z-50 glass-navigation transition-colors duration-200',
         overDarkHero
-          ? 'border-b border-white/10 bg-navy-deep/90 text-limestone backdrop-blur-md'
-          : 'border-b border-hairline bg-limestone/95 text-ink shadow-sm backdrop-blur-md'
+          ? 'surface-dark text-surface-text'
+          : 'surface-light text-surface-text'
       )}
     >
-      <div className="mx-auto flex h-[4.5rem] max-w-[1380px] items-center justify-between gap-6 px-5 sm:px-8">
+      <div className="mx-auto flex h-[4.5rem] max-w-[1380px] items-center justify-between gap-4 px-5 sm:gap-6 sm:px-8">
         <Link
           to="/"
           aria-label="Stardell Electrical — Home"
-          className="rounded-full py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action"
+          className="shrink-0 rounded-sm py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
         >
           <StardellLogo
             variant={overDarkHero ? 'light' : 'dark'}
-            emblemClassName="h-8 w-8 sm:h-9 sm:w-9"
+            className="w-[min(10rem,46vw)] sm:w-48"
           />
         </Link>
 
-        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-8">
-          {PRIMARY_NAV.map((item) => (
+        <nav aria-label="Primary navigation" className="ml-auto hidden items-center gap-7 lg:flex">
+          {HEADER_NAV.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
+              end={item.to === '/'}
               className={({ isActive }) =>
                 cn(
-                  'relative text-sm font-medium transition-colors py-1.5',
-                  overDarkHero
-                    ? isActive
-                      ? 'text-white'
-                      : 'text-limestone/80 hover:text-white'
-                    : isActive
-                      ? 'text-action'
-                      : 'text-ink/80 hover:text-ink'
+                  'relative py-1.5 text-[0.9375rem] transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus focus-visible:ring-offset-4 focus-visible:ring-offset-surface',
+                  isActive
+                    ? 'font-semibold text-surface-text'
+                    : 'font-normal text-surface-muted hover:text-surface-text'
                 )
               }
             >
@@ -84,7 +85,7 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
                       aria-hidden="true"
                       className={cn(
                         'absolute inset-x-0 -bottom-0.5 h-[2px] rounded-full',
-                        overDarkHero ? 'bg-limestone' : 'bg-action'
+                        overDarkHero ? 'bg-amber' : 'bg-navy'
                       )}
                     />
                   )}
@@ -94,21 +95,6 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center">
-          <Link
-            to="/quote"
-            className={cn(
-              'btn-tactile group inline-flex h-10 items-center gap-2 rounded-full px-5 text-sm font-medium shadow-elevated whitespace-nowrap',
-              overDarkHero
-                ? 'bg-limestone text-navy hover:bg-white'
-                : 'bg-action text-limestone hover:bg-action-hover'
-            )}
-          >
-            <span>Request a Quotation</span>
-            <ArrowRight className="btn-arrow h-3.5 w-3.5" aria-hidden="true" />
-          </Link>
-        </div>
-
         <div className="flex items-center gap-2 lg:hidden">
           <button
             type="button"
@@ -117,10 +103,8 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
             aria-label={drawerOpen ? 'Close navigation menu' : 'Open navigation menu'}
             onClick={() => setDrawerOpen((v) => !v)}
             className={cn(
-              'inline-flex h-10 w-10 items-center justify-center rounded-full border transition-colors',
-              overDarkHero
-                ? 'border-white/25 bg-white/10 text-limestone'
-                : 'border-hairline bg-white text-ink'
+              'inline-flex h-11 w-11 items-center justify-center rounded-full bg-transparent text-surface-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus focus-visible:ring-offset-2 focus-visible:ring-offset-surface',
+              overDarkHero ? 'hover:bg-white/10' : 'hover:bg-stone'
             )}
           >
             {drawerOpen ? (
@@ -136,36 +120,34 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
       {drawerOpen && (
         <div
           id="mobile-nav-drawer"
-          className="lg:hidden border-t border-hairline bg-limestone text-ink max-h-[calc(100svh-4.5rem)] overflow-y-auto px-5 py-6 shadow-studio"
+          className="surface-light max-h-[calc(100svh-4.5rem)] overflow-y-auto bg-paper px-5 py-6 text-navy shadow-studio lg:hidden"
         >
           <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
-            <Link
-              to="/"
-              className="rounded-2xl px-3 py-3 font-display text-xl font-medium text-ink hover:bg-stone/70"
-            >
-              Home
-            </Link>
-            {PRIMARY_NAV.map((item) => (
-              <Link
+            {HEADER_NAV.map((item) => (
+              <NavLink
                 key={item.to}
                 to={item.to}
-                className="rounded-2xl px-3 py-3 font-display text-xl font-medium text-ink hover:bg-stone/70"
+                end={item.to === '/'}
+                className={({ isActive }) =>
+                  cn(
+                    'rounded-lg px-3 py-3 font-display text-lg font-semibold transition-colors',
+                    isActive ? 'bg-stone text-navy' : 'text-navy hover:bg-stone'
+                  )
+                }
               >
                 {item.label}
-              </Link>
+              </NavLink>
             ))}
           </nav>
 
-          <div className="mt-5 border-t border-hairline pt-5">
-            <p className="px-3 text-xs font-medium uppercase tracking-[0.14em] text-ink-muted">
-              Service Families
-            </p>
+          <div className="mt-5 pt-2">
+            <p className="px-3 text-sm font-semibold text-muted-on-light">Services</p>
             <div className="mt-2 flex flex-col gap-1">
               {SERVICE_FAMILIES.map((service) => (
                 <Link
                   key={service.id}
                   to={service.route}
-                  className="rounded-xl px-3 py-2.5 text-sm font-medium text-ink/90 hover:bg-stone/70"
+                  className="rounded-xl px-3 py-2.5 text-base font-semibold text-navy hover:bg-stone"
                 >
                   {service.title}
                 </Link>
@@ -173,21 +155,35 @@ export function SiteHeader({ heroTone = 'light' }: SiteHeaderProps) {
             </div>
           </div>
 
-          <div className="mt-6 flex flex-col gap-3 border-t border-hairline pt-6">
+          <div className="mt-6 flex flex-col gap-3 pt-2">
+            {whatsAppHref && (
+              <a
+                href={whatsAppHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cn(
+                  buttonVariants({ variant: 'secondary', size: 'md' }),
+                  'w-full'
+                )}
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <span>WhatsApp</span>
+              </a>
+            )}
+
             <Link
               to="/quote"
-              className="btn-tactile group inline-flex h-12 items-center justify-center gap-2 rounded-full bg-action px-6 text-sm font-medium text-limestone hover:bg-action-hover"
+              className={cn(
+                buttonVariants({
+                  variant: whatsAppHref ? 'quiet' : 'secondary',
+                  size: 'md',
+                }),
+                'group w-full'
+              )}
             >
               <span>Request a Quotation</span>
               <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
             </Link>
-            <a
-              href={SITE_INFO.phoneHref}
-              className="btn-tactile inline-flex h-11 items-center justify-center gap-2 rounded-full border border-hairline bg-white px-6 font-mono text-sm font-medium text-ink"
-            >
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              <span>Call {SITE_INFO.phoneDisplay}</span>
-            </a>
           </div>
         </div>
       )}

@@ -1,50 +1,74 @@
 @font-face {
-  font-family: 'Space Grotesk';
-  src: url('/fonts/space-grotesk-latin-wght-normal.woff2') format('woff2');
-  font-weight: 300 700;
+  font-family: 'Archivo';
+  src: url('/fonts/archivo-latin-standard-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Instrument Sans';
-  src: url('/fonts/instrument-sans-latin-wght-normal.woff2') format('woff2');
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'JetBrains Mono';
-  src: url('/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
-  font-weight: 400 700;
+  font-family: 'Source Sans 3';
+  src: url('/fonts/source-sans-3-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 900;
   font-style: normal;
   font-display: swap;
 }
 
 :root {
-  --bg-limestone: #f6f5f1;
-  --bg-white: #ffffff;
-  --bg-stone: #eae7df;
-  --bg-navy: #0b1b2b;
-  --bg-navy-deep: #07121e;
+  /* Core palette (RGB channels consumed by Tailwind <alpha-value> and CSS rgb()) */
+  --c-navy: 11 27 43;
+  --c-navy-raised: 19 39 61;
+  --c-paper: 246 245 241;
+  --c-stone: 234 231 223;
+  --c-white: 255 255 255;
+  --c-amber: 242 163 58;
+  --c-amber-hover: 255 182 84;
+  --c-muted-light: 74 85 99;
+  --c-muted-dark: 184 192 202;
+  --c-border-light: 118 125 135;
+  --c-border-dark: 111 129 150;
 
-  --text-main: #0f1c2a;
-  --text-muted: #4a5563;
-  --text-light: #f6f5f1;
-  --text-light-muted: rgba(246, 245, 241, 0.72);
+  /* Form validation semantic colours (kept strictly for errors and success) */
+  --c-error: 185 28 28;
+  --c-error-bg: 254 242 242;
+  --c-error-border: 254 202 202;
+  --c-success: 4 120 87;
+  --c-success-bg: 236 253 245;
 
-  --action-primary: #0f4c81;
-  --action-hover: #0a365c;
-  --accent-cobalt: #002ee6;
+  /* Default semantic surface tokens (light paper baseline) */
+  --surface-bg: var(--c-paper);
+  --surface-card: var(--c-white);
+  --surface-text: var(--c-navy);
+  --surface-muted: var(--c-muted-light);
+  --surface-border: var(--c-border-light);
+  --surface-divider: var(--c-navy);
+  --surface-divider-alpha: 0.16;
+  --surface-focus: var(--c-navy);
 
-  --border-subtle: #d6d2c7;
-  --border-dark: rgba(246, 245, 241, 0.14);
+  /* Semantic button tokens */
+  --btn-primary-bg: var(--c-amber);
+  --btn-primary-bg-hover: var(--c-amber-hover);
+  --btn-primary-text: var(--c-navy);
+  --btn-secondary-bg: transparent;
+  --btn-secondary-bg-hover: var(--c-stone);
+  --btn-secondary-text: var(--c-navy);
+  --btn-secondary-border: var(--c-border-light);
+  --btn-quiet-text: var(--c-navy);
+  --btn-quiet-bg-hover: var(--c-stone);
 
-  --font-display: 'Space Grotesk', system-ui, sans-serif;
-  --font-sans: 'Instrument Sans', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  /* Shadows & image-backed overlays derived from core tokens */
+  --shadow-studio: 0 28px 70px -24px rgb(var(--c-navy) / 0.28);
+  --shadow-elevated: 0 18px 44px -18px rgb(var(--c-navy) / 0.16);
+  --shadow-glass: inset 0 1px 0 rgb(var(--c-white) / 0.28), 0 14px 36px -14px rgb(var(--c-navy) / 0.45);
+  --shadow-morph-card: 0 32px 72px -28px rgb(var(--c-navy) / 0.36), 0 0 0 1px rgb(var(--c-navy) / 0.14);
+  --shadow-morph-btn: 0 12px 26px -10px rgb(var(--c-navy) / 0.32);
 
+  /* Typography */
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-sans: 'Source Sans 3', system-ui, sans-serif;
+
+  /* Motion easings */
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-out-quart: cubic-bezier(0.22, 1, 0.36, 1);
 }

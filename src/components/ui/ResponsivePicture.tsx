@@ -35,7 +35,7 @@ export function ResponsivePicture({
         height={height}
         loading={priority ? 'eager' : 'lazy'}
         decoding={priority ? 'sync' : 'async'}
-        fetchPriority={priority ? 'high' : undefined}
+        {...{ fetchpriority: priority ? 'high' : undefined }}
         className={cn('block h-full w-full object-cover', imgClassName)}
       />
     </picture>

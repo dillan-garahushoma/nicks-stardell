@@ -20,22 +20,22 @@ function NotFoundPage() {
       title="Page Not Found | Stardell Electrical"
       description="The requested page could not be found."
     >
-      <section className="bg-limestone pt-36 pb-28">
+      <section className="surface-light bg-surface pt-36 pb-28">
         <div className="mx-auto max-w-2xl px-5 sm:px-8 text-center">
-          <h1 className="font-display text-4xl font-medium text-ink">Page not found</h1>
-          <p className="mt-4 text-base text-ink-muted">
+          <h1 className="font-display text-4xl font-bold text-navy">Page not found</h1>
+          <p className="mt-4 text-[1.0625rem] text-muted-on-light">
             The page you requested may have moved. Explore our services or return to the homepage.
           </p>
           <div className="mt-8 flex justify-center gap-3">
             <Link
               to="/"
-              className="inline-flex h-11 items-center rounded-full bg-action px-6 text-sm font-medium text-limestone"
+              className="btn-tactile inline-flex h-11 items-center rounded-full bg-amber px-6 text-sm font-semibold text-navy hover:bg-amber-hover"
             >
               Return Home
             </Link>
             <Link
               to="/services"
-              className="inline-flex h-11 items-center rounded-full border border-hairline bg-white px-6 text-sm font-medium text-ink"
+              className="btn-tactile inline-flex h-11 items-center rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone"
             >
               Explore Services
             </Link>

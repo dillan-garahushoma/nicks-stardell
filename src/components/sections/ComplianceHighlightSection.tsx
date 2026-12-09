@@ -2,54 +2,53 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { ComplianceSchematic } from '@/components/interactions/ComplianceSchematic';
 import { RevealOnScroll } from '@/components/interactions/RevealOnScroll';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 
 export function ComplianceHighlightSection() {
   return (
     <section
       aria-labelledby="compliance-home-heading"
-      className="dark-surface relative bg-navy text-limestone py-16 sm:py-20"
+      className="surface-dark relative bg-surface text-surface-text py-16 sm:py-22"
     >
       <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
         <RevealOnScroll className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-14">
           <div className="lg:col-span-5">
-            <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-limestone/70">
-              Compliance &amp; Protection
-            </p>
             <h2
               id="compliance-home-heading"
-              className="mt-2.5 font-display text-[clamp(1.85rem,3.1vw,2.7rem)] font-medium leading-[1.08] text-limestone"
+              className="font-display text-[clamp(1.75rem,3vw,2.6rem)] font-bold leading-[1.1] text-paper"
             >
               Inspection, testing, earthing, and lightning protection.
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-limestone/80">
+            <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-dark">
               Whether preparing for a property sale or protecting equipment against electrical
               surges and lightning-related risks, safety relies on physical testing—not assumptions.
             </p>
 
-            <dl className="mt-7 space-y-4 border-t border-white/15 pt-6 text-sm">
+            <dl className="mt-7 space-y-4 border-t border-surface-divider pt-6 text-[0.96875rem]">
               <div>
-                <dt className="font-display font-medium text-white">
+                <dt className="font-display font-semibold text-paper">
                   Certificates of Compliance (CoC) enquiries
                 </dt>
-                <dd className="mt-1 text-limestone/70">
+                <dd className="mt-1 text-muted-on-dark">
                   Pre-sale, property transfer, and landlord electrical inspections followed by clear
                   remedial guidance if issues are found.
                 </dd>
               </div>
               <div>
-                <dt className="font-display font-medium text-white">
+                <dt className="font-display font-semibold text-paper">
                   Earth continuity &amp; insulation testing
                 </dt>
-                <dd className="mt-1 text-limestone/70">
+                <dd className="mt-1 text-muted-on-dark">
                   Verification of earth-leakage tripping, protective bonding, and distribution board
                   safety before compliance documentation is progressed.
                 </dd>
               </div>
               <div>
-                <dt className="font-display font-medium text-white">
+                <dt className="font-display font-semibold text-paper">
                   Earthing &amp; lightning protection
                 </dt>
-                <dd className="mt-1 text-limestone/70">
+                <dd className="mt-1 text-muted-on-dark">
                   Installation, inspection, and certification of earthing and lightning protection
                   systems to help safeguard people, structures, and connected equipment.
                 </dd>
@@ -59,14 +58,14 @@ export function ComplianceHighlightSection() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 to="/services/compliance"
-                className="btn-tactile glass-pill-solid group inline-flex h-11 items-center gap-2 rounded-full px-6 text-sm font-medium"
+                className={cn(buttonVariants({ variant: 'primary', size: 'md' }), 'group')}
               >
                 <span>Compliance &amp; Protection</span>
                 <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
               </Link>
               <Link
                 to="/quote?service=compliance"
-                className="btn-tactile glass-pill inline-flex h-11 items-center gap-2 rounded-full px-6 text-sm font-medium"
+                className={buttonVariants({ variant: 'secondary', size: 'md' })}
               >
                 <span>Book an Inspection</span>
               </Link>

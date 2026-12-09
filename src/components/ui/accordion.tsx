@@ -11,7 +11,7 @@ export const AccordionItem = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <AccordionPrimitive.Item
     ref={ref}
-    className={cn('border-b border-hairline', className)}
+    className={cn('border-b border-surface-divider', className)}
     {...props}
   />
 ));
@@ -25,7 +25,7 @@ export const AccordionTrigger = React.forwardRef<
     <AccordionPrimitive.Trigger
       ref={ref}
       className={cn(
-        'group flex flex-1 items-center justify-between gap-6 py-6 text-left font-display text-lg sm:text-xl font-medium text-ink transition-colors hover:text-action focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action focus-visible:ring-offset-2',
+        'group flex flex-1 items-center justify-between gap-6 py-6 text-left font-display text-lg sm:text-xl font-semibold text-surface-text transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus focus-visible:ring-offset-2 focus-visible:ring-offset-surface',
         className
       )}
       {...props}
@@ -33,7 +33,7 @@ export const AccordionTrigger = React.forwardRef<
       <span>{children}</span>
       <span
         aria-hidden="true"
-        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-hairline text-ink transition-colors group-hover:border-action group-hover:text-action"
+        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-surface-border text-surface-text transition-colors group-hover:bg-surface-text group-hover:text-surface"
       >
         <Plus className="h-4 w-4 group-data-[state=open]:hidden" />
         <Minus className="hidden h-4 w-4 group-data-[state=open]:block" />
@@ -49,7 +49,7 @@ export const AccordionContent = React.forwardRef<
 >(({ className, children, ...props }, ref) => (
   <AccordionPrimitive.Content
     ref={ref}
-    className="overflow-hidden text-[0.96875rem] leading-relaxed text-ink-muted"
+    className="overflow-hidden text-[1.0625rem] leading-[1.55] text-surface-muted"
     {...props}
   >
     <div className={cn('pb-6 pr-10', className)}>{children}</div>

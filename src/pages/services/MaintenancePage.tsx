@@ -56,40 +56,40 @@ export function MaintenancePage() {
       description="Electrical fault finding, tripping circuit diagnosis, distribution board upgrades and repairs, and safe component replacements."
     >
       {/* Direct Problem-Resolution Header */}
-      <section className="bg-limestone pt-24 pb-12 sm:pt-28 sm:pb-16">
+      <section className="surface-light bg-surface pt-24 pb-12 sm:pt-28 sm:pb-16">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div className="lg:col-span-6">
-              <p className="font-sans text-xs font-medium uppercase tracking-[0.16em] text-action">
+              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-light">
                 Maintenance &amp; Fault Finding
               </p>
-              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-medium leading-[1.08] text-ink">
+              <h1 className="mt-2.5 font-display text-[clamp(1.95rem,3.4vw,2.9rem)] font-bold leading-[1.08] text-navy">
                 {service.headline}
               </h1>
-              <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-muted">
+              <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-light">
                 {service.editorialIntro}
               </p>
 
               {/* Safety First Callout */}
-              <div className="mt-5 flex items-start gap-3.5 rounded-2xl border border-hairline bg-white/80 p-4 text-sm text-ink">
-                <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-action" aria-hidden="true" />
+              <div className="mt-5 flex items-start gap-3.5 rounded-2xl border border-control-border-light bg-white p-4 text-sm text-navy">
+                <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-navy" aria-hidden="true" />
                 <div>
-                  <p className="font-medium">Safety guidance</p>
-                  <p className="mt-1 text-ink-muted">{SITE_INFO.safetyNote}</p>
+                  <p className="font-semibold">Safety guidance</p>
+                  <p className="mt-1 text-muted-on-light">{SITE_INFO.safetyNote}</p>
                 </div>
               </div>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
                 <a
                   href={SITE_INFO.phoneHref}
-                  className="btn-tactile inline-flex h-11 items-center gap-2.5 rounded-full bg-action px-6 font-mono text-sm font-medium text-limestone hover:bg-action-hover"
+                  className="btn-tactile inline-flex h-11 items-center gap-2.5 rounded-full bg-amber px-6 font-sans tabular-nums text-sm font-semibold text-navy hover:bg-amber-hover"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   <span>Call {SITE_INFO.phoneDisplay}</span>
                 </a>
                 <Link
                   to="/quote?service=maintenance"
-                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full border border-hairline bg-white/80 px-6 text-sm font-medium text-ink hover:bg-white"
+                  className="btn-tactile group inline-flex h-11 items-center gap-2 rounded-full border border-control-border-light bg-white px-6 text-sm font-semibold text-navy hover:bg-stone"
                 >
                   <span>Log a Fault Enquiry</span>
                   <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
@@ -112,18 +112,18 @@ export function MaintenancePage() {
       </section>
 
       {/* Interactive Symptom Recognition */}
-      <section className="dark-surface bg-navy py-20 text-limestone sm:py-24">
+      <section className="surface-dark bg-surface py-20 text-surface-text sm:py-24">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-5">
-              <h2 className="font-display text-2xl sm:text-3xl font-medium">
+              <h2 className="font-display text-2xl sm:text-3xl font-semibold text-paper">
                 Common electrical symptoms
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-limestone/75">
+              <p className="mt-3 text-base leading-[1.55] text-muted-on-dark">
                 Select what you are noticing to see how diagnostics and repairs are approached.
               </p>
 
-              <div className="mt-7 divide-y divide-white/15 border-t border-b border-white/15">
+              <div className="mt-7 divide-y divide-surface-divider border-t border-b border-surface-divider">
                 {SYMPTOMS.map((item) => {
                   const active = item.id === activeSymptom;
                   return (
@@ -132,17 +132,17 @@ export function MaintenancePage() {
                       type="button"
                       onClick={() => setActiveSymptom(item.id)}
                       className={cn(
-                        'flex w-full items-center justify-between gap-4 py-4 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-limestone',
-                        active ? 'text-white' : 'text-limestone/60 hover:text-limestone'
+                        'flex w-full items-center justify-between gap-4 py-4 px-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-focus',
+                        active ? 'text-paper font-semibold' : 'text-muted-on-dark hover:text-paper'
                       )}
                     >
-                      <span className="font-display text-base sm:text-lg font-medium">
+                      <span className="font-display text-base sm:text-lg">
                         {item.label}
                       </span>
                       <AlertTriangle
                         className={cn(
                           'h-4 w-4 shrink-0',
-                          active ? 'text-limestone' : 'text-limestone/30'
+                          active ? 'text-amber' : 'text-control-border-dark'
                         )}
                         aria-hidden="true"
                       />
@@ -153,25 +153,25 @@ export function MaintenancePage() {
             </div>
 
             <div className="lg:col-span-7">
-              <div className="rounded-[2rem] border border-white/15 bg-navy-deep/80 p-8 sm:p-10">
-                <p className="font-sans text-xs uppercase tracking-[0.16em] text-limestone/70">
+              <div className="rounded-[2rem] border border-control-border-dark bg-navy-raised p-8 sm:p-10">
+                <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-muted-on-dark">
                   Diagnostic approach
                 </p>
-                <h3 className="mt-3 font-display text-2xl sm:text-3xl font-medium text-white">
+                <h3 className="mt-3 font-display text-2xl sm:text-3xl font-semibold text-paper">
                   {currentSymptom.label}
                 </h3>
-                <p className="mt-4 text-base leading-relaxed text-limestone/80">
+                <p className="mt-4 text-[1.0625rem] leading-[1.55] text-muted-on-dark">
                   {currentSymptom.detail}
                 </p>
-                <div className="mt-7 border-t border-white/15 pt-6 flex flex-wrap items-center gap-3">
+                <div className="mt-7 border-t border-surface-divider pt-6 flex flex-wrap items-center gap-3">
                   <a
                     href={SITE_INFO.phoneHref}
-                    className="btn-tactile glass-pill-solid inline-flex h-11 items-center gap-2 rounded-full px-6 font-mono text-sm font-medium"
+                    className="btn-tactile inline-flex h-11 items-center gap-2 rounded-full bg-amber px-6 font-sans tabular-nums text-sm font-semibold text-navy hover:bg-amber-hover"
                   >
                     <Phone className="h-4 w-4" aria-hidden="true" />
                     <span>{SITE_INFO.phoneDisplay}</span>
                   </a>
-                  <span className="text-xs text-limestone/70">{SITE_INFO.hoursPendingNote}</span>
+                  <span className="text-sm text-muted-on-dark">{SITE_INFO.hoursPendingNote}</span>
                 </div>
               </div>
             </div>
@@ -180,12 +180,12 @@ export function MaintenancePage() {
       </section>
 
       {/* Maintenance FAQs */}
-      <section className="bg-limestone py-20 sm:py-24">
+      <section className="surface-light bg-surface py-20 sm:py-24">
         <div className="mx-auto max-w-[1000px] px-5 sm:px-8">
-          <h2 className="font-display text-2xl sm:text-3xl font-medium text-ink">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold text-navy">
             Maintenance &amp; fault-finding questions
           </h2>
-          <Accordion type="single" collapsible className="mt-6 border-t border-hairline">
+          <Accordion type="single" collapsible className="mt-6 border-t border-surface-divider">
             {faqs.map((faq) => (
               <AccordionItem key={faq.id} value={faq.id}>
                 <AccordionTrigger>{faq.question}</AccordionTrigger>
